@@ -18,6 +18,7 @@ export function hostIn(text) {
   return null
 }
 
+// null when the archive has nothing there, undefined when it didn't answer.
 async function get(url, headers = {}) {
   for (let i = 0; i < 4; i++) {
     try {
@@ -27,15 +28,17 @@ async function get(url, headers = {}) {
     } catch {}
     await wait(5000 * (i + 1))
   }
-  return null
 }
 
 export async function check(host, cap = 1000) {
   const bare = host.replace(/^www\./, ''), pages = new Map()
+  let unanswered = 0
   for (const h of [`www.${bare}`, bare]) for (const c of CRAWLS) {
     if (pages.size >= cap) break
     const q = new URLSearchParams({ url: h, matchType: 'host', output: 'json', filter: '=status:200', limit: String(cap * 3) })
-    const lines = (await get(`https://index.commoncrawl.org/${c}-index?${q}`))?.toString().split('\n') || []
+    const answer = await get(`https://index.commoncrawl.org/${c}-index?${q}`)
+    if (answer === undefined) unanswered++
+    const lines = answer?.toString().split('\n') || []
     for (const l of lines) {
       try {
         const r = JSON.parse(l)
@@ -46,7 +49,7 @@ export async function check(host, cap = 1000) {
   }
   const list = [...pages.values()].slice(0, cap), hits = []
   let seen = 0, next = 0
-  await Promise.all(Array.from({ length: 6 }, async () => {
+  await Promise.all(Array.from({ length: 12 }, async () => {
     while (next < list.length) {
       const r = list[next++], from = +r.offset
       const raw = await get(`https://data.commoncrawl.org/${r.filename}`, { range: `bytes=${from}-${from + +r.length - 1}` })
@@ -59,7 +62,7 @@ export async function check(host, cap = 1000) {
       }
     }
   }))
-  return { host: bare, read: seen, hits }
+  return { host: bare, read: seen, hits, unanswered }
 }
 
 const NAMES = { box: 'Amazon boxes', image: 'Amazon images', store: 'Amazon aStore links', indiebound: 'IndieBound links', bookdepository: 'Book Depository links' }
@@ -67,7 +70,8 @@ const ONE = { box: 'a box that becomes', image: 'a picture that becomes', store:
 const n = (x) => x.toLocaleString('en-US')
 const safe = (s) => String(s).replace(/[|<>`\s]/g, encodeURIComponent)
 
-export function report({ host, read: seen, hits }) {
+export function report({ host, read: seen, hits, unanswered }) {
+  if (!seen && unanswered) return `Common Crawl's index didn't answer just now, so I couldn't look up the pages of ${host}. Close and reopen this issue in an hour or two and I'll try again.`
   if (!seen) return `I looked for ${host} in the October to December 2026 Common Crawl and it isn't there, so I can't list its pages. The [repair page](https://flintglade-tools.github.io/relink/#paste) works on any page you paste into it, and the script and the plugin don't need the crawl.`
   const intro = `I read ${n(seen)} pages of ${host} from the October to December 2026 Common Crawl. The site itself wasn't touched.`
   if (!hits.length) return `${intro} None of them has a dead Amazon box, aStore, IndieBound or Book Depository link. If you know of one, reply with its address.`
