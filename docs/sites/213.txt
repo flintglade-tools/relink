@@ -27,12 +27,10 @@ alteredstateprod.com 32
 amigunuri.com 2
 amybeth.me 2
 amyfillinger.com 97
-analoguesamples.com 1
 ananda358.com 1
 antonellatomassini.com 1
 apieceofsilver.com 8
 ar.promonix.com 32
-arabsciences.com 1
 archiscene.net 1
 archives.wartimeni.com 2
 aroota.co 32
@@ -68,7 +66,6 @@ blogdepapa.com 3
 blogspottemplates.blogspot.com 1
 bluthochdruck-kongress.de 3
 bricktomato.online 3
-bridgemix.com 1
 bronmarshall.com 20
 business-agility-coach.com 2
 buyfags.moe 16
@@ -87,7 +84,6 @@ cocosse.com 2
 comedycake.com 8
 comometal.com 65
 computercorner.ca 1
-cookingdetective.com 1
 cool-mo-dee.blogspot.com 3
 cosamimetto.net 128
 cosmictouchblog.com 99
@@ -100,7 +96,7 @@ cupondedescuento.com.mx 64
 curiousbazaar.com 1
 cvcwellness.com 32
 cvk.ltuuhan.yukigesho.com 1
-dailyfloridapress.com 33
+dailyfloridapress.com 32
 dampfsauger.de 1
 daniellehatfield.com 1
 das-mysteryforum.de 6
@@ -142,10 +138,9 @@ erfolgsfaktor-stimme.com 2
 ericaspindler.com 8
 explorewithnora.com 96
 extrainningsthenovel.com 8
-fa.k9mask.com 3
+fa.k9mask.com 2
 fachbuchrezension.de 3
 familysidefire.com 1
-fichtelhills-mtb.de 1
 firmsinfo.com 1
 firsttimeparentmagazine.com 32
 flashdanshu.com 3
@@ -154,7 +149,7 @@ footballscouting.it 1
 fortunetalk.net 3
 foxhound.rescueme.org 2
 fpcu.on.coocan.jp 5
-free-dates.eu 3
+free-dates.eu 2
 free-power-point-templates.com 35
 freizeitmarkt.com 129
 frostmoon.net 3
@@ -203,7 +198,6 @@ iixglobal.com 8
 illinoisdivorcelawyerblog.com 1
 ilounge.com 2
 improvcoaches.com 1
-indianfoodmarket.com 1
 indianlioneducation.com 1
 intotheblender.com 4
 investmentsmastery.com 33
@@ -219,7 +213,6 @@ jevisauhavre.hautetfort.com 3
 jewishmag.com 1
 jigsawprivatewealth.com.au 16
 jivochat.es 32
-jjbraids.com 1
 jnapi.jp 1
 joannsworld.com 2
 jobneta.sasamedia.net 3
@@ -247,7 +240,7 @@ la-plume-ensorcelee.clarisse.cloud 1
 lalouandco.fr 2
 lamaisondemathilde.com 3
 latinadanza.com 4
-leeleeknits.com 97
+leeleeknits.com 96
 lemonbits.de 2
 lesexenrose.com 96
 lifeinfo-navi.com 1
@@ -259,8 +252,7 @@ live-labo.com 1
 livingthelifeofriley.org 263
 lizzietncreator.com 1
 loeffingen-regional.de 2
-lovesewing.com 33
-lovetofishing.com 1
+lovesewing.com 32
 ludyskitchen.com 1
 m.thebassguys.com 1
 makelegitmoney.net 32
@@ -269,7 +261,6 @@ maquillajedegala.com 1
 mariachiarapelliccioni.it 128
 markgrapengater.com 2
 master-net.co.jp 3
-matterlibrary.librarika.com 1
 mealplanningmagic.com 1
 meghandaum.com 8
 melbournepersonaltrainers.com 4
@@ -288,15 +279,13 @@ modernmormonmen.com 2
 monosukiblog.com 1
 monotabi-takumi.com 3
 monote.org 1
-moonandback.com 1
 moonlightandhares.blogspot.com 16
 moretime2teach.com 3
 morld.co.jp 1
 mrsandmrmacleod.com 8
 myproactivelife.com 2
 myrandomtips.com 1
-mysteriesetc.blogspot.com 11
-mysterysequels.com 1
+mysteriesetc.blogspot.com 10
 mysuperbabyworld.com 1
 mywellbeing.com 24
 nachore.tokyo 3
@@ -387,16 +376,11 @@ shigeitei.com 3
 shirokuraeita.com 1
 silverrail.net 1
 simahiko.com 1
-simonrego.com 1
 simplehomeschool.net 119
 ske.ippin.okoshi-yasu.com 1
-sleeptrackers.io 1
 smaulgld.com 103
 smt-c.jp 1
-snowboardconnection.com 1
 soumukeiri.com 1
-southernhalloweenqueen.com 1
-southernwomencrafts.com 1
 spaceheatermaster.com 1
 statistik-und-beratung.de 3
 studiokiki.jp 3
@@ -425,12 +409,10 @@ theologeek.ch 3
 theprequal.com 32
 theprimarybrain.com 3
 thesweetspot.com.my 16
-thevintagewren.blogspot.com 1
 tiffanysbookshelf.blogspot.com 1
 timcookbook.cultofmac.com 8
 tongdot.com 1
 topelevens.com 32
-toptensunit.com 1
 torspielertraining.de 2
 total-reality.de 1
 trampolinereviewguide.com 1
@@ -447,7 +429,6 @@ twincitieschristiandirectory.com 32
 twitterature.us 8
 twoseriousladies.org 8
 unyora-toppiroki.info 3
-vacationsalabama.com 1
 veganoutreach.org 2
 vegketodiet.com 2
 veranda-green-info.jp 1
@@ -463,7 +444,6 @@ watch-it.be 1
 waysfactory.co.jp 3
 webloco.webolha.com 3
 weddchecker.de 128
-weddingventure.com 1
 wein-fuer-jedermann.de 1
 wellwell222.org 3
 whatagreatbook.com 12
@@ -474,7 +454,6 @@ wolkenweit.de 1
 womenslectionary.com 8
 wonderofwander.com 1
 wonenonline.nl 128
-worldwealth101.com 1
 xn--w8j5csh0b7a9a9dzlsck1fc3iz411g72ra.com 1
 xprize.org 8
 y-kyouiku.com 1

@@ -1,9 +1,8 @@
-048j.com 1
 1001topwords.com 32
 100yen-mama.com 3
 12geniuses.com 8
 1point02.jp 3
-2pawsdesigns.com 103
+2pawsdesigns.com 102
 30pov.com 2
 40papa-suizou.com 1
 714026.us29.myftpupload.com 3
@@ -32,7 +31,6 @@ andrewlownie.co.uk 16
 annemargaretdaniel.com 8
 annieleeassociates.com 512
 annnapolitano.com 8
-annomastaprivacypolicy.weebly.com 1
 anthonybalducci.blogspot.com 1
 appetitomagazine.com 96
 aptassoc.com 32
@@ -96,7 +94,6 @@ cometomyheartgarden.com 2
 comicbookhistorians.com 2
 compediart.com 3
 coup-de-vieux.fr 3
-cristinascuisine.com 1
 cupkakeinpumps.com 128
 currentsmedia.net 3
 dailyciabatta.com 3
@@ -114,7 +111,6 @@ die2mays.de 1
 diet-healthcare.akinaide.com 1
 dinesarasota.com 3
 divingocean.blue 3
-dogspeaking.com 1
 donajobrand.com 32
 dovecosamangiare.it 1
 dp00002584.shop-pro.jp 3
@@ -141,7 +137,6 @@ etoileb.com 7
 eule.eifel.com 1
 euro-munten.eu 3
 exploringbeaglebone.com 16
-fabsoftwarestock.com 1
 farbkombination.de 3
 fashion-coccinelle.com 2
 fashionandcash.com 128
@@ -155,7 +150,6 @@ food.wetravel24.de 2
 foreverhomes.org 3
 fossforce.com 96
 fpadvance.com 3
-freebooknotes.com 1
 funtraveller.net 1
 gametokka.com 1
 gamio-papa.com 1
@@ -168,7 +162,6 @@ gitarrenbank.de 1
 gkpcolleges.com 1
 gloveleya.com 32
 go-etajima.net 3
-goingbeyondwealth.com 1
 goldenthankyous.org 2
 goldiloxandthethreeweres.blogspot.com 25
 granita-channel.com 3
@@ -186,7 +179,6 @@ hiaitools.com 32
 hifi-agent.de 131
 hiragi-laboratory.com 1
 hollytheelf.com 8
-hspmom.com 1
 hyperwerks.com 1
 ianmurdock.debian.net 3
 ibuybitcoins.com 32
@@ -210,7 +202,7 @@ jessecoulter.net 32
 jimmanneybooks.com 8
 jiraiyamanako.com 3
 jitbit.com 2
-joskitchenlarder.com 3
+joskitchenlarder.com 2
 joto-juku.com 1
 julianerosier.de 1
 kadenmatomelife.com 3
@@ -224,10 +216,8 @@ kawausotei.cocolog-nifty.com 1
 kaypius.com 4
 keeperofthesnails.blogspot.com 16
 kellymccullough.com 8
-kellysclassroomonline.com 1
 kim-richards.com 1
 klausmartens.com 8
-knowurherbs.com 1
 kokkinialepou.gr 17
 kotono8.com 2
 kurocha.jp 3
@@ -258,7 +248,6 @@ markabley.com 8
 mauirestaurantsblog.com 2
 mccormackwritingcenter.org 8
 meatlovessalt.com 16
-megamusicmonkey.com 1
 melaniemowinski.com 2
 metalflirt.de 1
 micasablog.com 1
@@ -320,7 +309,6 @@ peaks-k.com 3
 petesouza.com 8
 phdoer.com 3
 phillyvoice.com 4
-phonerated.com 1
 piltdownsuperman.com 16
 pixara.ai 32
 plymouthchurch.org 8
@@ -340,10 +328,8 @@ python-academia.com 1
 qactus.jp 3
 r01.dt10.net 2
 r2fish.com 3
-racingpigeonsupplies.co.uk 1
 raisays.com 3
 raisinggenerationnourished.com 58
-rajbharinindia.in 1
 reikiinternationalschool.it 1
 reimix.de 1
 rejoiceinmotion.com 32
@@ -354,7 +340,6 @@ ricettedelrisparmio.donneinpink.it 1
 rinafustudio.wixsite.com 16
 riseupwithus.it 1
 roberttannahillfederation.com 1
-robjacksonstudio.com 1
 rusalochka74.ru 2
 ryuboublog.com 3
 s.d51498.com 1
@@ -389,11 +374,10 @@ takosuke-game.net 1
 tamayurakun.com 1
 tammywunsch.com 32
 tamystikatismamas.blogspot.com 1
-tangoofthegeeks.blogspot.com 1
 taro-kortos.lt 16
 tcomall.com 1
 tdahadulte.com 2
-tealkatdesign.com 97
+tealkatdesign.com 96
 tech-e-view.com 1
 techdhaval.com 1
 techlopedia.com 32
@@ -442,7 +426,7 @@ web4portaliglobal24.it.gg 32
 webgranth.com 32
 welcome-to-pottersville2.blogspot.com 23
 wellnessblessing.com 32
-whatthefroth.com 97
+whatthefroth.com 96
 wheresemmanow.com 32
 wiggleworthy.com 35
 williamkennedy.ninja 8

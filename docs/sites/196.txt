@@ -31,7 +31,6 @@ asin-talk.com 1
 atexasguide.com 3
 authorjenniferjenkins.com 8
 autoeditionlibrairie.com 1
-awesomeaudiobook.com 1
 axelspringer.com 128
 ayafuya.work 1
 b105country.com 1
@@ -51,12 +50,10 @@ blastcoding.com 3
 blog.acelerato.com 2
 blog.betilami.fr 3
 blog.gen1.jp 1
-blog.krum.io 1
 blog.mydns.bz 1
 blog.planting-field.com 3
 bololog.com 3
 bookespedia.blogspot.com 2
-bookunblog.com 1
 bosterri.com 3
 bremsspur.org 1
 brexpeditions.com 3
@@ -66,7 +63,6 @@ broadgauge.co.uk 2
 brot-backen.net 1
 brownbible.com 4
 brudazon-magnetic.com 3
-buddingwriters.org 1
 budgetheadphones.com 3
 bunchofjerks.com 64
 butsuyoku.monster 3
@@ -106,9 +102,7 @@ de.digital-geography.com 3
 de173.com 3
 deangloster.com 8
 deanknows.com 32
-dieseltrucks.com 1
 directly2u.co.uk 4
-discoverursupersoul.com 1
 dishfunctionaldesigns.com 1
 diymailboxes.com 3
 diynya.com 3
@@ -127,22 +121,18 @@ eliosfera.it 3
 elisazunder.de 3
 eltemplodelalectura.blogspot.com 3
 emh-car-restoration.com 3
-erelc.hatenablog.com 1
 erfolgsquelle.net 1
 essayhell.com 19
 fablabcontea.com 1
-familyadventureproject.org 1
 fansplaining.com 8
 fatuosity.com 2
 febelstuff.daviderickson.com 3
 feelkind.com 1
 ferociousreader.blogspot.com 2
-fifthdimensionart.com 1
 financialslacker.com 3
 find-das-beste.de 2
 fivmagazine.nl 3
 fkc.ryohn.zouri.jp 1
-floridapigroast.com 1
 flyparents.com 3
 foodie-feast.at 1
 forexwithanedge.com 1
@@ -156,7 +146,7 @@ gamingnation.in 1
 gemcam.com 1
 ginampoirier.com 35
 girlswhotravel.org 97
-globalgymbunny.com 35
+globalgymbunny.com 34
 globalriskcommunity.libsyn.com 1
 glolea.com 3
 godeater2rb.game-cmr.com 1
@@ -171,7 +161,6 @@ gunplanner-laboratory.myjournal.jp 1
 gwensnest.com 32
 handmadeselling.com 35
 hattingen.computer 3
-healthybeaut.com 1
 hellcow.net 3
 helloallisonblog.com 96
 hellojody.com 2
@@ -229,7 +218,6 @@ ki-aikido.de 4
 kidscreativechaos.com 35
 kidsdelco.com 259
 kieracass.com 8
-killerguitarrigs.com 1
 kimagure.info 1
 kingdombusinessmatters.co.uk 3
 klaraslife.com 3
@@ -243,7 +231,6 @@ kyu-docoro.com 1
 lamacedoniademariola.com 128
 lapolitecnica.net 1
 larsonsportsortho.com 2
-lasadicciones.com 1
 laufliebe.org 3
 laurenslaughter.com 8
 lavomatik.net 1
@@ -290,7 +277,6 @@ milanarea.com 1
 mobuzz.org 128
 moeffju.net 3
 moh-computer.de 2
-mollysuberthorpe.com 1
 mommyalwayscomesback.com 2
 moncoachdetriathlon.com 3
 mondoinformazione.com 3
@@ -300,7 +286,6 @@ motherkao.com 16
 mudlife-crisis.com 3
 mukava.es 1
 mutukinoblog.com 1
-mybonesandbiscuits.com 1
 myfashionfindings.com 128
 myhydroponica.com 3
 mymediationservices.com 32
@@ -337,13 +322,11 @@ pinkmagazineitalia.it 2
 planet-fintech.com 1
 planicont.com.br 3
 pnkts.net 1
-popularreviewsforthings.com 1
 prairiepundit.blogspot.com 2
 pressath-regional.de 3
 profimetzger-ralf.com 1
 proofreadingservices.com 32
 provoiceguy.net 3
-putakputak.com 1
 qaqlinks.com 1
 qr-cashless.com 1
 queerscifi.com 24
@@ -415,14 +398,12 @@ thecolemines.com 35
 thecommonwanderer.com 3
 theculinaryvampire.com 2
 thefinaltouchphotography.ca 35
-thehungryasian.com 1
 themadscientistskitchen.com 1
 theorthodoxfaith.com 3
 thequeerspirit.com 8
 thezestfull.com 33
 thingstodowithkidsinhertsbedsandbucks.com 1
 thoughtsocks.com 512
-thrillers.new-books.com 1
 tilly.fidele-doerp.de 1
 tipps4gruender.de 3
 tituneskittens.com 1
@@ -433,7 +414,6 @@ transglobalpanparty.com 3
 trivianoizumi.com 3
 tsurineta.69moons.com 3
 tudortalkandcatwalk.com 2
-tuespadamental.com 1
 tv4web.net 2
 twoandahalfscouts.com 2
 umezznews.net 3
@@ -471,5 +451,4 @@ yooo.co.il 1
 yorinelken.com 3
 yosukebay.com 1
 yourecofriendlyhome.com 3
-yowland.com 1
 yoyogi.work 1

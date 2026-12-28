@@ -71,8 +71,7 @@ catalogueshop.chez.com 4
 catholicfoodie.com 33
 cbfiberworks.com 32
 cchh.org.uk 512
-cellphone-plans.net 33
-cgsc.librarika.com 1
+cellphone-plans.net 32
 chambersfirstclass.com 32
 chandigarhcitynews.com 1
 charteredonline.in 3
@@ -84,7 +83,6 @@ cleverandclassy.com 3
 cmh-marketing.de 3
 cmlabo.jp 1
 coffeecommitment.com 32
-concretenetwork.com 1
 confinedrock.com 1
 consultantlife.net 3
 contestedcitybook.com 8
@@ -101,7 +99,6 @@ dancesocksbcn.com 1
 daneciolino.com 1
 daydreamdelightful.com 2
 de.postposmo.com 1
-dealslist.com 1
 deborahlanda.it 2
 dennisboutsikaris.blogspot.com 1
 der-mama-blog.de 1
@@ -117,7 +114,7 @@ dustinmeza.life 3
 econominews.com 2
 educationtothecore.com 2
 electrocutas.co.uk 1
-elizintl.com 3
+elizintl.com 2
 emilys-stitch-in-waiting.blogspot.com 2
 emilysteelejackson.com 3
 encounter-pedia.com 1
@@ -135,7 +132,7 @@ ezdigitalsystems.com 32
 faceful.org 3
 fashionsessional.com 32
 faultelectricals.blogspot.com 1
-finanzielle-freiheit-mit-eft.de 5
+finanzielle-freiheit-mit-eft.de 4
 findingrhythmsenjoyinglife.com 3
 fitnessprimo.com 1
 fitsmartyou.com 96
@@ -170,7 +167,6 @@ holisticbodycare.co.uk 1
 homemade.ca 97
 homeschoolsanity.com 99
 honda-jimusyo.com 1
-houseandgardencare.com 1
 houseofcardsradio.com 32
 houseplandesign.net 35
 howtolearnalanguage.info 1
@@ -185,7 +181,7 @@ iklimnet.com 3
 ilovelibraries.org 8
 infrastructure-engineer.com 3
 installartificial.com 3
-instant-deals.com 3
+instant-deals.com 2
 inthenewsnj.blogspot.com 1
 intoxicatedbybooks.blogspot.com 24
 investadisor.com 1
@@ -226,8 +222,6 @@ kei-oki.com 2
 keizomatsunami.nagoya 1
 keonhacaicacuoc.com 128
 kidsmathteacher.com 1
-kiichiros.blogspot.com 1
-kmydigital.com 1
 knightmovesblog.blogspot.com 3
 koerperfett-analyse.de 3
 koreadiary.com 1
@@ -276,7 +270,6 @@ maru-coin.com 1
 marunouchi.net 4
 marxistupdate.blogspot.com 4
 matchstickeyes.com 16
-matomeruswallows.jp 1
 matsuurado.com 1
 matthewcurtisfleischer.com 3
 mazik.info 3
@@ -285,7 +278,6 @@ medleague.com 2
 mehrsichtbarkeit.de 1
 mein-futterlexikon.org 2
 melbournemigrant.com 2
-meshiagare.tokyo 1
 michaeljohnharris.com 8
 michaeltuttle.net 5
 mini-piraten.de 3
@@ -299,7 +291,7 @@ molisetour.it 128
 montemama.net 3
 motifyhr.jp 1
 movieties.com 34
-moyamalla.com 3
+moyamalla.com 2
 msgeml.com 32
 multidimensionalevolution.com 16
 muranonet.com 1
@@ -335,8 +327,6 @@ ntelive.com 32
 nutritionnowcounseling.com 64
 obraspsicografadas.org 16
 obrienoutpost.com 4
-oceanviewstables.com 1
-officeholidays.com 1
 old.buddhaboo.de 3
 omamoriyasan.ocnk.net 1
 omasablog.com 1
@@ -356,14 +346,12 @@ paraphernalia.co 1
 partypingo.com 99
 pathways4mission.com 16
 pctechph.com 3
-pennyswift.com 1
 phluxr.com 1
 pilgrim-info.com 2
 planet3info.com 48
 platypusinnovation.blogspot.com 1
 pool-planschen.de 3
 portablindata.it 2
-position-kamasutra.com 1
 pravda-tv.com 7
 pre-ing.sachi-web.com 1
 prettyeasyplanning.net 1
@@ -373,7 +361,6 @@ qmtech.vn 32
 quandonestpapa.fr 1
 quillpad.org 1
 quilt-notes.blogspot.com 32
-rcbullock.blogspot.com 1
 readerstoeaters.com 8
 recklessbliss.blogspot.com 1
 red-alerts.com 2
@@ -398,13 +385,13 @@ sellingandpersuasiontechniques.com 3
 sendfox.com 32
 seocrawl.ai 32
 seozac.com 2
-sewdiy.com 3
+sewdiy.com 2
 sgmlguru.org 16
 shadesofchrome.com 2
 shadowtheatre-ika.blogspot.com 1
 share-note.info 3
 sheepspot.com 32
-shine.forharriet.com 3
+shine.forharriet.com 2
 shinobuosawa.com 1
 shortsf.com 1
 simscupoftea.com 128
@@ -418,7 +405,6 @@ spirithandbook.com 1
 sportzuhause.de 3
 staceysnacksonline.com 2
 stevescottsite.com 32
-stonewater.librarika.com 1
 storyrebels.org 3
 strfld.net 3
 studynurses.at 2
@@ -443,7 +429,7 @@ themamadramalogues.blogspot.com 2
 thesouthdakotacowgirl.com 35
 thestartupfounder.com 1
 thethinkingpoliceman.blogspot.com 1
-thevintagemoth.blogspot.com 3
+thevintagemoth.blogspot.com 2
 thewardrobechallenge.co.uk 128
 thl.com.cn 32
 thosecreamypeaches.com 32
@@ -485,7 +471,6 @@ wolfbritain.com 3
 xn--jvrv1w3s0coia.jp 7
 xn--wdkj4byd.com 1
 xn--zckm1a5q.xn--vcki1fxh883oon2c.com 2
-xoxos.net 1
 yamatrip.net 2
 yassonblog.com 3
 yelenacasale.blogspot.com 24

@@ -49,7 +49,6 @@ bang2write.com 16
 bardscrier.com 1
 barryglassner.com 8
 base0.net 2
-beatleslyrics.eu 1
 beentheredonefat.com 2
 beginnerslife.com 3
 bester-gasgrill.de 128
@@ -82,7 +81,6 @@ careerup.biz 2
 cassclaycooking.com 3
 cathymacraeauthor.com 16
 cbse.eduvictors.com 1
-cc0d4231bf5c.dc-mx.cc0d4231bf5c.dc-mx.cc0d4231bf5c.2fwww3.dwarfhamsterhome.com 1
 celebrityleggings.com 1
 charliechaplin.com 1
 charlotteduckworth.com 3
@@ -125,7 +123,6 @@ delicious-super.net 3
 dev.jvlphoto.com 2
 digdoug.newsblur.com 8
 directory8.directory6.org 32
-dirtscrolls.com 1
 dogfeatures.com 32
 doggyadele.de 3
 domesticgourmet.com 32
@@ -145,7 +142,6 @@ elixirprojectbook.com 8
 elizabethjoandesigns.com 99
 eltalleraudiovisual.com 3
 enjoyholiday24.com 1
-fastbatterycharger.com 1
 femininepowercards.com 2
 fermiblog.xyz 2
 festivals.be 128
@@ -159,7 +155,6 @@ forexbrokersreviews.com 16
 forssinc.com 32
 forwardingplane.net 3
 fotokerschi.at 1
-fourelectrique.com 1
 freakyfabulous.com 1
 frederiqueshine.com 1
 freeride.ajibaka.net 1
@@ -174,7 +169,7 @@ gastrosenior.es 1
 gayneworleans.travelnola.com 5
 gcaptain.com 11
 get4walls.com 1
-getwellbe.com 33
+getwellbe.com 32
 giapponemilano.com 1
 girllovesfood.net 32
 gndhlovu.blogspot.com 1
@@ -251,7 +246,6 @@ l-kyojin01.jp 3
 ladronesdecuadernos.blogspot.com 16
 ladygracebyers.com 8
 lauramchughbooks.com 8
-lcait.com 1
 lecari.co.uk 1
 leonardjdelorenzo.com 3
 lescarnetsdemi.com 3
@@ -288,18 +282,16 @@ mikestrejcek.com 3
 millettable.com 3
 minaandtheundead.wixsite.com 528
 ming-ying.com 4
-mingleview.com 1
 mkstover.blogspot.com 1
 momkidlife.com 97
 momminfromscratch.com 35
 momo.haun.org 1
 mondaynightdinner.org 2
 motionworks.jp 1
-mountainbikereviewed.com 3
+mountainbikereviewed.com 2
 msi-wind.info 4
 murphysamandjodi.com 1
 muslimkidsactivities.com 3
-my10airporthotels.com 1
 myfuturebusiness.com 3
 myhydaway.com 32
 mymobilehomemakeover.com 3
@@ -330,7 +322,6 @@ pastablog.de 128
 patient-innovation.com 32
 peacebunnyisland.com 8
 peakyard.com 3
-phpaddedit.com 1
 pianotv.net 1
 piesdegatoescalada.net 1
 planific.fr 1
@@ -382,7 +373,7 @@ simplepinmedia.com 32
 simplestepsforlivinglife.com 35
 sizeniro.com 1
 skill-up-challenge.online 3
-sknetwork.jp 3
+sknetwork.jp 2
 slowdownshow.org 8
 smarthomebastler.at 1
 smartpennieslife.com 99
@@ -394,7 +385,7 @@ spiritofsapphire.co.uk 1
 splatoon2.tokyo 3
 stacymantle.com 2
 stairlift-forum.co.uk 3
-startreklinks.net 3
+startreklinks.net 2
 statplace.com 256
 stlbrianj.blogspot.com 1
 storyo.co.nz 16
@@ -402,13 +393,11 @@ studioview.com 3
 sturgischick.com 1
 suburban-k9.com 2
 summithome.org 2
-sumppumpadvisor.com 1
 suneelslight.com 8
-survitrage.fr 1
 susancowger.com 16
 svfullmonty.com 1
 sweepstakingdreams.blogspot.com 32
-sweet16themes.com 3
+sweet16themes.com 2
 sydney.edu.au 16
 takansyo-overcome.com 3
 talkingeducationandsport.blogspot.com 1
@@ -417,7 +406,6 @@ teachsuzukiviolin.com 16
 techbillow.com 64
 technologyrobone.com 32
 tekstivolur.ee 16
-terushu.jp 1
 theabundancepub.com 40
 theblondtravels.com 3
 thefallensaga.com 17
@@ -441,7 +429,6 @@ toutouandyou.fr 3
 tr.bestattractions.org 64
 tradeit.uk.com 1
 trainertreffen.de 1
-training.bebomia.com 1
 trainupachildpub.com 3
 travelnewyorknow.com 1
 trepryor.com 2

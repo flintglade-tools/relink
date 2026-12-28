@@ -12,7 +12,7 @@ adoptiondetectivejudithland.com 8
 aesono.fr 1
 agedashi23cents.blogspot.com 3
 aicut.pro 32
-airhumidifierspot.com 3
+airhumidifierspot.com 2
 aisaika.club 1
 aisynthesis.com 2
 aktien-mit-strategie.de 3
@@ -42,7 +42,6 @@ atky.cocolog-nifty.com 4
 aub-regional.de 2
 autocadtip.com 3
 autumnbruja.com 3
-badhebrew.com 1
 badminton.smashgraz.at 1
 barbaracooks.com 2
 barryzito.com 8
@@ -62,7 +61,6 @@ boardwars.eu 3
 boldinstyle.ca 2
 bookcourt.com 16
 boxbaster.com 1
-breathelivefit.com 1
 brownbirddesigns.com 99
 bsrk-tennis.com 128
 buchhaltung-lernen.de 3
@@ -87,7 +85,6 @@ cinema2cinema.com 16
 clickdo.co.uk 32
 clnsd.com 64
 cloudcyoga.com 16
-cloudshillpress.com 1
 cocinacomounchef.com 1
 cocktailgetraenke.de 1
 code-g.jp 2
@@ -146,11 +143,10 @@ fragranceswithlove.com 96
 fuguestatepress.com 2
 fusioncraftiness.com 35
 gabrielbergmoser.com 16
-gadgetdetected.com 3
+gadgetdetected.com 2
 geburtstagsgedichte24.de 3
 geekgal-yvette.blogspot.com 2
 geekoutyourworkout.com 3
-gesundheit.cc7.eu 1
 girlsinlove.seesaa.net 1
 globaltravelplanning.com 3
 go.incwo.com 4
@@ -192,7 +188,7 @@ infomag.jp 4
 informativeblog.net 1
 innoppl.com 32
 inokanote.com 3
-irishagold.blogspot.com 33
+irishagold.blogspot.com 32
 iskraonline.eu 128
 isors.it 2
 ispyfabulous.com 99
@@ -241,9 +237,9 @@ lesbirmansdedouaranavel.elevage-familial.com 32
 leyendo-sobre-nubes.blogspot.com 16
 lifebythethames.com 3
 lifeschoolingconference.com 35
-lifestyle-ohne-limit.de 129
+lifestyle-ohne-limit.de 128
 lifestylemadeinitaly.it 3
-lifethereboot.com 33
+lifethereboot.com 32
 lisayangjewelry.com 99
 lscc-toshi-sg.com 1
 lukasbrunner.at 3
@@ -269,11 +265,9 @@ micn.ca 3
 militaryperson.com 3
 milspecmonkey.com 32
 mindset-solutions.expert 3
-modestmunchies.com 1
 mori-gis.org 1
 mr.jatoyas.com 32
 mullingarchamber.ie 16
-multimeterexpert.com 1
 music.iiotode.com 1
 myacousticguitar.co.uk 1
 mykonosticker.net 2
@@ -321,7 +315,6 @@ pleasure98.com 3
 ponpon.asa.link 1
 porchlightbooks.com 8
 positivecelebrity.news 3
-potstockphotos.com 1
 practicalistuff.com 4
 prakticala.com 3
 preacherthoughts.blogspot.com 1
@@ -372,7 +365,6 @@ soulanarchist.com 1
 southerngraves.blogspot.com 3
 sparklesandsprinkles.blog 3
 spartantraveler.com 32
-sproutshealth.com 1
 st-paulchurch.org 3
 starfort.cocolog-nifty.com 3
 stbasilwriters.com 8
@@ -417,12 +409,10 @@ tolkiendrim.com 3
 topvita.info 2
 toru-music.com 2
 transformationmadeeasy.com 8
-trax2china.com 1
 ts-kk-base.net 1
 tuconimieiocchi.com 1
 universal-press.jp 1
 unixwebhotel.com 1
-unusualtraveler.com 1
 upec.jp 1
 urdailyspot.com 1
 valerie-hansen.com 8
@@ -439,7 +429,6 @@ wecai.org 32
 weddinghacked.com 32
 weddingproceo.com 32
 welcome-baby.info 3
-whiskerdocs.com 1
 winkwinkink.com 1
 winningamerica.net 8
 wochenblatt.cc 2
@@ -454,5 +443,5 @@ yossyarefi.substack.com 8
 yrofthemonkey.com 3
 zero2fivefamily.com 3
 zerxza.com 98
-zombiehunterphd.com 5
+zombiehunterphd.com 4
 zoromenomedama.com 3

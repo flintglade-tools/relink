@@ -1,5 +1,5 @@
 10cm-over.com 1
-10toestravel.com 65
+10toestravel.com 64
 260daysnorepeats.blogspot.com 3
 2backpack.it 3
 3biki.net 2
@@ -48,10 +48,9 @@ biascagne-cicli.it 1
 biav.net 8
 bienvivreavecalzheimer.com 3
 billiasbreslauwriters.com 8
-bioespecie.com 1
 bitsandbitesblog.com 3
 bizquack.com 3
-blacksugartanktop.com 3
+blacksugartanktop.com 2
 blog-wien.at 1
 blog.amirkhella.com 36
 blog.coasterradio.com 3
@@ -62,7 +61,7 @@ blog.sommerfeldsven.de 1
 blog2.hunaki.net 1
 blogindm.blogspot.com 3
 bon-media.de 1
-boourns.net 99
+boourns.net 98
 brainsmatter.com 1
 brainvine.xyz 1
 brianallen.com 2
@@ -73,14 +72,12 @@ buono-sconto.it 1
 burtonstoriesandbooks.com 16
 buybetterproducts.com 96
 cal-vw.com 3
-californiaufo.blogspot.com 1
 callcoachconnie.com 2
 campgroundsalaska.com 3
 carjyo.com 1
 carpocalypse.de 3
 carrietalbottink.com 3
 ch.myonlinegolfclub.com 1
-cheatsheetlife.com 1
 chiasepts.com 32
 chiliandsweet.com 3
 chipsanddips.substack.com 8
@@ -127,8 +124,7 @@ edmonkey.com 32
 eiga-pop.com 1
 elitecosplay.com 3
 endure.digital 32
-erictippetts.com 3
-ernieball.mx 1
+erictippetts.com 2
 esl.applematters.com 1
 esmarthomehelp.com 1
 evolutedesign.com 2
@@ -163,7 +159,6 @@ gosleepusa.com 32
 gqcanimes.com.br 1
 guchopoi.com 1
 guide2abs.com 2
-guideforketodiet.com 1
 happybellyfish.com 3
 hayashi-jurist.jp 1
 healacupuncture.co.uk 16
@@ -175,14 +170,11 @@ hhesse.de 1
 hhirox.com 1
 hoga-pr.de 1
 hollywoodlostandfound.net 3
-homendgarden.com 1
-houseofgein.com 1
 housewifehacking.com 3
 hownottobeafraid.com 8
 howweflourish.com 3
 hpc.iqyeohan.mitarashidango.com 1
 humansurvival.es 1
-hypnosistacticsguide.com 1
 i-like-weekends.com 3
 iammommylhey.com 33
 idamanabu.com 1
@@ -213,7 +205,6 @@ joehxblog.com 1
 joeiruka.com 1
 julialynnrubin.com 8
 jwfacts.com 2
-jyotiskitchen.com 1
 k-todd.squarespace.com 8
 kaidra.seesaa.net 1
 kakeibosyufu.xyz 1
@@ -245,7 +236,6 @@ licca-life.blog.jp 1
 lifeisbetterwithtea.com 96
 lifewithinthepages.com 16
 liftedkeys.com 1
-limassolskateschool.com 1
 lisamensing.blogspot.com 33
 litparapluie.biz 3
 lizardkeybook.com 3
@@ -297,7 +287,6 @@ naocky-charicamp.com 3
 neco-travel.com 2
 new-design-times.com 2
 news.srytk.com 1
-newsbudz.com 1
 newsreports.com 3
 nobunobu1717.site 1
 nolivenolife.com 1
@@ -374,7 +363,6 @@ shesgotcontent.com 1
 shindailog.com 3
 shinji-spirits.net 1
 simone-bellenasion.com 3
-simons-world.at 1
 simplyfreshdinner.com 3
 simplysnickers.blogspot.com 1
 sirataki1085.com 1
@@ -396,7 +384,6 @@ stephaniekiel.de 1
 stephenevansjordan.com 8
 stevealdous.co.uk 16
 stevehuffphoto.com 3
-stockingstuffersforeveryone.com 1
 strugglinginvestor.com 34
 styleforahappyhome.com 34
 superbarbicane.com 3
@@ -427,7 +414,7 @@ thebilliardsguy.com 1
 theblessingsbutterfly.com 3
 thebodyblaster.com 32
 thebookknoll.blogspot.com 1
-thecookwaregeek.com 99
+thecookwaregeek.com 98
 thehecticvegan.com 1
 themusiconomy.com 1
 theohiotravelguide.com 8
@@ -443,20 +430,18 @@ tobachan.com 3
 tofualan.net 3
 top4x4sites.co.uk 1
 torekin.com 3
-totalyouthandbeauty.com 1
 totonoesan.com 3
 tourplusone.com 1
 tourradar.com 2
 translatorstartguide.net 3
 transplantedlife.com 1
-travellingfoodie.net 3
+travellingfoodie.net 2
 treehousewriters.com 24
 trustedbrandreviews.org 32
 trustedservice.ru 32
 tsukkymoon.com 1
 tsurara-sokuho.com 3
 ucpress.edu 8
-ugoprep.com 1
 ukiukiburogu.com 1
 ultimate-guide-to-greek-food.com 3
 underground.ie 32
@@ -472,7 +457,6 @@ vinsman.com 2
 wafp-k.net 3
 walkover.org 1
 was-maenner-wollen.de 128
-waterheaterreviewssite.com 1
 wearmystory.com 32
 weihnachtsdekobasteln.de 3
 wellwisewoman.com.au 528

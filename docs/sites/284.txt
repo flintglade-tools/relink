@@ -1,4 +1,3 @@
-0-karablog.com 1
 2022.kgforum.info 1
 3xsunshine.blogspot.com 16
 4-chomebase.main.jp 3
@@ -51,7 +50,6 @@ blog.mysweetpetunia.com 96
 blog.vebnox.com 32
 blog.watappo.com 1
 blogershin.link 1
-blogtimesherald.com 1
 bloodymaryobsessed.com 1
 blue-zone-life.com 1
 boat-angling.co.uk 3
@@ -139,7 +137,6 @@ ethicalrevolution.co.uk 32
 every-wan.com 1
 everydayketogenic.com 97
 ezsleeptraining.com 32
-fabulouspasta.com 1
 familienschnack.de 3
 famousfoodies.com 3
 fareedzakaria.com 8
@@ -168,7 +165,6 @@ gothridgemanor.blogspot.com 1
 gpsathletes.com 1
 guenstig-urlaub.biz 128
 gunmann.com 96
-gurio.work 1
 gwadaplans.com 1
 gweninlove.blogspot.com 33
 gzi.ryohn.zouri.jp 1
@@ -185,7 +181,6 @@ healthynewz.co.uk 3
 heenan.me.uk 1
 hendyirawan.com 1
 herecomesababy.com 34
-hglc.org.mx 1
 hikikomori-channel.com 3
 hilltoppups.com 1
 hisky.de 1
@@ -209,7 +204,6 @@ indiepopradio.co.uk 1
 info.optiontoprofit.com 1
 infographiclist.com 32
 innnet.de 32
-ipassfinanceexams.com 1
 ithappenedonthewaytowar.com 8
 jac-okeeffe.com 16
 jan.white.shimazu-yoshihiro.net 1
@@ -220,18 +214,17 @@ jc-nangis.clubeo.com 2
 jcouncil.org 8
 jeffgarvinbooks.com 10
 jehannedubrow.com 8
-jenah.com 35
+jenah.com 34
 jeremymanson.blogspot.com 2
 jilloutside.com 3
 jin-kawagutsu.com 1
 jmnewcomb.blogspot.com 6
 johannamoritz.com 1
-johnallegro.org 7
+johnallegro.org 6
 johotaxi.com 1
 joodsactueel.be 16
 jordanyachts.com 3
 joshuaspodek.com 24
-jotayu.com 1
 jovialeventsca.com 1
 jpnspot.com 2
 juxtin.com 3
@@ -240,7 +233,6 @@ kabukabuddt.com 3
 kahlmi.com 32
 kaosklub.com 2
 katherinepreston.com 8
-kbomedia.com 1
 kc.ska.org 4
 kdrm.biz 3
 kindagious.com 1
@@ -259,7 +251,6 @@ labibliofila.blogspot.com 16
 lacavernedesastuces.fr 1
 lagnis.com 32
 lalisonheller.com 8
-latestcameras.co.uk 1
 laudetdominum.blogspot.com 2
 lebmetal.com 1
 lectinfreerecipes.com 32
@@ -300,7 +291,6 @@ minimumode.com 2
 miqueiasvieira.com.br 3
 miraclemakermom.com 99
 mittelerde-portal.de 2
-modernmornings.com 1
 momfessionals.com 32
 momofwarhearmyroar.com 99
 money-mikeneko.com 1
@@ -312,7 +302,6 @@ mydearsabrina.com 10
 myfriendstacy.com 1
 myhalalkitchen.com 55
 myheartbelongs2books.blogspot.com 9
-myindoorgrowsystems.com 1
 myjosanna.com 2
 mysweetsleeper.com 96
 nantokanaruyo.com 1
@@ -405,7 +394,7 @@ spanishscholar.com 16
 spencervillechamber.com 1
 ssdpaki.la.coocan.jp 3
 stage-income.stagenot.live 32
-stage.herstellerseite.de 3
+stage.herstellerseite.de 2
 stevezanella.com 2
 stitch-sketch.com 1
 suisanrin.com 3
@@ -429,14 +418,13 @@ thedoityourselfworld.com 32
 thedotshopgallery.com 64
 thegayuk.com 3
 thegrapepursuit.com 32
-therby.com 1
 therehomesteaders.com 1
 thewellbeingcollective.com 16
 thiscuratedhouse.com 96
 thisgirlcan.com 8
 tidgubi.com 3
 timetravelingfashionista.com 8
-timewarpwife.com 3
+timewarpwife.com 2
 timsrabbits.com 2
 todddurkin.com 2
 topic-web.com 1
@@ -446,7 +434,6 @@ transpost.in 1
 trashtocouture.com 32
 travelingwiz.com 32
 travelwithtmc.com 32
-tryexcept.com 1
 tsurikichitakashi.com 3
 turkticaret.net 32
 uk.wordpress.org 32
@@ -461,7 +448,6 @@ vanunddavon.de 1
 vegan-japan.com 3
 veganbeautyaddict.com 96
 vegannook.com 3
-veganoga.com 1
 verdienegeld.at 130
 viaggiosoloandata.it 1
 viajandosobrelibros.com 16
@@ -475,7 +461,6 @@ weightloss.exactnewz.com 32
 wellnesswithinyourwalls.com 64
 welt-held.de 2
 wessexarch.co.uk 16
-whatsupaugusta.com 1
 whiskyfanblog.de 3
 whydoelephantshavebigears.com 3
 wildsongwriter.com 1

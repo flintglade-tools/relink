@@ -1,9 +1,7 @@
-1017jackfm.com 1
 101reviewhub.com 3
 1023thebullfm.com 1
 14delta.com 3
 1820settlers.com 16
-abhishekblog.com 1
 acrylgiessen.com 2
 acteurdevotrevie.be 2
 acuchatt.com 2
@@ -12,7 +10,6 @@ afcwatch.com 3
 africadb.info 3
 agreaterdate.com 1
 alanjacobson.com 8
-alexgrowsup.com 1
 algonquinroundtable.org 8
 alittlegreenvalley.blogspot.com 16
 americanheroshow.com 8
@@ -29,7 +26,7 @@ artofconrad.weebly.com 1
 attorney.elderlawanswers.com 8
 austinkleon.com 15
 aviatorshangout.com 1
-awholenewworld.blog 33
+awholenewworld.blog 32
 babapandey.com 3
 babym-hk.com 16
 bakingbites.com 10
@@ -37,7 +34,6 @@ baltimorecrime.blogspot.com 1
 barebutikker.com 128
 bdc.de 1
 beautyjunkies.square7.ch 3
-beginnersewingprojects.com 1
 bencreate.com 3
 best-biketours.com 1
 bho.wordpress.org 32
@@ -58,19 +54,17 @@ boostyourphotography.com 3
 bostonferments.com 8
 brandylanepublishers.com 8
 brennanhealerprague.com 3
-brunnentreff.de 1
 buecher.ueber-alles.net 19
 buybook.ba 8
 bwone.com 1
 bymasselyn.com 32
 cabogringopages.com 32
-camerashuttercount.com 1
 camping-usa.com 2
 catalintenita.ro 16
 cecpta.org 1
 cerchio.com 3
 chaga.blog 2
-chainsawjournal.com 33
+chainsawjournal.com 32
 changedbychance.com 8
 chicagobirdalliance.org 8
 chocons.com 2
@@ -91,7 +85,6 @@ coolerkitchen.shop 2
 copinedebile.blogspot.com 1
 cordie-design.de 3
 corsidiprimosoccorso.com 1
-craft-day.com 1
 craftslaw.com 2
 craftyourself.de 3
 crapemyrtleguy.com 2
@@ -130,7 +123,6 @@ etotakashi.blogspot.com 3
 eucorredorderua.com.br 130
 evn-cbd.com 32
 executrixie.com 1
-familystampingfood.blogspot.com 1
 fashion-kitchen.com 226
 fetchrex.com 3
 figure-collector-residence.com 3
@@ -144,11 +136,10 @@ freeride-blog.de 128
 frommipov.blogspot.com 24
 fstopics.com 1
 ga-police.com 1
-gamerswiz.com 1
 gerrymccullough.co.uk 17
 getfinaltake.com 32
 glamoursister.com 130
-goodknitkisses.com 101
+goodknitkisses.com 100
 gosciencekids.com 19
 graceandgoodeats.com 2
 grillen-online.de 131
@@ -171,7 +162,6 @@ hotetu.net 1
 hotflashinc.com 32
 hsmt-web.com 3
 humboldtca.com 2
-huntingpartner.com 1
 iagovar.com 1
 ibafralife.com 2
 icecream-cafe-music.com 1
@@ -214,7 +204,7 @@ kartoffelstampf.com 3
 katedanielle.com 35
 kcampbellnutrition.com 35
 keep-smiling8.com 1
-keepupwithusjones.blogspot.com 3
+keepupwithusjones.blogspot.com 2
 kenchikku.com 1
 kiatang.blogspot.com 3
 kidlitcraft.com 8
@@ -240,7 +230,6 @@ ljsedgwick.xyz 32
 locosporcorea.com 32
 lorenauriarte.com 48
 lostinbordeaux.com 3
-lovefromtuscany.com 1
 lovehkfilm.com 32
 lovekntknk.com 1
 loydwilliamson.com 33
@@ -273,7 +262,6 @@ moneytalk.tokyo 3
 montviso.de 128
 morbidanatomy.org 20
 moreandnewreading.e-monsite.com 1
-msmetroballet.com 1
 musica.maetel.info 5
 mydiyagrifarm.com 34
 mylittlerobins.com 3
@@ -332,7 +320,7 @@ premium.capitalmind.in 3
 productiveblogging.teachable.com 64
 programyourremote.com 1
 prostecip.com 1
-proverbialhomemaker.com 97
+proverbialhomemaker.com 96
 pulcherest.com 1
 pullthatcork.com 33
 puratto.net 1
@@ -373,7 +361,6 @@ simplysewingstudio.com 32
 skandinavische-krimis.com 3
 skipandjump.co.uk 2
 smathewss.com 8
-smokeandvanilla.com 1
 sometechnews.com 32
 sonicnook.com 96
 sophiebrickman.com 8
@@ -420,7 +407,7 @@ thejazzlab.com.au 32
 themikediamond.com 8
 thenotoriouspie.com 96
 theoutdoorhunter.com 3
-theskinnyconfidential.com 353
+theskinnyconfidential.com 352
 thewinewiz.org 8
 thinking.physio 16
 tigerbillsdrumbeat.com 1
@@ -432,13 +419,11 @@ travelxbritt.com 32
 trend-dream.com 1
 trendjam.de 130
 triciagast.com 3
-tricityregionalchamber.com 1
 tsenblognosusume.com 3
 tulinhduong.com 1
 tuttocalciodilettanti.com 1
 tvgrapevine.com 33
 tweezlereads.blogspot.com 10
-ubittoblog.com 1
 ukulelemad.com 3
 umpc.yublog.com 3
 uninventedcolorsphotography.com 64
@@ -447,7 +432,7 @@ uprootedtraveler.com 3
 uproryus.com 1
 urbanoreganics.com 32
 utopista.net 3
-vacuumonautopilot.com 33
+vacuumonautopilot.com 32
 vapezine.jp 97
 veselo.info 2
 visionias.net 3

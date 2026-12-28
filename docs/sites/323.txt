@@ -1,12 +1,9 @@
-1001gardens.org 1
 100suspense.com 2
 29udon.com 3
 4bambi.com 3
 adamlazarusbooks.com 8
 adobe.com 32
 adventurousmiriam.com 3
-aircleaner.org 1
-airfryerrecipes.the-recipe-exchange.com 1
 aiship.jp 1
 aisleseatbooks.com 9
 ajiwai.com 1
@@ -26,7 +23,6 @@ anatasidai.com 1
 ancestoryarchives.com 3
 angelamisaacs.com 8
 anglophone-direct.com 3
-animallama.com 1
 animaltopia.blogspot.com 7
 animekabegami.com 1
 anitaaufreisen.at 3
@@ -34,7 +30,6 @@ annecundiffrd.blogspot.com 3
 aozorashikou.com 3
 apablog.cocolog-nifty.com 1
 archive.nt-greek.net 1
-arsenalreviewusa.com 1
 artcohenauthor.com 8
 artisthue.com 96
 asacp.es 32
@@ -48,7 +43,6 @@ bbs-mali.snowpatrols.at 3
 beingshivam.in 1
 beneathmyheart.net 3
 bestdigitalpiano.net 1
-bestwirelessbluetoothheadphones.com 1
 bichonsandbuddies.com 4
 birthstone.i1i1i.net 1
 biyoseikei.net 1
@@ -58,7 +52,7 @@ blog.f420.jp 3
 blog.ignaciobaixauli.com 3
 blog.intracker.net 1
 blog.msconsulting.jp 1
-blog.thediscoverer.com 65
+blog.thediscoverer.com 64
 blogon.kojimasuda.com 3
 blogs.kingtechiz.com 1
 blogs.mat.ucm.es 2
@@ -86,8 +80,6 @@ castelnaudary.fr 1
 catfishstew.baseballtoaster.com 2
 cathywhite.co.uk 2
 charisscofield.com 3
-charlimarie.com 1
-cheapasf.blogspot.com 1
 chinaresidencies.com 8
 churchlead.com 1
 cid.hikaku.tabigeinin.com 1
@@ -99,7 +91,6 @@ clpblog.net 3
 club-jouet.fr 131
 club386.com 3
 coldwargenerator.com 32
-comparescope.com 1
 connektar.de 4
 conniekingreyanderson.com 8
 cookeojbh.fr 1
@@ -118,8 +109,7 @@ dbbd.sg 16
 de.merq.org 4
 deep-purple.it 131
 dianabraybrooke.com 1
-dinosaurtraining.com 1
-dishadiscovers.com 33
+dishadiscovers.com 32
 documentarygift.com 1
 donmono-hakumai.com 1
 dorsetgardenrooms.co.uk 1
@@ -127,7 +117,6 @@ drandyparker.com 8
 dreamupdesign.org 1
 drmommasays.com 1
 easynetguide.de 1
-edgunleshiy.com 1
 edreams-partners.com 128
 eiga.saitama.blue 3
 eikaiwaholland.com 2
@@ -153,7 +142,6 @@ faimdumonde.kyuran.be 2
 fargoquads.com 3
 fauxsho.org 96
 favemom.com 3
-feel-goodies.com 1
 fglaysher.com 8
 filmplusgear.com 1
 finanzpolster.com 2
@@ -168,7 +156,6 @@ freefromg.com 3
 freely0022.com 1
 fudousan-jisho.com 3
 fugutabetai.com 3
-funfunds.in 1
 gasket-kit-a.hondapartscatalog.com 2
 gbpublishing.co.uk 528
 getsoundproofing.com 1
@@ -177,7 +164,6 @@ gizchina.com 96
 glibertarians.com 32
 glicemia.net 1
 gordonzuckerman.com 8
-gotchacapitalism.net 1
 gr8lodges.com 3
 grandereveuse.fr 3
 gratiaproject.com 3
@@ -203,7 +189,6 @@ hirohonshuku.com 5
 hitparades.it 128
 hofmann-photography.de 1
 homeztale.com 1
-howtocleanyourtinfoilhat.com 1
 humanists.uk 4
 huronconsultinggroup.com 24
 ibiza-nachrichten.de 129
@@ -256,12 +241,10 @@ lavenir-dojima.jp 3
 leadoptimize.com 2
 lemire.me 1
 letsgomum.com.au 32
-letuslearnonline1.blogspot.com 1
 leuven.start.be 128
 lifehack-cafe.com 1
 lifemater.com 2
 lilysbookmark.blogspot.com 17
-lindastade.com 1
 linuxhelp.blogspot.com 4
 linuxmini.blogspot.com 2
 littafi.com 16
@@ -297,8 +280,7 @@ modernknight.org 2
 mommahealth.com 7
 moneyandfinancemagazine.com 1
 monsieurcuisineplus.es 1
-motorsage.blogspot.com 1
-mountaintripper.com 3
+mountaintripper.com 2
 mundialdopalmeiras.com 1
 mvno-navi.com 3
 mybestdecisions.com 3
@@ -331,7 +313,6 @@ offerteviaggionline.it 128
 ohy.sses.shakunage.net 1
 onikumura.com 1
 onlinecityguides.com 35
-onlythebible.com 1
 optimalgewicht.de 2
 osprice.com 1
 ourwholevillage.com 3
@@ -354,7 +335,6 @@ produit-de-beaute.guide 3
 ptfinalexam.com 3
 pts-anchor.com 1
 pudderdaaserne.dk 128
-puertopixel.com 1
 pugetsystems.com 4
 quellochepiaceavaleria.com 1
 quiltmoxie.com 100
@@ -403,7 +383,7 @@ staylocal.org 8
 stephsureads.blogspot.com 8
 stollberg-erzgebirge-regional.de 3
 strawberriesforsupper.com 3
-sublimehorror.com 3
+sublimehorror.com 2
 success.com 34
 successwithtrecia.com 32
 summitzero.com 1
@@ -415,13 +395,11 @@ talk.ernestchiang.com 3
 tamail.life 1
 terminallance.com 8
 tessyquin.blogspot.com 16
-theculturechronicles.com 1
 thedailybiblejournal.com 3
 thedominionproject.com 2
 thefunkystitch.com 1
 thegirdleofmelian.blogspot.com 16
 thehermeshomestead.com 3
-thepubliceditor.com 1
 theschoolspeechtherapist.com 3
 thewvsr.com 3
 timstaplesbook.com 8
@@ -453,8 +431,6 @@ violet-duck-p4xr.squarespace.com 8
 vogtland-zauber.de 1
 vttcamp.com 3
 wabisabinutricion.com 1
-walden-photography.com 1
-wanichan.com 1
 wasakolife-blog.com 3
 wasistlos.waldemarstoffel.com 6
 weak-weapon.com 3
@@ -473,8 +449,7 @@ xpguild.com 3
 xtremefpv.net 1
 yadimnav.com 32
 yama-ari.net 1
-yappylife.com 3
-youngwildandthrifty.weebly.com 1
+yappylife.com 2
 youreptiles.com 3
 yourstrulyrebecca.com 32
 yugioh-forum.com 3

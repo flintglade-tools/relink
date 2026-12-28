@@ -4,7 +4,7 @@ Amazon's old product boxes and product images don't load any more. The servers b
 
 Relink rebuilds it, with your tag and in the same country's shop. **[Look up your site or paste a page](https://flintglade-tools.github.io/relink/)**
 
-In the October to December 2026 Common Crawl, 151,422 sites still link to those boxes.
+In the October to December 2026 Common Crawl, 138,557 sites still link to those boxes.
 
 ## Three ways to use it
 
@@ -40,6 +40,6 @@ Amazon closes affiliate accounts that go quiet, so check yours is open first.
 
 ## Where the site list comes from
 
-`docs/sites/` lists 249,152 sites that link to a dead affiliate address, taken from the host-level [Common Crawl web graph](https://commoncrawl.org/blog/host--and-domain-level-web-graphs) (crawls 2026-43, 47 and 51). It says a site links there. It doesn't say how often.
+`docs/sites/` lists 239,229 sites that link to a dead affiliate address, taken from the host-level [Common Crawl web graph](https://commoncrawl.org/blog/host--and-domain-level-web-graphs) (crawls 2026-43, 47 and 51). It says a site links there. It doesn't say how often. Sites that only load Amazon's old `z-*` scripts aren't counted as having boxes, because most of those scripts sent readers to their own country's shop and never showed a box.
 
 Made by Flintglade. MIT.

@@ -2,7 +2,6 @@
 2015.nipponconnection.com 4
 30holding.com 1
 35navi.com 1
-3dprinterrepairsnearme.co.uk 1
 5thingsconsulting.com 1
 a-tlog.com 3
 abeginnersguidetoparadise.com 8
@@ -25,7 +24,6 @@ annamazzola.com 528
 appmyhome.com 97
 apprenti-photographe.fr 3
 aquabecool.com 3
-archerydude.com 1
 asashi-blog.com 3
 astudioarchitect.com 1
 attuned.ai 2
@@ -67,7 +65,6 @@ bybjorn.com 4
 canistervacuumcleaner.net 1
 celeste-alpha.com 1
 chasingtheunknown.com 2
-cheerfulcook.com 1
 cheeses.kashrut.com 3
 chicadita.com 3
 chinabay.es 64
@@ -129,10 +126,8 @@ flameslegends.blogspot.com 1
 floblog.info 3
 florencedailynews.com 4
 fluidityoftime.blogspot.com 16
-forgottenprops.warbirdsresourcegroup.org 1
 franciscoaragon.net 8
 frankandoph.com 1
-franlaff.com 1
 free-diy-plans.com 2
 freedomlover.de 3
 fsotreview.com 3
@@ -140,18 +135,16 @@ fullweb.jp 1
 fun.happybabyness.com 1
 funderstanding.com 3
 geekao.com 1
-geekphilip.com 1
 geektravelguide.net 3
 getautomated.net 3
 getdomesticviolencehelp.com 3
 giantech.jp 1
 giantstool.com 3
-glutenfreesupper.com 65
+glutenfreesupper.com 64
 go.wpopas.fi 32
 godis.tlc.org 4
 goditalia.net 1
 golestankids.com 1
-golfreviewpoint.com 1
 gotopia.tech 16
 gradspot.com 2
 greatlakesbass.com 36
@@ -172,7 +165,6 @@ headingforthehills.com 3
 healthynaturaldiet.com 35
 heartleafjapan.com 1
 helenleebooks.com 8
-helpdoco.com 1
 hi-kanpai.com 1
 highherstory.com 99
 himabaito.com 1
@@ -181,7 +173,6 @@ hoheto.jp 1
 hollywoodsgoldenage.com 1
 hotelsname.com 35
 how-to-brew.coffee 3
-hudsonvalleycountry.com 1
 hungryhookprimitives.blogspot.com 1
 hurra-draussen.de 3
 ichigo-lib.org 3
@@ -194,7 +185,6 @@ infostar.com 1
 inkfishbooks.com 8
 iro-color.com 3
 iss-schlau.de 1
-isthatreallyok.com 1
 itamiwake.com 3
 jaddess.com 16
 jeanetteminniti.com 8
@@ -223,7 +213,7 @@ kayandcoweekends.com 67
 kaze-design.com 1
 kb.sparkbooth.com 4
 keizaiwoyomu.livedoor.blog 1
-ketodietmom.com 33
+ketodietmom.com 32
 ketosanteplus.com 2
 kidactivitieswithalexa.com 35
 king-ao-pong.cocolog-nifty.com 1
@@ -258,7 +248,6 @@ lydiasfoodblog.de 3
 malaysiaminilover.com 1
 mamasnote.jp 3
 marccarey.co.uk 3
-marjoriesarnat.com 1
 marthahodes.com 8
 martinacelegato.it 1
 marvel-legends.com 32
@@ -281,11 +270,10 @@ mobilehealthcomputing.com 3
 momenvy.co 35
 money-kanri.com 2
 monmouthshirelife.com 3
-moreforlessonline.com 3
+moreforlessonline.com 2
 muenchen.babynews.de 128
 muetterberatung.de 3
 mummyfriends.com 3
-music4care.com 1
 musiclessons.com 2
 musingsonmichaelcrichton.com 256
 my-riddles.com 3
@@ -300,13 +288,13 @@ naturalskinrx.com 3
 negocioserenda.com.br 3
 nft.marugeriswitch.com 3
 ninetypes.co 1
-notesandvolts.com 5
+notesandvolts.com 4
 noukiyatakao.com 3
 np2c.co.nz 32
 npo.ainomi.com 3
 nyama-sensei.com 1
 ocapologist.blogspot.com 2
-offbeatgreece.com 97
+offbeatgreece.com 96
 online-broker-vergleich.org 128
 oraedance.com 1
 oranje14.net 3
@@ -322,7 +310,6 @@ peritare.blogspot.com 1
 personalityhacker.com 3
 phillippagregory.com 8
 pianetagratis.it 128
-piao.tips 1
 politicahora.es 1
 pon-blog.com 1
 popdose.com 263
@@ -344,7 +331,6 @@ redbricktown.com 3
 reisroutes.nl 2
 rene.glembotzky.com 2
 responsivewebsitedesign.me 32
-retroonly.com 1
 revsoc21.uk 16
 rino-soup.com 1
 rispair.com 1
@@ -393,7 +379,7 @@ sukao.cocolog-nifty.com 1
 sukuyomi.net 1
 survive-tactics.com 1
 sustainablehabitats.org 4
-suzumarix.com 3
+suzumarix.com 2
 sweetbriardreams.blogspot.com 1
 swoopcart.in 3
 tabisuru-ki.com 3
@@ -410,7 +396,7 @@ thecitychurch.org.uk 16
 thecraftytherapist.com 96
 thedivorcemagazine.co.uk 16
 theflaw.org 8
-thegoandroid.com 3
+thegoandroid.com 2
 thegraytergood.net 24
 thekinnardhomestead.com 1
 thenourishedcoeliac.com 2
@@ -428,7 +414,6 @@ tornad-renaijyuku.com 3
 toushi.knaka00.com 2
 toysaretools.com 39
 travelpea.com 32
-trembelingart.com 1
 trigger110.net 3
 tvojetrenerka.cz 1
 twilightru.my1.ru 32

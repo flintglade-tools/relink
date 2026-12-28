@@ -24,7 +24,6 @@ alwaysabooklover.blogspot.com 27
 amanda-gruenschild.de 16
 andrewzimmern.com 3
 android-er.blogspot.com 3
-ankysbookbubble.blogspot.com 1
 annamurrayauthor.blogspot.com 1
 annenewgarden.com 8
 appamatix.com 1
@@ -36,7 +35,6 @@ auiphone5.hajimete-no.com 2
 automotive.communities.internetrader.com 3
 aws2000.net 3
 b.lightfulproject.jp 3
-b4ubuild.com 1
 baaam.se 128
 babord.fr 3
 babyfloh.de 128
@@ -85,12 +83,11 @@ cellularrepairschool.com 2
 cewpins.com 32
 cherrydragoon.com 16
 cherylasmith.com 3
-chicagojobscafe.com 1
 choiceofgames.com 8
 christcenteredmall.com 290
 christian-faure.net 6
 christinapoersch.com 1
-chromebookcovers.com 3
+chromebookcovers.com 2
 cinema.com 1
 clara.imslp.org 4
 classicmotorhomeowner.com 3
@@ -102,15 +99,13 @@ confusionic.hatenablog.com 3
 connelly.book-lovers.net 3
 controle2gestion.net 3
 cooking.bbshin.jp 1
-cookingwithcurls.com 33
+cookingwithcurls.com 32
 corkgraham.com 1
 craftymum.blog 1
-creativeartnsoul.com 33
+creativeartnsoul.com 32
 crochetkari.com 97
-crockpotcooking.the-recipe-exchange.com 1
 cruwys.blogspot.com 3
 cwguy.com 3
-czieltslegend.com 1
 daandi.at 1
 danpontefract.com 24
 debbieschlussel.com 3
@@ -127,7 +122,6 @@ duffydossier.com 2
 duocarns.blogspot.com 5
 dustinperkins.com 2
 e-volunteerism.com 4
-easybasicphotography.com 1
 ec2-35-170-140-82.compute-1.amazonaws.com 2
 eco-worthy.com 32
 edepot.com 1
@@ -150,7 +144,6 @@ f1kaigai.com 3
 fargomoorheadarea.com 3
 feinschmeckerblog.de 7
 filament72.com 32
-foodcoupons.net 1
 forchrome.com 3
 fourgreenacres.com 2
 fromangelsangle.com 1
@@ -169,7 +162,6 @@ golfen-preiswert.de 130
 goraku-library.net 3
 gracefulboot.com 3
 grandadscookbook.blogspot.com 32
-greatcoffeebrewers.com 1
 guidedbydestiny.com 32
 ha.livedoor.biz 1
 haarschneidertest24.de 2
@@ -201,7 +193,6 @@ hyderabadiz.blogspot.com 1
 ibizoboi.net 8
 ideanotes.jp 1
 igarashi-honpo.net 3
-imagevine.com 1
 imakokoeigo.com 3
 imustan-16.com 3
 incomeschool.com 32
@@ -212,12 +203,11 @@ inetility.com 3
 infoaikido.com 3
 insurabbit.com 3
 irohameguri.jp 1
-irol.shaabconsulting.com 1
 iwebhp.com 3
 jamesstewartauthor.com 8
 jan-ho.de 1
 jane-davis.co.uk 539
-jannyorganically.com 97
+jannyorganically.com 96
 jasminefogwell.com 16
 jibunshicafe.net 3
 jiwasoku.com 1
@@ -248,7 +238,6 @@ knowledge.sayabo.com 3
 kochkompass.de 1
 kougo-aki.com 1
 kousui.info 1
-kratosbi.com 1
 kururu-owl.com 3
 lagerholm.com 1
 lazydaylit.blogspot.com 16
@@ -275,7 +264,7 @@ mahitonmaru.com 1
 mainehomeeducation.com 3
 maison-jardin.info 3
 maisonpaille.brunet.fr 2
-makelifelovely.com 35
+makelifelovely.com 34
 makemendel.com 3
 makethingspersonal.com 3
 mandarinplayground.weebly.com 1
@@ -310,7 +299,6 @@ motoki-design.co.jp 32
 mpjzine.com 4
 mrlifechanger.com 16
 muikadou.com 3
-my.adilcoin.com 1
 myhomeandtravels.com 2
 mymoderncookery.com 3
 mynumber-bbs.com 2
@@ -327,11 +315,10 @@ notichollos.es 1
 nuklearpower.com 2
 nwhorsesource.com 3
 office-tagami.cocolog-nifty.com 1
-offpathtravels.com 33
+offpathtravels.com 32
 onlywanderlust.com 3
 oodlesofbooks.blogspot.com 19
 ooze.com 3
-orchidandbees.com 1
 orthomolecularmedicine.tokyo 1
 ourcouponbook.com 32
 ourexternalworld.com 3
@@ -420,8 +407,6 @@ temperate-rainforest-facts.com 2
 tes-blog.com 3
 the30dayva.com 3
 theanxioustruth.com 16
-thecomputerladyonline.com 1
-thegeeksdaily.com 1
 theintrovertentrepreneur.com 15
 theloresociety.com 1
 themarketingmompreneur.com 32
@@ -442,7 +427,7 @@ triathlon.style 3
 tulinkblog.com 1
 tvmeg.com 1
 twofishdivers.com 1
-untolditaly.com 99
+untolditaly.com 98
 vakantieonline.startbewijs.nl 128
 valentinacomiti.it 128
 vancouversignaturesounds.com 16

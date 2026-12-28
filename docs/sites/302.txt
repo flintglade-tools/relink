@@ -58,7 +58,7 @@ bottlerocketscience.blogspot.com 3
 bougerv.com 32
 brainsofsteel.co.uk 1
 brickarchitect.com 1
-burtonavenue.com 97
+burtonavenue.com 96
 burzipari.com 32
 butnoidea.co.uk 2
 buttercreamparties.com 3
@@ -85,11 +85,9 @@ craftandconnect.co.uk 32
 createtwodestroy.blogspot.com 32
 crossfitnola504.com 32
 crossingthechasmbymoore.com 8
-crunchandcream.com 1
 cuentosdepoe.com 1
 currentcatalog.com 32
 cutanews.com 3
-dailyquotesbank.com 1
 dalkita.com 3
 darkparables.blogspot.com 3
 dashes.com 3
@@ -105,7 +103,6 @@ devfaq.fr 1
 diloreti.com 2
 directorjewels.com 96
 directoryofsport.com 7
-disnerdmoviechallenge.com 1
 diybookbinding.com 3
 dizgraceland.com 3
 dococa.cocolog-nifty.com 5
@@ -167,7 +164,6 @@ gregoryvarghese.com 2
 griechische-inselwelt.de 128
 gtjh.info 1
 guycollege.com 3
-gwct.org.uk 1
 hardworker.jp 3
 harlemcondolife.com 2
 harutea.net 3
@@ -230,7 +226,6 @@ learnchordmelody.com 1
 leatheryenta.com 3
 legacy.lotl.com 1
 letsallbekind.com 8
-letstalkdata.com 1
 libridascoprire.it 3
 liebenwalde-regional.de 3
 lifelesshurried.com 3
@@ -281,7 +276,6 @@ nashipanblog.com 1
 nattsumade.com 3
 naturalhealthreference.com 33
 naturalremedieshome.com 64
-navigatornick.com 1
 nayami-manual.com 3
 neuseeland-ezine.de 1
 nickthrolson.com 97
@@ -310,7 +304,6 @@ otasanchiblog.com 3
 ouchi-tip.com 1
 ourfreakingbudget.com 35
 pacscenter.stanford.edu 8
-paganheartinmaine.com 1
 pariksharanniti.com 1
 paris-friendly.fr 128
 passportkings.com 1
@@ -318,7 +311,6 @@ pastelbokeh.blogspot.com 96
 patriciareis.net 2
 peaksandpuddles.com 1
 petshaunt.com 3
-phenomenonmysteries.com 1
 philo.de 1
 piedparasol.com 3
 pigofthemonth.com 3
@@ -360,8 +352,8 @@ sharilevitin.com 3
 shoroji.com 3
 shougainenkin-self.com 3
 sidoc.com 1
-silvernecklacechain.com 33
-simpledecoratingtips.com 33
+silvernecklacechain.com 32
+simpledecoratingtips.com 32
 simpleecology.com 4
 sinku8314.com 1
 small-business-graphic-design.com 3
@@ -371,14 +363,12 @@ smartsportstrader.com 1
 speed-math.com 2
 spikedstudio.com 288
 srainy-bookshelf.com 3
-stableiptv-be.com 1
 stadtroda-regional.de 3
 starlino.com 7
 starsteeds.blogspot.com 1
 stempeline.de 3
 stourbridge.com 1
 strawdogwriters.org 8
-stressfreegardener.com 1
 stubbornmule.net 2
 students.thenegotiationchallenge.org 2
 studioellemarie.com 96
@@ -391,7 +381,6 @@ synthographie.fr 64
 syoshinsya.mydns.jp 3
 tabiburo.com 1
 takenori.info 1
-talonsurvival.com 1
 tanuki3838.work 1
 taramohr.com 14
 tea-happiness.com 2
@@ -418,7 +407,6 @@ theppa.net 2
 theroundcottage.com 3
 thesciphishow.com 1
 theshowsmustgo.online 1
-theveganary.com 1
 theviolinden.co.uk 6
 thewickedwriters.blogspot.com 16
 thrawnrickle.com 1
@@ -444,7 +432,6 @@ vip.kanemoti.info 3
 visionintoaction.de 7
 volleyball.com 3
 voucher-cloud.com.au 16
-voyagesnetwork.com 1
 wagayoga.com 1
 washingtonbeerblog.com 4
 washingtondc.showbizradio.com 1
@@ -453,10 +440,10 @@ wealth-creation-academy.com 3
 weightlossteachers.com 1
 westcoastcitygirl.com 3
 wheresclare.co.uk 3
-whitelanedecor.com 3
+whitelanedecor.com 2
 windowshoppist.com 2
 wingchuncombatives.com 4
-wiredpages.qisoftware.com 3
+wiredpages.qisoftware.com 2
 wolke7ontour.de 3
 womanandhome.com 32
 womohilfe.de 3
@@ -464,6 +451,5 @@ wppremium.co.in 32
 writeroutofresidence.com 16
 writershq.co.uk 16
 xund-vital.at 2
-yokohama-midori-boys.com 1
 yytcm.com 1
 zebrabuch.de 1

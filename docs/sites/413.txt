@@ -47,7 +47,6 @@ blog-bbanzai-life.com 1
 blog-support.jp 1
 blog.bestbuy.ca 2
 blog.brentbrown.com 1
-blog.corgithings.com 1
 blog.ibooki.com.ua 2
 blog.jamesmcanespy.co.uk 2
 blog.livesocket.com 2
@@ -85,7 +84,7 @@ classicmoviemadness.com 3
 classynode.com 3
 cochu.jp 3
 coldbacon.com 2
-collectingcents.com 33
+collectingcents.com 32
 comedybangbangworld.com 8
 conecte-secursos.com 3
 cookingrookie.blogspot.com 1
@@ -125,7 +124,6 @@ economicsofinformation.com 3
 educationtutorialplace.com 1
 edwardjcarlson.com 8
 eeupdate.com 1
-einkochen.info 1
 elmundosefarad.wikidot.com 4
 eln-taka.com 1
 elocuent.com 3
@@ -161,12 +159,10 @@ frugalwoods.com 2
 fukuno.jig.jp 1
 funnyweedvideos.com 1
 futurestradingday.com 1
-ge-mugatukuritai.com 1
 geekrepublics.com 3
 gekirinsensen.com 1
 georgiahunterauthor.com 8
 getcareerhelp.com 34
-giftsmagnet.com 1
 gisu.ac.ug 4
 go-kun.blogspot.com 1
 gofishbaltimore.com 3
@@ -181,7 +177,6 @@ guitaroutrun.com 97
 haircareetc.com 1
 hammerhouseofhorrortvseries.co.uk 1
 harisontexas.com 3
-healthylivingguides.com 1
 hibitoku.com 3
 hikakunet3.com 1
 himazing.com 3
@@ -198,7 +193,6 @@ incountry.blogspot.com 7
 info.petsugargliders.com 3
 insearchofsarah.com 3
 interesting-animal-facts.com 2
-irelandtravelinformation.com 1
 itihaashamarinazarse.com 1
 itsastalavista.com 1
 jackiemariecarr.com 1
@@ -215,7 +209,7 @@ kelrencontre.fr 2
 keytostudy.com 1
 kidsonaplane.com 35
 kiss-gyo.jp 2
-knittingneedleguide.com 33
+knittingneedleguide.com 32
 kpscjunction.in 1
 krasse-geschenke.de 3
 kurzurlaub-ostsee.net 2
@@ -254,7 +248,6 @@ manbunsandmanes.com 3
 mangazuki.biz 1
 maple-trees.com 36
 marlin-arms.com 3
-matsuri37.com 1
 matthewbass.com 1
 matthewpeak.com 1
 maxsklar.com 3
@@ -316,7 +309,7 @@ otherpeoplepod.libsyn.com 8
 outdoormotives.com 3
 outi-kotokoto.chreerfulock.com 3
 pajya.com 3
-panafricanperspective.com 3
+panafricanperspective.com 2
 partylikeacherry.com 97
 passives-einkommen-fuer-frauen.de 3
 passpass.info 3
@@ -327,7 +320,6 @@ peluqueriaikabarakaldo.com 1
 periodicoitalianomagazine.it 128
 peterloveseybooks.com 8
 petulareadsromance.blogspot.com 27
-petupon.com 1
 photogifter.com 96
 photographer.ru 2
 physical-therapy-assistant.org 3
@@ -345,7 +337,6 @@ raghogarhtimes.in 1
 ratedradardetector.org 32
 rationalbelief.org.il 2
 rdcss.com 1
-readyjetroam.com 1
 real.cocolog-izu.com 5
 reeell.com 3
 rehrek.com 3
@@ -362,7 +353,7 @@ saugrin-sonia.fr 2
 sce.ippin.okoshi-yasu.com 1
 se-survival.com 3
 seminarswp.com 32
-several-instruments.blogspot.com 3
+several-instruments.blogspot.com 2
 shannonburkewebsite.com 8
 shannonmuirauthor.com 31
 shannonsgrotto.com 3
@@ -370,7 +361,6 @@ shellbeach.site 1
 sidestorygames.com 1
 signedblake.com 98
 simplynerdymom.com 3
-snappyindy.com 1
 softerhair.com 3
 somejiro-lab.info 3
 southernpeony.com 2
@@ -455,7 +445,6 @@ windowviewblog.blogspot.com 8
 wmuk.org 8
 worldcruiselife.com 3
 worlds-finest-wool.com 3
-wormfarmingrevealed.com 1
 xn--mck0a8dxa4ipb2479ep69c.com 2
 xp-pen.jp 32
 xrl.iqyeohan.mitarashidango.com 1

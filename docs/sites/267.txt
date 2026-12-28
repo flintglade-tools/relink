@@ -1,10 +1,9 @@
 10forward.ae 32
 account.daviderickson.com 2
-actsofgod.cc 33
+actsofgod.cc 32
 adifferentpractice.com 3
 afri-quest.com 3
 ajgreenguitartuition.co.uk 3
-alcremista.com 1
 alessandrastyle.com 1
 alexandredumasobras.com 1
 alexgrecian.com 8
@@ -31,11 +30,10 @@ autresdelices.blogspot.com 1
 aventura4x4marruecos.com 128
 ayatow.com 1
 b-days.org 1
-bailiesaiz.com 97
+bailiesaiz.com 96
 bellwether.org 3
 bergenreview.com 3
 bestadsplugin.com 32
-bestportablephotoprinter.com 1
 bethelgrove.com 1
 betterhealthsolutions.org 35
 bettingtraderblog.com 3
@@ -52,15 +50,13 @@ breadwinneracademy.com 32
 brief-an-den-weihnachtsmann.de 3
 burnout-stress.fr 2
 business-search-abroad.com 3
-ca.incontroldiapers.ca 1
 caitec.com 32
 capitalvineyard.org.nz 16
 cbdsloth.com 32
 ccspca.com 2
-celebratingsunshine.com 1
 celebstyle.jp 3
 cgspectrum.com 16
-cheapandcheeky.com 35
+cheapandcheeky.com 34
 cheatsheet.codeslower.com 2
 chessbase.in 3
 chihotomita.com 3
@@ -68,7 +64,6 @@ chinesewritersusa.org 16
 christianheilmann.com 3
 christiegolemb.com 99
 club.atlascoffeeclub.com 3
-cluelessmoviereviews.com 1
 code73.mydns.jp 1
 codymedina.com 4
 cogollosdeagua.blogspot.com 1
@@ -81,7 +76,6 @@ cross-current.org 16
 cyou-kenko.com 3
 dailymochi.com 16
 dallashudgens.com 8
-danboruman.net 1
 danielprice.info 10
 das-baue-ich-selbst.de 3
 davetdesigns.com 1
@@ -118,7 +112,7 @@ endtodarkness.com 2
 eponymouspickle.blogspot.com 4
 ereaderperks.com 3
 escapetrip.jp 3
-eshcarmel.org 7
+eshcarmel.org 6
 eugeneelybio.com 512
 europeancomics.net 2
 everydayeffectiveness.com 2
@@ -131,14 +125,12 @@ faceoffshow.com 2
 facialexercisecentral.com 99
 faithfulfools.org 8
 fallingleaflets.blogspot.com 8
-famousashleygrant.com 33
+famousashleygrant.com 32
 fashionworldvip.com 1
 federlese.com 2
 feenta.com 35
-fensepost.com 1
 firminc.org 2
 fitaddict.nl 128
-fitnessbash1.com 1
 flashwork-s.com 3
 flawlessdiva.lucylawless.net 4
 flourandfiction.com 3
@@ -243,7 +235,7 @@ libermanet.it 1
 lifeofageekadmin.com 1
 limettengruen.de 3
 litteratur.fr 1
-livingwater.christianchannel.co 3
+livingwater.christianchannel.co 2
 log-homes.thefuntimesguide.com 33
 lutineetcie.com 1
 lwn.net 2
@@ -262,7 +254,6 @@ marsquai.com 1
 masteryourfrench.com 3
 meaningfuleats.com 2
 mechaemo-bungakukan.com 1
-mel2fit.com 1
 metalshell.net 3
 ministerioytecnologia.com 32
 mipueblonatal.com 4
@@ -286,11 +277,10 @@ newmelbournebrowncoats.com 2
 newsletter.pickleballer.com 96
 nice-gift.jp 2
 nicks.tech 1
-nigeriannewsleader.com 1
 nihgt.org 4
 nomadcoffeeclub.com 2
 northamerican-outdoorsman.com 2
-nyfashionreview.com 33
+nyfashionreview.com 32
 occultan.com 3
 odysseytraveller.com 16
 ohnekalorien.com 6
@@ -301,7 +291,6 @@ oph.girmens.fr 1
 organicalseo.com 32
 origenes.org 24
 oroscopi.info 2
-orwheels.com 1
 os.gnu-darwin.org 6
 otsu.seesaa.net 1
 ourdailybreadbr.com 8
@@ -327,9 +316,8 @@ pistenkuh.de 3
 pixelmedesigns.com 32
 prednisonesideeffects.info 1
 proteinmind.com 1
-ps3maven.com 35
+ps3maven.com 34
 ptolemy.org 8
-ptones.com 1
 puphealthguide.com 32
 purplebearsjewelry.com 32
 qantkodarwin.com 1
@@ -347,7 +335,7 @@ rikilab-times.com 3
 rikkobaaba.com 3
 rinapo.com 1
 robertgiron.com 24
-roletta.com 35
+roletta.com 34
 rushmoreacademy.com 19
 ryan-huguley.squarespace.com 3
 sainte-colombe.fr 1
@@ -366,7 +354,6 @@ scoremoresales.com 2
 scottspizzatours.com 8
 sctcc.org 8
 secret-b-o-y.com 3
-seducedbythenew.com 1
 sej.canonh.nobody.jp 1
 semiritaianoseikatu.com 3
 seoroi.com 32
@@ -400,10 +387,7 @@ sponsorhawk.com 96
 sprinklesbystacey.com 1
 startinglifeatthirty.blogspot.com 3
 stepper-cardio.fr 3
-strollerinsider.com 1
 stromrelais.de 1
-studiosupreme.weebly.com 1
-swedishbackpack.com 1
 switch-info.com 3
 takeourword.com 1
 tattoostyles24.com 3
@@ -418,7 +402,6 @@ tequilagirls.modernretromusic.se 128
 testdouble.com 8
 thantmyintu.com 8
 thearchitecturalstudent.com 3
-thecuriousstones.com 1
 thedigiteachers.com 1
 thegraciouswife.com 3
 thegreenblossomkitchen.com 3
@@ -426,7 +409,7 @@ thelasttradition.com 1
 thelosttwo.com 1
 theprepperinsider.com 96
 thescorecardreview.com 3
-theseamanmom.com 97
+theseamanmom.com 96
 thesweetestescapes.com 1
 thetantalist.com 1
 thetexmexmom.com 3
@@ -436,9 +419,7 @@ thevintagemodernwife.com 2
 thinkific.com 32
 thisblogisnotforyou.com 3
 tiau.com 1
-tidyhouse.info 1
 tinyhouse-travelers.com 3
-tipsbulletin.com 1
 tomdewolf.com 8
 tomoshibi-life.com 3
 totochie.com 1
@@ -476,7 +457,6 @@ wildernesstowild.com 1
 williammellenthin.com 1
 writersinthestormblog.com 10
 xboxgazette.com 1
-xn--idk9ayf683pen1a.com 1
 xn--pckax2cxl398r27wc.com 3
 xsized.de 4
 yakuzaishi-no-zoudaihou.net 3

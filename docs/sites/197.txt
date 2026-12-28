@@ -2,7 +2,6 @@
 2hourjobsearch.com 8
 365daily.net 96
 4akid.co.za 3
-969zoofm.com 1
 aboutaberdeen.com 3
 adorethemparenting.com 11
 aghoward.com 8
@@ -21,7 +20,6 @@ aneclecticmind.com 2
 anenmexico.com 1
 annbread.com 1
 aplac.net 2
-appliancerepairatlanta.net 1
 arataman.com 3
 arcadia-books.co.uk 512
 art-of-patient-care.com 3
@@ -69,7 +67,6 @@ brokenairplane.com 2
 bubblegreen.com 1
 busybarista.com 3
 c-camera.com 2
-cadrecurbing.com 1
 cafenet.jp 1
 calico--cat.com 1
 callmesnake1997.hatenablog.com 1
@@ -97,8 +94,8 @@ code-samuel.blogspot.com 1
 codeva.fr 1
 colinandgarrett.com 8
 comicoftheday.blogspot.com 1
-compactshooter.com 3
-confessionsofafrugalmind.blogspot.com 33
+compactshooter.com 2
+confessionsofafrugalmind.blogspot.com 32
 correct-log.com 2
 correttainformazione.it 3
 creativelenna.com 4
@@ -116,9 +113,7 @@ decorartucasa.com 1
 deepjournal.com 2
 defendyourhealthcare.us 3
 derrickjknight.com 16
-dexlinxnet.com 1
 digitalkube.com 64
-dishingforreal.com 1
 distancehealing.blogspot.com 4
 dmmfan.pochimaro.net 1
 dominiquewilson.com.au 16
@@ -132,19 +127,17 @@ eeweems.com 2
 eigcg.com 3
 ejstembler.com 3
 ellybelog.net 1
-emilyunderworld.co.uk 33
-epicureantravelerblog.com 99
+emilyunderworld.co.uk 32
+epicureantravelerblog.com 98
 eraniapinnera.com 2
 estrella-feriendomizile.com 128
 eternaluz.org 1
 etreacteur.fr 3
-evanbly.com 1
 everettunity.org 2
 exclusivemuebles.com 1
 extraordinarylifestyle.com 1
 exxxiteme.com 32
 fabpartyplanningmom.com 97
-fabricandflowers.co.uk 1
 fairmind.jp 1
 fancyprosestyle.com 2
 fibre-digitale.fr 1
@@ -177,7 +170,7 @@ gomitoliamo.it 2
 goodbackgroundmusic.co.uk 35
 goodfoodweek.com.au 16
 gp-fortune.com 1
-greensnooze.com 33
+greensnooze.com 32
 gretchenschmelzer.com 8
 growcfo.net 1
 gtfcwebsolution.com 32
@@ -187,7 +180,6 @@ hackman.site 1
 happy2find.com 3
 hayamu.com 3
 healthcompany.com 35
-heartsofangels.co 1
 historyjapanpwblog.net 3
 hobohammocks.com 3
 holliday.co 96
@@ -196,7 +188,6 @@ horoscope-tarot.net 3
 howtoarmknit.com 64
 hsugita.net 1
 humanitybesideus.net 3
-hungry-guy.com 1
 ics-fab.com 3
 ideatech.it 1
 ikeyan.net 1
@@ -246,7 +237,6 @@ katestoys.com 2
 katharinaloska.com 1
 kawanabestore.com 1
 kazu28.com 3
-keepsakes-etc.com 1
 kenko-support.lekumo.biz 1
 kennedysandking.com 3
 kichifan.com 1
@@ -272,7 +262,7 @@ linguaelei.blogspot.com 1
 link.lottery.at 1
 lisacaponigri.com 8
 lissarankin.com 12
-littlehouseliving.com 97
+littlehouseliving.com 96
 littleskyworld.com 1
 locaacademiafamiliar.com 2
 lovebeauty.link 3
@@ -282,7 +272,6 @@ map-of-newzealand.co.uk 1
 mariettesbacktobasics.blogspot.com 3
 marisa-style.it 1
 marlonbuchanan.com 8
-mathisfun.magspaces.com 1
 mavromatic.com 3
 mcwade.com 2
 meladramaticmommy.com 259
@@ -306,7 +295,6 @@ myfinancialjourney.com 2
 mymajic933.com 1
 myoldcountryhouse.com 3
 nara-kampo.com 1
-need.biz.id 1
 nemunemuru.net 2
 netthings.pt 64
 newagemusic.guide 18
@@ -318,23 +306,19 @@ nkotbnews.com 2
 nobsmile154.com 3
 nodamusen.jp 1
 nootroic.com 2
-nothans.com 1
 nydandydoodles.com 3
 occazdelire.be 3
 oegth.at 2
 okaneto.com 1
 omogadget.com 1
 onesdr.com 3
-onestopsolution.in 1
 online-lernportal.de 3
 onotakublog.com 3
 onsenshouyou.net 3
 otasuke.tokyo 1
-otg-goggles.com 33
-otterbeeoutdoors.com 1
+otg-goggles.com 32
 ottotto.photography 1
 ourhomesweethome.org 35
-pacountrycrafts.squarespace.com 1
 paintlabbeauty.com 32
 panamriders.biketravellers.com 2
 papa-sense.com 3
@@ -352,10 +336,8 @@ printerstudio.ca 32
 projects.handsupfortrad.scot 2
 pullback.org 8
 quiltingmod.com 99
-reluctantgourmet.com 35
+reluctantgourmet.com 34
 remnantofremnant.blogspot.com 3
-removelice.com 1
-retiringfromnormal.com 1
 retrosewmachines.com 96
 review.ololon.net 3
 rich-blog.com 1
@@ -371,7 +353,6 @@ salmonfisherpoet.com 8
 sarcozona.org 6
 sasakama.me 3
 saudiexpatriate.com 32
-sc-top.org 1
 schminktante.de 1
 seamlinedliving.com 34
 secretlifeofpronouns.com 8
@@ -382,7 +363,6 @@ shinozuka-dental.com 3
 shippedaway.com 1
 shirofujikawa.com 1
 sicherheitstechnik24.net 3
-simplehouseholdtips.com 1
 six-strings.de 3
 sjbennettbooks.com 8
 skiwithtony.com 1
@@ -394,7 +374,6 @@ spirit-of-halloween.de 4
 splendry.com 99
 sportstechie.net 34
 startbooking.com 32
-static.exposureguide.com 1
 static.thepowerofintentionalliving.com 3
 steminsights.org 3
 sternenhimmel-fotografieren.de 3
@@ -409,7 +388,6 @@ suzukispeech.com 3
 sv.postposmo.com 1
 takomacooperativeschool.org 7
 tampham.co 32
-tangylife.com 1
 tarot78.net 3
 teachenglishabroad.co 33
 teachinginbroncocountry.blogspot.com 1
@@ -431,8 +409,6 @@ thelabrat.com 2
 themarcheexperience.com 3
 theoutlawocean.com 8
 theuaslab.com 1
-thevacuumhub.com 1
-tilo-kieszling.de 1
 tkhero.net 3
 tokyo23.com 1
 tothedirt.com 1
@@ -471,7 +447,6 @@ wholesalesuiteplugin.com 32
 woerth-main-regional.de 3
 wonderobe.com 1
 woodshopmike.com 32
-wordrefiner.com 1
 writeitsideways.com 39
 writers-field.com 3
 www-staging.honeyfund.com 2
@@ -479,7 +454,6 @@ xn--l8j4a3aa4b2a81a.net 1
 xn--u9jzia6db8sc4ed4527er1vabi7ewv5d.com 3
 yamakamera.com 1
 yamashita-kogei.com 2
-yasukukau.mission-k.com 1
 yestermade.com 1
 yoga1.de 4
 yokamachi.jp 3

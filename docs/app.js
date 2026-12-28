@@ -3,7 +3,7 @@ import { repair } from './repair.mjs'
 const $ = (id) => document.getElementById(id)
 // Order and bits match the files in sites/, written by shards.py.
 const KINDS = [
-  [1, 'Amazon boxes and images', 'Blank for every reader', '151,422'],
+  [1, 'Amazon boxes and images', 'Blank for every reader', '138,557'],
   [2, 'Amazon tracking pixels', 'Load nothing', '99,368'],
   [32, 'ShareASale links', 'Dead where the shop didn’t move to Awin', '35,912'],
   [8, 'IndieBound links', 'Reach the book, pay you nothing', '21,316'],

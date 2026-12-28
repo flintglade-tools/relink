@@ -1,8 +1,6 @@
 32-20blues.com 3
 80dager.no 128
 a-baka.com 1
-abandonedamerica.us 1
-absolutegamerz.com 1
 accountingtech.net 2
 ad.hiro-ch.com 1
 addictedtomedia.net 3
@@ -37,16 +35,15 @@ bangkokforvisitors.com 2
 bankersblog.org 2
 bargainblog.ca 3
 beanrecliners.com 32
-beautycaresecret.in 1
 bednarmultimedia.com 32
 believeit.com 24
-bermstyle.com 35
+bermstyle.com 34
 besoindaventure.fr 3
 bestbudgetreview.com 3
 bestknifeset.net 2
 bestreboundertrampoline.com 32
 bettycrocker.com 72
-beyerbeware.net 3
+beyerbeware.net 2
 bionicbasil.blogspot.com 2
 blancoelephante.com 4
 blog.catholiclove.com 3
@@ -62,7 +59,7 @@ blytherowe.com 16
 bookcoverjustice.blogspot.com 25
 booksandguidespro.com 8
 bosogk.com 3
-bostongis.org 3
+bostongis.org 2
 botuti.com 1
 bravestudios.com.au 16
 brishouldbewriting.com 8
@@ -70,7 +67,7 @@ buddhaweb.co.uk 1
 buypopvinyl.com 2
 cahreviews.blogspot.com 24
 callingtochitchat.com 33
-capstonereport.com 3
+capstonereport.com 2
 cbtsocal.com 3
 cdn.ictmjc.com 32
 celiacperez.com 8
@@ -206,17 +203,15 @@ jeux3ama.wikeo.net 1
 jimmyinga.com 1
 jmark-bertrand-r52f.squarespace.com 3
 jobsearchjedi.com 3
-jodyrobbins.com 11
+jodyrobbins.com 10
 jonisare.com 2
 josemiguelgarcia.net 162
 juliedanneberg.com 8
 justdestinymag.com 99
 jxg0z8rxv0.naga-masa.com 3
 ka5wss-001-site3.gtempurl.com 3
-kacashi.info 1
 kakicomic.com 1
 kanazawayuuki.com 3
-kannewyork.com 1
 kanpai.fr 1
 karpfenfischen24.de 3
 kathrynreed.com 8
@@ -234,7 +229,6 @@ kobaltauge.de 2
 kougakukan.net 3
 koyuki-higashi.blog.jp 3
 kutorora.com 3
-laboutiquemotoculture.fr 1
 laclassededefine.fr 3
 lamiadispensa.blogspot.com 1
 lashoppinista.com 3
@@ -263,7 +257,6 @@ macandegg.com 1
 macgregor.net 512
 mangetout-schmeckt.blogspot.com 2
 mantarayadvocates.com 3
-mantenimientorapido.com 1
 mavismoon.com 9
 maxocull.com 1
 media.robadadonne.it 128
@@ -277,7 +270,6 @@ mika-interior.com 3
 mirottweiler.com 1
 mirtomo.com 3
 misokarin.com 3
-miwashiba.com 1
 molotoveditions.com 8
 momotarofuufublog.com 3
 momsla.com 32
@@ -289,7 +281,7 @@ musthaveclassicalmusic.com 1
 myfirstshiba.com 3
 mymodernmet.com 110
 n-portal.com 1
-nakishawynn.com 35
+nakishawynn.com 34
 nancystewartbooks.blogspot.com 1
 nandemo-diy.com 1
 narcononymous.com 4
@@ -299,7 +291,6 @@ nbashoesdb.com 32
 nealedonaldwalsch.com 4
 nekoore.com 1
 netdayori.com 1
-networthgorilla.com 1
 new-frontier.org 3
 newagechristianity.org 17
 newluxurybaths.com 3
@@ -312,7 +303,6 @@ noblogram.com 3
 northerncalstyle.com 8
 notjustanothermotherblogger.com 3
 novavillanueva.com 8
-nutritionshortcuts.com 1
 obc1314.hatenablog.jp 1
 office-nonohana.com 1
 officepolitics.com 6
@@ -328,7 +318,7 @@ osachados.com.br 128
 otehome.com 32
 ouchi.link 3
 panickedteacher.com 1
-parentingpod.com 97
+parentingpod.com 96
 paroleetsilence.com 128
 pcprofessionale.it 3
 peicblog.com 1
@@ -348,10 +338,8 @@ radtour-passau-wien.com 1
 rambelli-daniele.it 1
 raptorsradar.com 3
 raumfrei.de 128
-realtravelexperts.com 1
 realtydigitalmarketing.com 32
 redbrick.dcu.ie 2
-refaatlibrary.librarika.com 1
 rekishi-style.com 3
 ressourcement.blogspot.com 3
 reviewslandmark.com 3
@@ -378,8 +366,6 @@ seattlegardenideas.com 99
 secretdestiny.org 1
 secure.incnow.com 32
 seekahost.com 32
-seevl.fm 1
-sellsconsulting.com 1
 shadowhackr.com 32
 shaolon.jp 3
 shelleybholisticnutrition.com 96
@@ -424,7 +410,6 @@ tamesitebikenz.com 1
 tea-hotto.com 3
 technologyreview.jp 3
 teledigitale.it 2
-terroirum.com 1
 thebestmassagechairreview.com 3
 thecameraguru.com 3
 theeagerreaders.blogspot.com 24
@@ -471,7 +456,6 @@ vrone.co.uk 3
 vsdvalliance.org 8
 wasserski-kaufen.de 1
 watchismo.blogspot.com 1
-waterlessmall.azurewebsites.net 1
 web.html-css-javascript.com 1
 web.kyoto-inet.or.jp 3
 web.midpa.com 3
@@ -479,9 +463,7 @@ webcreate.io 32
 weddingandemotions.com 1
 weshare.net 32
 wesleytyler.com 3
-wethesalesengineers.com 1
 wewantplates.com 16
-whitechapeljack.com 1
 wikirelax.org 96
 wildmind.org 10
 wintasolstice.com 3
@@ -497,4 +479,3 @@ yafo.net 3
 yamaneko-site.com 1
 yourfr.com 16
 yourish.com 2
-zacknation.org 1

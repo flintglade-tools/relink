@@ -10,7 +10,7 @@ ajsterkel.blogspot.com 16
 aknow.info 1
 alittlebitsocial.com 3
 allaboutswiss.com 32
-allremedies.com 33
+allremedies.com 32
 allthingsmely.com 1
 anagain.blogspot.com 1
 anasim.com 1
@@ -25,7 +25,6 @@ arundal-astronautics.co.uk 1
 asknursemary.com 2
 astrosense.net 2
 atarinaw.com 3
-atlantafinewoodworking.com 1
 aubreydavis.com 16
 ayatopia.blue 3
 b.iroiro.jp 1
@@ -36,7 +35,6 @@ bcc.sale.suichu-ka.com 1
 beauty-lobby.com 3
 benchspotter.com 3
 benjhaisch.com 2
-bestcarbattery.com 1
 bestsoftlinks.com 1
 bettei-seikatsu.com 1
 betterhuman.today 11
@@ -50,7 +48,6 @@ blazedvds.com 3
 blog.followthewhitebunny.com 16
 blog.munificus.com 1
 bloomingwithbooks.blogspot.com 27
-bobbyowsinskiblog.com 1
 bokut.in 2
 books.toeic-english800.onamae.jp 3
 bramij-online.com 34
@@ -80,7 +77,6 @@ coffeesphere.com 3
 comicblog.de 4
 comicbookrevolution.com 35
 comment-apprendre-la-photo.fr 3
-comment-tricoter.fr 1
 cotoacademy.com 1
 counteract.co 1
 createscrapbooks.com 64
@@ -139,9 +135,7 @@ fish-shu.com 2
 fishingskillz.com 35
 fishsword.hateblo.jp 1
 fitness-food-fun.de 1
-fitness-game-today.com 1
 fitness-trainingsplan.de 128
-fokus-mb.librarika.com 1
 foodies.pixelfreund.ch 16
 foodlamor.com 2
 foto-kunst.info 4
@@ -151,7 +145,6 @@ furoku.review 3
 fusselentferner.net 3
 gahininathsamachar.com 1
 gandernewsroom.com 16
-gardendad.co.uk 1
 genrehacks.blogspot.com 1
 gifts365tech.com 2
 ginaraemitchell.com 555
@@ -163,18 +156,14 @@ goaki.net 1
 goldenaer.com 512
 goldeneyeforever.com 2
 goldfind24.it.gg 32
-golyat.jp 1
 greyisthenewblack.com 3
-growingandgathering.com 1
 gsg-art.com 1
 hallmarkhappiness.com 1
 hanashi.info 3
 happyhealthypuppy.com 3
 happynewlife.info 2
 healthdirect.com.au 32
-healthiersteps.com 1
 healthy-life-balance.de 1
-heelgrips.com 1
 heim.at 1
 highvision.jp 2
 historicalromanceuk.blogspot.com 20
@@ -184,7 +173,6 @@ homesdevoted.com 7
 hometraininghero.com 32
 honyakusitem.blogspot.com 1
 honyarara.livedoor.biz 1
-hr.packetlosstest.com 1
 hrn.okusan.bufsiz.jp 1
 hs-dorenkamp.de 1
 iamronel.com 32
@@ -212,7 +200,6 @@ kengehle.com 1
 kenyu-life.com 3
 kerala.newstrust.in 1
 kerribradford.com 36
-keyboardscientist.weebly.com 1
 kineticsketches.com 2
 kingenrou.jp 1
 klartext.alschner.de 3
@@ -223,7 +210,6 @@ kogin-kogin.blogspot.com 3
 kore-katta.com 2
 kozy.net 1
 kujirahand.com 3
-kurumaneta.com 1
 ladbible.com 32
 laptiteecoledufle.com 3
 latartaruga-fio.com 1
@@ -236,7 +222,7 @@ lightinthisworld.com 2
 link.www.st.josef.at 1
 listelist.com 32
 livingafrugallife.com 3
-livinglou.com 3
+livinglou.com 2
 lookbookstore.com 32
 lopuo.com 32
 lotd-movie.jp 2
@@ -262,8 +248,6 @@ melody.tv 1
 menstylefitness.com 32
 merukami.com 3
 micheletepper.com 2
-mikewardlimited.co.uk 1
-miraclesone.org 1
 modexlusive.com 39
 mon-lapin-nain.fr 3
 montessorikids.sk 16
@@ -317,11 +301,10 @@ precepts.uk 1
 psicomamma.it 1
 python-docs.readthedocs.io 3
 rachelneumeier.com 24
-raggedy-ann.com 1
 raimstudio.com 4
 raver.life 3
 reiwapressj.com 3
-reloadingpresso.com 33
+reloadingpresso.com 32
 renovation-headquarters.com 3
 rethinkingreligion-book.info 3
 retire-early40.com 3
@@ -334,7 +317,6 @@ rugcamp.com 2
 runningtothekitchen.com 98
 ryuchangoalfire.com 1
 ryumyaku.com 1
-sahityamanjari.com 1
 sailingvilja.no 16
 sandammeer.at 3
 schimmelo.twoday.net 1
@@ -351,7 +333,7 @@ sketchnote-love.com 2
 smakoji.info 3
 smallbusinesssisterhood.com 3
 smart-organisations.com 3
-smilingcolors.com 99
+smilingcolors.com 98
 soafi.org 8
 solo-travel.sblo.jp 1
 sparklesofyum.com 34
@@ -401,7 +383,6 @@ uppb-sy.seesaa.space 2
 ura.alternativecafe.jp 1
 urbanbike.news 128
 usa2me.com 4
-veganhuggs.com 1
 veggie4life.de 7
 ventureteambuilding.co.uk 2
 visit-goa-india.blogspot.com 1

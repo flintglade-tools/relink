@@ -11,7 +11,6 @@ aim.at 1
 aleidland.nl 8
 alexwillan.com 8
 allamericanholiday.com 1
-allbloggersden.com 1
 allthingsshea.blogspot.com 1
 amandajacksonbooks.com 8
 amygraceloyd.com 8
@@ -21,7 +20,7 @@ apuntesdeingles.com 1
 arielasharon.com 16
 artilda.de 3
 artsmarket.co.uk 1
-as-seen-on-tv-compare.com 289
+as-seen-on-tv-compare.com 288
 asl-battleschool.blogspot.com 1
 athomewithkae.com 64
 atlantahousepaintingservices.blogspot.com 1
@@ -59,10 +58,8 @@ bonus24ore.it 1
 book-hours.com 3
 brandexponents.com 32
 break-the-rules.net 8
-bsmandmedia.com 1
 burlesque-fashion.com 2
 canaunet.com 3
-captionsclub.com 1
 casconesheppard.com 8
 caspernet.net 3
 cdwrightconference.org 8
@@ -102,7 +99,6 @@ deliphoto.kir.jp 2
 delishdevineandallmine.com 1
 der-dsl-service.de 128
 derekpugh.blogspot.com 1
-designs.tetontrekker.com 1
 devonherald.co.uk 1
 diveoclock.com 2
 diyprojects.eu 3
@@ -112,7 +108,6 @@ doomsdaynews.com 3
 dorothypatent.blogspot.com 1
 doubletapper.blogspot.com 2
 drivinncryin.com 34
-e-kanablog.com 1
 e-kortingscode.nl 128
 ecosolver.ca 8
 edgenews.jp 3
@@ -152,7 +147,6 @@ gamesandplay.nl 16
 genetics.sciences.ncsu.edu 16
 gerardbutler.net 1
 girlaboutcolumbus.com 3
-glendaembree.com 1
 gomasio-grayhair.com 3
 good-days.xsrv.jp 7
 gorji.com 1
@@ -164,7 +158,6 @@ growingupglobal.net 10
 guerreromistico.com 1
 gurupanguji.com 2
 gutrasiertsein.de 1
-gymarab.blogspot.com 1
 haikeisozai.com 3
 hailfloridahail.com 32
 haiterbach-regional.de 3
@@ -174,16 +167,14 @@ happilyhughes.com 3
 happinessinteractive.com 2
 harsanik.com 35
 hartworks.com 3
-hesed.com 33
+hesed.com 32
 hickory.macaronikid.com 64
-hifivebaby.com 1
 hochaufgeloest.de 2
 humac-haru.com 1
 ihopenet.org 16
 imakeyouintelligent.com 1
 independeo.de 32
 indibit.de 2
-instapot.life 1
 insulinaspekte.de 2
 italia-risparmio.it 128
 ja.targettrend.com 32
@@ -191,10 +182,9 @@ jamievanek.com 32
 janvwhite.org 2
 jewilicious.de 3
 johnson-creative.com 1
-joyfulhomesteading.com 3
+joyfulhomesteading.com 2
 joyfulspaces.co 3
 jp-n.net 3
-justastasty.com 1
 kabeltrommelcheck.de 3
 kaffeemaschine-vergleichen.de 129
 kalles-welt.de 1
@@ -221,7 +211,6 @@ lecafemoustache.com 3
 lemeyeur.ca 2
 lenfestinstitute.org 8
 lesrecettesdetiti.fr 1
-letempleduscrap.fr 1
 liberamenteservo.com 2
 life-in-germany.blog 1
 lincolore.com 2
@@ -253,7 +242,7 @@ momokatu.com 3
 momoti.com 2
 monindemnite.com 3
 moshimo-bosai.com 3
-mostlysewing.com 3
+mostlysewing.com 2
 mrwebfixit.com 2
 ms--online.blogspot.com 129
 multichannelmarketing-buch.de 1
@@ -269,7 +258,6 @@ newenglandroyalty.com 3
 newsonf1.com 7
 nicestthings.com 1
 niuxtech.lt 96
-nohypenolies.com 1
 nootralize.com 64
 northfox.cocolog-nifty.com 3
 notenauts.com 1
@@ -296,11 +284,9 @@ photoglob.fr 1
 pinkcaboodle.com 32
 plantsville-health.com 3
 plusalpha1.com 1
-poetryandpies.com 1
 popentertainment.com 1
 popgoesthereader.com 24
 poshmommyjewelry.com 32
-primaryplayground.net 1
 princess-biz.com 1
 prizesudoku.com 2
 quietden.com 3
@@ -309,7 +295,7 @@ rarovhs.com 3
 realtimewebmarketing.com 32
 reasonrefilldownloads.com 2
 rebon.me 3
-recipeconcepts.com 33
+recipeconcepts.com 32
 registered-dietitian-no-blog.com 1
 relation-make.com 2
 resolutionsorganizing.com 8
@@ -318,7 +304,7 @@ riverfriend.tinasfineart.uk 16
 rk109.com 1
 robertbenchley.org 1
 robinsweb.com 4
-rootsofbeing.com 65
+rootsofbeing.com 64
 rosalindgardner.com 35
 rslevinson.com 39
 rtamayurveda.com 1
@@ -341,7 +327,6 @@ seskillup.jp 2
 settels.org 1
 sgfoocamp08.pbworks.com 4
 shevdon.com 16
-shopandsave.co.uk 1
 siemprendes.com 32
 simplysena.com 3
 singlehoroskop-skorpion.de 3
@@ -351,7 +336,6 @@ sleuthsayers.org 15
 sodememo.com 3
 solblog.org 3
 sorio-and-chantey.xyz 1
-spaaaren.de 1
 spiremaths.co.uk 3
 splashoftaste.com 32
 stephenhenning.co.uk 1
@@ -380,10 +364,9 @@ technewshaven.com 32
 the-urban-farmer.co.uk 3
 theadvisorcoach.com 35
 thecassiepaige.com 1
-thecitysidewalks.com 33
+thecitysidewalks.com 32
 theelifylop.blogspot.com 16
 thefineads.com 96
-thefishingweatherman.com 1
 theglassonionbeatlesjournal.com 1
 thegymnasticsguide.com 1
 themacu.com 97
@@ -397,7 +380,6 @@ thewritesnark.com 3
 thexycode.com 2
 thoth3126.com.br 8
 tickets.a1tip.nl 128
-tipsychickens.com 1
 tochan-to-hatchan.com 1
 togetherintransit.nl 1
 tools-leathercraft.com 1
@@ -443,14 +425,13 @@ wildwood.westumulka.com 3
 willbudiaman.com 3
 winewithpaige.com 96
 woahtech.com 64
-womenonbusiness.com 69
+womenonbusiness.com 68
 wow-parfait.com 1
 writesideleft.com 1
 www4.hp-ez.com 7
 wxnotifications.com 1
 yaneurabeya.sblo.jp 1
 yangonmassagespa.com 3
-yogameditationdaily.com 1
 yotbpress.com 3
 youaretubed.seesaa.net 3
 yukina8.com 2

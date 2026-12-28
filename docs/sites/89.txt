@@ -10,7 +10,7 @@ adresscomptoir.twoday.net 2
 aenigma-images.com 512
 agaviria.co 4
 alainaann.com 1
-allseats.com 3
+allseats.com 2
 alltimemommy.com 3
 amathsteacherwrites.co.uk 3
 americanlibertypac.com 1
@@ -79,7 +79,7 @@ cinekidz.com 1
 classeturista.com 1
 classicalguitarshed.com 2
 claytonfelt.net 2
-coastalanglermag.com 3
+coastalanglermag.com 2
 cobayous.com 6
 coffeemonk.com 2
 comfortshieldspractice.com 8
@@ -99,7 +99,6 @@ darwinslepthere.com 2
 daswollenalle.de 128
 davidbunce.com 512
 davidpapp.com 1
-de.miracleshopper.com 1
 deanahaycock.com 8
 decoralia.es 2
 deeleone.com 8
@@ -132,7 +131,6 @@ eselundlandspielhof.de 32
 estrellacatarina.com 8
 etsdigital.cat 1
 eurorscglondon.co.uk 35
-everydayray.com 1
 extrapass.net 1
 familystyleschooling.com 99
 fashion-doll-guide.com 2
@@ -144,13 +142,12 @@ fingerhappy.com 257
 fionagreenphotos.com 4
 fluiid.ch 1
 fluteplayer.net 1
-foodtrucktalk.com 3
+foodtrucktalk.com 2
 formpilatesla.com 32
 forty-n-five.boy.jp 5
 forum.livingwithfacialpain.org 2
 frameofview.com 1
 fromrocktokraut.com 1
-furiousgrill.com 1
 gallerymc.org 8
 garotado330.com.br 1
 geoglot.com 1
@@ -163,7 +160,6 @@ goodtricks.net 2
 gottagopets.com 32
 graphikcreative.com 32
 grkarthik.com 1
-groscry.com 1
 guatemalazest.weebly.com 1
 gyanhans.com 1
 haha-life.com 1
@@ -175,7 +171,7 @@ hellohomegirl.com 3
 helmethacker.com 2
 herbinwitchcraft.com 8
 hergunkampanya.com 128
-highjump.club 33
+highjump.club 32
 himuka.yomiyama.net 3
 hinokibutai.com 2
 hjacob.com 6
@@ -244,7 +240,6 @@ lamethodestreet.fr 3
 laraclevenger.com 98
 lars-test.de 3
 lauratejerina.com 32
-laurentrivison.com 1
 leonierachel.com 129
 leslecturesdemarinette.blogspot.com 16
 lespetitsplaisirsdelavie.fr 3
@@ -256,7 +251,6 @@ literacyminute.blogspot.com 2
 localhost3000.org 32
 lolico3.com 3
 loqueleimos.com 16
-lorenapeter.com 1
 lovereadlisten.com 8
 lynettelog.net 3
 madeleinehagan.com 16
@@ -270,7 +264,6 @@ masaka0708.com 1
 massagegunreview.com 3
 massagescout.com 1
 maternity.net 4
-mattagarr.com 1
 mechanicbase.com 2
 mei-gen.info 1
 meza44.com 2
@@ -281,7 +274,6 @@ millennialhomeowner.com 35
 mindbodyoasis.com 3
 mindfulappetite.com 64
 minivelo-road.jp 1
-morningmeadow.com 1
 mrm-london.com 16
 murakichi.net 3
 myfavouritebooks.blogspot.com 16
@@ -315,7 +307,6 @@ pastamanual.com 1
 pastoral.mond.jp 2
 paulmceuen.com 8
 personaltrainerllanelli.co.uk 4
-peteralkema.com 1
 pickupwp.com 96
 pieironrecipes.com 1
 pink-floyd.com 2
@@ -354,7 +345,6 @@ rob.mooth.syanari.com 1
 rochdaleherald.co.uk 1
 rogerlowenstein.com 8
 rolscience.net 1
-ronpaulamerica.com 1
 ru.sleafjewel.com 32
 rumaliberdadefinanceira.com.br 32
 sadeqa.net 8
@@ -370,7 +360,6 @@ scribbr.ch 3
 scubaphotoart.com 1
 seatocells.com 64
 seekingdelectare.com 96
-seishodaigaku.com 1
 sensei-sports.de 1
 seriouslygolf.com 3
 seyca.net 1
@@ -439,11 +428,9 @@ tritonous.net 1
 tthegap.com 128
 turm.jp 3
 tussi.me 1
-twobluestockingspodcast.blogspot.com 1
 uchiga-ilife.com 3
 unimaninikki.online 1
 unionclip.com 1
-urbanforest.store 1
 uzumaki.tv 1
 valueup.jp 1
 veccblog.com 1
@@ -463,7 +450,6 @@ whatabus.de 3
 whimsystamps.blogspot.com 96
 wiewirreisen.de 131
 wildamorris.blogspot.com 3
-wingsgate.net 1
 wisdomjourneymama.com 4
 worldbiologica.com 16
 worldinmyshoes.com 1

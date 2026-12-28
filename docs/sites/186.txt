@@ -1,5 +1,4 @@
 10zenmonkeys.com 3
-2kolf.com 1
 2malweg.eu 128
 2ndlife.diy-eco.com 3
 2nerdgirls.com 1
@@ -61,7 +60,7 @@ brucecampbellmd.com 8
 buehler.herstellerkatalog.de 2
 bugblog.de 2
 buy.livedoor.biz 1
-bychloewen.com 65
+bychloewen.com 64
 ca-sert-a-quoi.com 98
 cafeoto.co.uk 512
 cambridgeinterviewquestions.com 3
@@ -89,8 +88,6 @@ cricfer.com 3
 curlyclassroom.com 1
 cynthiaoswald.com 2
 daikiblog.blogspot.com 1
-dailytrip.today 1
-danmears.tv 1
 darthjedi.logiodice.com 3
 dayowl.com 32
 delightfullyamiss.blogspot.com 3
@@ -98,7 +95,6 @@ deloreans-shop.com 3
 democracynow.jp 8
 didierchambaretaud.blogspot.com 3
 diy-decorating-ideas.com 32
-diygarden.co.uk 1
 dizthrubrowneyes.com 33
 djtop100.de 3
 djwaldie.com 8
@@ -123,7 +119,6 @@ encyclopedia-of-opinion.org 16
 english-2days.narod.ru 3
 enmokudb.kabuki.ne.jp 1
 eric-mart.com 3
-erinsinsidejob.com 1
 eropenguin.com 1
 eugy.it 1
 expertnegotiator.com 10
@@ -146,7 +141,6 @@ fulmerford.com 11
 fuutarou-blog.com 3
 gamerstemple.com 1
 gamesunday.xyz 1
-gaminghardwarereviews.com 1
 geedesk.com 32
 genrify.com 11
 geriwalton.com 25
@@ -160,7 +154,7 @@ goodlucktoefl.com 3
 goodsun30.com 1
 grasshopperandsensei.com 1
 greatmonetize.com 97
-greeneggblog.com 35
+greeneggblog.com 34
 gutscheine-live.de 128
 gutscheingultig.de 32
 gymnista.com 3
@@ -177,7 +171,6 @@ homedaddys.com 3
 homeschooltoolbox.com 3
 honolulu.bhlife.net 3
 honoringmycompass.com 1
-hothomeair.com 1
 howigotjob.com 1
 i.maetel.info 1
 iklabo.website 3
@@ -190,7 +183,6 @@ irvingmoskowitz.com 1
 itsamimic.com 1
 itsupin.net 1
 jackcasey.com 8
-jamiedelaineblog.com 1
 jandjdesigngroup.blogspot.com 32
 janome.com 64
 jasontougaw.com 8
@@ -266,7 +258,7 @@ mikemorrell.org 10
 mikepasini.com 33
 mindbodybadass.com 2
 mindflex.academy 16
-miomyitaly.com 3
+miomyitaly.com 2
 misato-aren.com 3
 mitchalbala.com 24
 miyabikno-jobs.com 3
@@ -278,7 +270,6 @@ mook.jimmymook.com 3
 mundodemama.com 3
 myhairclippers.com 3
 myingling.com 2
-myrobotmower.com 1
 myvintagebarbies.com 3
 naganomath.com 3
 nakedvibes.com 2
@@ -288,7 +279,7 @@ naturalanimalvet.com 1
 nenzop.net 3
 nerd-wiki.de 3
 netpolitica.seesaa.net 1
-newagetowns.com 3
+newagetowns.com 2
 news.richarddenning.co.uk 1
 nickhunn.com 2
 nicoleszuckerwerk.de 128
@@ -312,8 +303,6 @@ petamorphosis.net 3
 petite-cuilliere-et-charentaise.blogspot.com 7
 petitecapsule.com 3
 phiphi-island.nu 128
-pizzatray.com 1
-plantersplace.com 1
 plantsily.com 3
 playlist.wikeo.fr 1
 porticopodcast.com 8
@@ -336,7 +325,6 @@ rrgould.hcommons.org 8
 ruuuuu.blog.jp 3
 sabage-no-okazu.com 1
 samfirke.com 8
-samsungremotecodes.com 1
 sanvitoweb.com 1
 sarahmae.com 8
 sarahnicolesmetana.com 24
@@ -359,7 +347,7 @@ shokishouka-1m.com 3
 shop.livegreaterhealth.com 3
 shutterhoundphotos.com 32
 silohubierasabidoantes.com 1
-simplygoodsleep.com 99
+simplygoodsleep.com 98
 siracusae.it 1
 skincare4uonline.com 36
 slothilda.com 24
@@ -372,11 +360,9 @@ spacehistory101.com 1
 speakingofmedicine.plos.org 16
 sportsenjoynavi.com 3
 spsgunsafety.com 33
-spyridontech.com 1
 startpin.nl 128
 stepawayfromthecarbs.com 35
 stevenpinker.com 8
-stormpreppers.com 1
 stumpedinstumptown.com 33
 sugarmamacookiessf.blogspot.com 2
 sunshine50.com 3
@@ -399,11 +385,10 @@ the-takeo.com 1
 the818.com 290
 thebarefootcrafter.com 51
 thecommonills.blogspot.com 8
-thecottagemama.com 3
+thecottagemama.com 2
 thefatfeministwitch.com 4
 thegardenofoz.com 36
 thegentlecounsellor.com 1
-theholisticpursuit.com 1
 thejacksack.com 2
 theministryofwords.com 8
 thesensorycoach.com 1
@@ -419,7 +404,6 @@ topleague.website 32
 toshi-drum.com 3
 totalthrive.com 3
 toushitsu-off.com 1
-trekkiegirls.com 1
 tricorder.tobias-riefer.de 2
 tripfordog.com 3
 trustworthymedia.org 8
@@ -448,8 +432,6 @@ werkzeugfibel.com 3
 wescoombsracing.com 1
 whatsdannydoing.com 3
 wheelchair-experts.in 35
-whichtranslation.com 1
-whitestilettos.com 1
 wilayahperbatasan.com 5
 willow-rose.blogspot.com 1
 winwebways.com 32

@@ -12,7 +12,7 @@ all-about-roman-numerals.com 2
 alongthemeadow.com 96
 amaliah.com 528
 americanwesttravel.com 3
-amyeverafter.com 33
+amyeverafter.com 32
 andotowa.quu.cc 1
 angelwongskitchen.com 1
 animalcrossing.gmnavi.jp 3
@@ -61,7 +61,7 @@ bonnielindauer.com 8
 boulettesmagazine.be 16
 breitbandkompass.de 128
 brianhoward.com 2
-businessofcollegesports.com 97
+businessofcollegesports.com 96
 buzzbooster.com 2
 caastorb.com 2
 calisea.co 3
@@ -119,7 +119,6 @@ eclecticmom.com 8
 encoo.training 3
 enigma-it.com.au 32
 entblog.net 3
-entrogames.com 1
 equineigh.com 2
 eraseunavezbuleria.com 16
 ergonom.de 3
@@ -132,7 +131,6 @@ everythinggwr.com 7
 excitingparenting.com 4
 farmpeeps.com 32
 fdvconseil.com 64
-feastsofhistory.com 1
 feebeeglee.com 3
 figandspruce.com 35
 financemagazineonline.com 32
@@ -148,7 +146,6 @@ gamergf.net 1
 garconsworld.com 96
 gardenlady.com 1
 gauchoholdings.com 2
-geekforce.com 1
 genetherapynet.com 1
 genfunlife.com 1
 gerardhelferich.com 8
@@ -176,7 +173,6 @@ hindigupshups.com 3
 hobenzan.blogspot.com 1
 hollyecimovic.com 96
 homeatcedarspringsfarm.com 2
-homeownerfaqs.com 1
 homesaunaexperience.com 3
 homeschoolinghomestead.com 3
 houseofvalentina.com 2
@@ -209,7 +205,6 @@ johnstapletonjournalism.com 17
 jorgemarinnieto.com 1
 justinlindsay.com 1
 kakonosu.com 3
-kalibrado.com 1
 kanata12.com 3
 kangruli.web.id 49
 kartikmehtablog.com 1
@@ -242,7 +237,7 @@ larryallenonline.com 1
 laymansfitness.com 1
 leafysouls.com 64
 learngrantwriting.org 8
-learntomoonshine.com 3
+learntomoonshine.com 2
 leeacademia.com 1
 legalblog.co.in 1
 lifestyledijess.com 2
@@ -283,7 +278,6 @@ minimal.plot.media 3
 minimalistfocus.com 3
 miyajuku.com 3
 mmaformula.com 3
-modernbocamom.com 1
 moderndaymoms.com 3
 mofmo.jp 3
 momentonearth.com 1
@@ -292,7 +286,6 @@ mondomulia.com 34
 montabaur-regional.de 1
 moorecookin.com 2
 mortalkombatjapan.games 3
-motivemeaning.blogspot.com 1
 mousetalgia.com 1
 mrhvac.com 1
 mst-tutorial.it 1
@@ -304,7 +297,6 @@ myhockeybag.com 99
 nageyo.com 3
 nancyholder.com 8
 nantong-japanese.com 3
-nasafes.de 1
 nationalnewsbrief.com 32
 nationdigitalweb.com 32
 naturallycreativemama.com 1
@@ -318,7 +310,6 @@ niki.topaz-sea.com 1
 northlandcatholic.blogspot.com 4
 novatica.it 1
 nowthaticando.com 97
-nutritiousandvaluablegoods.com 1
 ogitchidabookblog.blogspot.com 123
 ohhonestly.net 3
 oilsoftheearth.com 32
@@ -337,7 +328,6 @@ paideiaacademics.com 2
 pamelaerens.com 8
 pamelagrow.com 1
 panzyler.com 16
-parenting.onedaymd.com 1
 partners.livechat.com 32
 pasaranetis.blogspot.com 1
 personalstylist-navi.com 2
@@ -346,7 +336,6 @@ phenomena.com 8
 photographybay.com 39
 planasylinares.es 1
 poetrynw.org 8
-politomix.com 1
 pon-a-dormir-el-lenguaje.blogspot.com 1
 portside-newyork.squarespace.com 8
 pregamelobby.com 1
@@ -372,7 +361,7 @@ reise-mama.de 3
 reneekhw.com 32
 rerure.com 3
 respectfulinsolence.com 28
-reviewedbysam.com 33
+reviewedbysam.com 32
 revitalizenutrition.com 1
 ringinator.com 1
 robynsarty.com 1
@@ -426,7 +415,6 @@ termshub.io 32
 teststeststests.com 35
 thai-foodie.com 2
 thatscountryliving.com 1
-theamericanpatriette.com 1
 thebeautyliner.com 2
 thecoffeechef.com 35
 thedietologist.co.uk 1
@@ -456,7 +444,6 @@ travelwithleanne.com 1
 trevox.uk 2
 tridnguyen.com 1
 triedandtrueblog.com 98
-tripgourmets.com 1
 trishasheffield.com 2
 trotandomundos.com 1
 truthsurvival.com 97
@@ -469,7 +456,7 @@ unifiedvisions.blogspot.com 1
 unrealextreme.de 1
 unsungsuperheroes.com 3
 urail-channel.promo 1
-utopiax.org 3
+utopiax.org 2
 valentinecare.com 3
 vcomposers.com 1
 verybriefly.com 32
@@ -479,7 +466,6 @@ vitonica.com 8
 vizeo.net 128
 vrx.sale.suichu-ka.com 1
 wanderingdms.com 8
-wedding.ohmyfiesta.com 1
 wehaveahulk.com 1
 wildgardenexpert.com 3
 wileyadventures.com 3

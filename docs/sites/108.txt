@@ -34,7 +34,6 @@ asamariabradley.com 24
 asavari.org 4
 aseelfrancis.com 3
 atomicmamma.com 2
-authorstoryinterviews.blogspot.com 1
 autoconfig.sales.toastcoach.com 3
 b-l.jp 1
 babysleepmaven.com 96
@@ -65,7 +64,6 @@ bodhi-ayurveda.com 3
 bodysexcleveland.com 1
 bokulog.org 3
 bootstrapped.ventures 32
-booze.milky-d.com 1
 botasvalverdedelcamino.com 1
 bridgeist.thebridge.co.jp 2
 brittanymcanally.com 2
@@ -92,7 +90,7 @@ collegeforpets.com 3
 colorful-hiorin.com 1
 colorfulkosodate.com 3
 compassionunlimited.info 32
-concealednation.org 3
+concealednation.org 2
 conchiwasu.com 3
 cookingwithjeannie.com 103
 cosplaymode.net 1
@@ -153,7 +151,6 @@ fieldsfaraway.com 1
 fivetimesfaster.org 16
 flf.vu.lt 16
 flippinrustic.com 3
-foodwithiron.com 1
 forensicblog.org 2
 forever45.com 32
 forumdaily.com 96
@@ -220,13 +217,11 @@ jennarainey.com 8
 jenniferjchow.com 8
 jenruggles.com 2
 jessangintuitive.com 16
-jewelrytalk.com 1
 jgirlsmag.movingtraditions.org 8
 jiei-life.com 1
 joieetreussite.com 5
 jrayjewelryblog.com 96
 jubi-net.com 7
-juliabadow.com 1
 juliacounseling.com 8
 julietmarillier.com 16
 justblogbaby.com 32
@@ -249,7 +244,6 @@ kotorilog.com 3
 kuma130.net 1
 kusunoko-ci-development.com 3
 l.pani.work 32
-labradorlovingsouls.com 1
 languagerocks.com 5
 lauralaurentiu.ro 2
 learnerzhub.com 1
@@ -278,7 +272,6 @@ manfla.liblo.jp 1
 marbo-blog.com 1
 maricelsvegancrush.com 3
 marisamusso.com 1
-mau-memo.com 1
 mdemaria.com 16
 mearl.org 1
 mechanicalc.com 3
@@ -289,7 +282,6 @@ michaeldaykin.ca 3
 mikedillardelevationgroup.worstelldesign.com 32
 mind-palate.com 3
 mindyourdirt.com 3
-mindzai.com 1
 minivoyager.com 32
 miyabi-blog.com 3
 mmana.blogspot.com 4
@@ -316,7 +308,7 @@ naritanaoto.net 3
 naturalpetcare.co.uk 1
 navigatewithprice.com 32
 neverusefutura.com 8
-newhorizon.org 33
+newhorizon.org 32
 nezumi3-day.com 3
 nl.rawhealthandhappiness.com 1
 nodoubtonline.com 2
@@ -327,18 +319,15 @@ nourishedbodyandmind.com 4
 nourishedholistic.com 32
 novaiguacu24h.com.br 1
 offhourhustle.com 3
-okitchendaily.com 1
 omoshiro-sindan.com 1
 oniciamuller.com 8
 onlearn.es 1
 ontrackaudio.com 3
 oshamambe.jp 2
-otokonokurashi.com 1
 ottawaairsoft.com 1
 paketb.100webspace.net 16
 pasenylean.com 2
 paulimurraycenter.com 8
-pdxil.librarika.com 1
 pear-chou.com 1
 penseesbycaro.fr 131
 perduefarms.com 32
@@ -354,7 +343,6 @@ plf.net 5
 pokecanews.com 1
 politicalbyline.com 4
 politique-actu.com 2
-ponghero.com 1
 popbyideas.com 3
 poteko.net 2
 printers3d.com 1
@@ -391,7 +379,6 @@ scrapbookingwithme.blogspot.com 289
 seaside-cottage.de 3
 selfmadeboss.com 8
 senovosti.ru 128
-serenabakessimplyfromscratch.com 1
 sergei-haller.de 1
 service.spreadshirt.com 32
 setcombg.com 64
@@ -400,21 +387,19 @@ shoepara.jp 1
 shopsweetlulu.com 32
 siliconvall.com 1
 sitamati.com 3
-slush-eis-maschine-test.bernaunet.eu 1
 soccer-kozou.com 1
 soulcysters.blogspot.com 2
 southstreetmarketing.com 32
 spacetechasia.com 16
-sportslingo.com 33
+sportslingo.com 32
 srilanka.feuerlauf-trainer.de 7
 st7.zarasu.com 1
 starlakaymathis.com 1
-stenofabulous.com 3
+stenofabulous.com 2
 stephenkessler.com 16
 straighttalkingginger.com 35
 stuckhandel.de 4
 sugarglidersaspets.com 4
-superunderdoggie.com 1
 support.phenyxpro.com 32
 susi-paku.com 1
 sustainableconstructionblog.com 3
@@ -479,7 +464,6 @@ voyage-en-coree.com 32
 waltin.se 16
 wasseralarm.net 1
 watchesinmovies.info 2
-way78.com 1
 web-designer-mitainahito.com 1
 whatcherithinks.com 96
 whateveryoucanstillbetray.blogspot.com 16

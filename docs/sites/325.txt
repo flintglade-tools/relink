@@ -9,14 +9,12 @@ aa-bene.com 1
 abrahamjprieto.com 1
 acbook.com.my 16
 accelerationpartners.com 32
-aeroxplorer.com 1
 afro-queen.com 2
 agensev.de 2
 agirlandherfood.com 256
 ai-chuhai.com 32
 alexchediak.com 3
 alisajones.com 8
-allaboutlogsplitter.com 1
 allthingsazeroth.com 32
 amandaseghetti.com 99
 amin-sheikho.com 1
@@ -27,12 +25,10 @@ apkgamesx.blogspot.com 1
 arabyrich.com 32
 archpodnet.squarespace.com 1
 art-break.net 1
-artcare.jp 1
 arulog-life.com 3
 ashigadge.com 1
 asterisk-works.com 1
 astuces-economies.com 135
-atmokc.com 1
 atomicindustry.com 2
 audiotinker.com 1
 aussieoverlanders.com.au 16
@@ -68,7 +64,6 @@ brickstobits.com 2
 buecher.up64.de 1
 businessandmarketingonly.com 32
 businessimprov.com 8
-buysabi.com 1
 buytoolbags.com 3
 c-everyday.com 1
 calidadprecio.org 1
@@ -87,7 +82,6 @@ chronicpainpartners.com 2
 cinaincucina.it 1
 cinematicreview.com 1
 citynomads.com 16
-classicmodernfashion.net 1
 classreviewed.com 3
 clemfoodie.com 2
 cmn.tsumanne.net 1
@@ -99,12 +93,10 @@ comment-dresser-son-chien.com 3
 community.freshworks.com 32
 corneredglobe.com 1
 cosme.mogumogumaimai.com 3
-cosmeticsandbeauty.net 1
 countrylivinginacariboovalley.com 67
 couponsgot.com 32
 crimsonrhapsody.net 5
 cruiseportnavigator.com 32
-csknihovna.librarika.com 1
 cycland-nakazawa.com 1
 dadshift.com 3
 dampfbuegelstationtests.com 3
@@ -116,7 +108,7 @@ deleycon.de 1
 depilotoaviador.es 1
 desabimesardents.elevage-professionnel.com 32
 devries.fr 2
-diabetes-advice.eshcarmel.org 3
+diabetes-advice.eshcarmel.org 2
 diademasparaelpeloymas.com 1
 diaxna.com 3
 dict.comtor.jp 1
@@ -124,7 +116,6 @@ die-seide.de 2
 dietdiet.info 3
 digidoodlestudios.com 32
 digitalmars.com 3
-diochi.librarika.com 1
 dmeadows.co.uk 2
 dog-training.life.coocan.jp 1
 dorkaholics.com 35
@@ -146,14 +137,12 @@ elainekennedy.ca 16
 elijahwald.com 8
 english.sanachan.com 3
 enternet.com.au 96
-entreprenuersdiaries.com 1
 eraeholland.com 33
 erdkunde-einfach.de 2
 etc.soundsfunny.ws 35
 eu.baseus.com 32
 evalarue.com 1
 evolutionofhome.blogspot.com 1
-faashion.com 1
 fabulousandfun.com 3
 farmerchar.com 3
 fashionvernissage.com 3
@@ -181,8 +170,6 @@ geekworldordersite.com 3
 genpatsuzero.net 3
 georgerstewart.com 2
 gesundheit-index.de 1
-getridofcable.net 1
-getslimmerguide.com 1
 ghostsofgallatin.com 1
 giftgadgets.blogspot.com 1
 gifts-camp.com 1
@@ -237,7 +224,7 @@ jeremyglover.com 1
 jo-oh.com 32
 jsctutoring.co.uk 2
 jsohub.com 32
-juliecgilbert.com 3
+juliecgilbert.com 2
 juxisbakery.blogspot.com 1
 kakopedija.com 16
 kalolanea.over-blog.com 1
@@ -259,7 +246,7 @@ ksk360-review.com 3
 kuechentipps.de 1
 kuellife.com 97
 kurashi-kobo.net 3
-kwbridge.com 3
+kwbridge.com 2
 kyoto-blog.com 3
 labellaeilcavaliere.blogspot.com 3
 lamargiles.com 8
@@ -276,7 +263,7 @@ lflus.org 2
 libnanews.com 1
 lifewithfingerprints.com 67
 lilacblossomphotography.com 32
-lindsay-elizabeth.com 35
+lindsay-elizabeth.com 34
 link.taxis.at 1
 lisacatholicmom.blogspot.com 1
 lishmcbride.squarespace.com 8
@@ -311,15 +298,11 @@ monikabaechler.com 3
 monwindowsphone.com 128
 moonviews.com 2
 mortenjerven.com 3
-mouseplanet.com 3
+mouseplanet.com 2
 moviqq.com 3
 mrcolionnoir.com 3
-msjanestutoring.com 1
 mu-passage.com 3
 mudora.jp 1
-mutualparadox.com 1
-mybootprint.com 1
-mydiyplace.com 1
 mygolfspy.jp 32
 nade-fitness.com 2
 naturestrinity.com 1
@@ -363,11 +346,10 @@ positivepanicattacks.com 3
 preisvergleich-versandapotheken.de 128
 principalprinciples.net 3
 privatetutoringathome.com 32
-projectswithkids.com 1
 psychicsdirectory.net 2
 publishersnewswire.com 3
 qahwah-jpn.com 1
-rainonatinroof.com 97
+rainonatinroof.com 96
 rajras.in 1
 rausinsleben.de 3
 rcakewalk.blogspot.com 6
@@ -388,9 +370,9 @@ scharner.eu 1
 schlafhygiene-tipps.com 3
 scientificprogrammer.net 2
 scrutinies.net 32
-seatmaestro.fr 3
+seatmaestro.fr 2
 seocert.net 176
-sequinsinthesouth.com 35
+sequinsinthesouth.com 34
 setthepacetriathlon.com 3
 sharpener.johnband.org 2
 simplesmentefeminino.com.br 128
@@ -405,7 +387,6 @@ sportup.de 2
 ssc-cgl2014.in 1
 starlarvae.blogspot.com 1
 start-fishing.net 2
-stehlampe24.com 1
 steinomitemedia.com 32
 stephenburrell.com 16
 stopdietingforlife.com 1
@@ -416,7 +397,7 @@ surajpateleducation.in 1
 suzysvintageattic.blogspot.com 17
 sykur.is 4
 t-kikunaga.me 3
-tabetayo.seesaa.net 3
+tabetayo.seesaa.net 2
 tacticaltokens.com 1
 talenttransformation.com 24
 talenwijzer.com 128
@@ -428,7 +409,7 @@ thebohemianlife.co 10
 theboondockseo.com 32
 thebrotherssilver.jampole.com 16
 thecharityreport.com 2
-thedogsjournal.com 3
+thedogsjournal.com 2
 thehouseofanimals.com 1
 thejerseyshoremom.blogspot.com 2
 themetalden.com 4
@@ -444,7 +425,6 @@ timberjournal.org 8
 tjrstudios.com 32
 tocatdelbolet.cat 1
 train-guitar.com 3
-transestrieofficielle.librarika.com 1
 travel-writers-exchange.com 34
 travelpreneur.de 1
 true.nisvc.com 3
@@ -452,7 +432,7 @@ tshirtgrowth.com 64
 turntablekitchen.com 4
 twinmom.com 99
 unsumer.com 1
-urbanveganus.weebly.com 97
+urbanveganus.weebly.com 96
 ututu.net 1
 vaevogstrik.blogspot.com 16
 vancityconcerts.com 32
@@ -468,7 +448,6 @@ wdbarrett.com 2
 wearefieldwork.com 2
 webmarketing-school.com 2
 wellkeptclutter.com 99
-whywelikethis.com 1
 workwith.net 1
 wpknower.com 32
 writetype.blogspot.com 13

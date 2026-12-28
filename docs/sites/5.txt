@@ -7,7 +7,7 @@
 7christmas.com 35
 7premium-info.com 2
 aceitesyaromaterapia.com 3
-acrylicdiva.com 5
+acrylicdiva.com 4
 adrianrcarrion.com 3
 afilimart.com 32
 afterthewind.com 8
@@ -38,7 +38,6 @@ beauty-adviser.com 3
 belatedbrewery.com 3
 belvederenews.net 32
 berbs.us 2
-bestfootballgloves.net 1
 bestfornutrition.com 96
 bethesda.org.sg 16
 bigdawgtargets.com 1
@@ -59,24 +58,20 @@ canadasgiftbaskets.ca 32
 canteentime.net 3
 career.yinteing.com 3
 carrierollwagen.com 8
-castlerandom.com 1
 cercoiltuovolto.it 1
 charles-bastille.com 8
 charmingfamilyescapes.de 3
 chasingcheerios.blogspot.com 3
-chefsmandala.com 3
+chefsmandala.com 2
 chicbookreviews.blogspot.com 1
 chigyo.com 3
 cindyriddle.blogspot.com 3
 classic-rock-legends-start-here.com 2
-clipmunk.southernsavers.com 1
 clubpenguin.web.fc2.com 1
 coconut-oil-tips.com 3
 cocuri.com 2
 coffee-journey-with-starbucks.com 1
 coinposters.com 1
-colostrumpowder.com 1
-comicsgirlsneedbras.com 1
 confrontingsciencecontrarians.blogspot.com 16
 cookingwithkids.com 4
 coolsamurai.com 1
@@ -100,7 +95,6 @@ der-medien-blog.de 3
 designpress.com 2
 designxplorer.co 3
 destinytilleryeducation.com 3
-dexexperience.com 1
 diagnosteo.com 3
 digitalworldnetworks.com 32
 dikketitels.com 128
@@ -158,8 +152,6 @@ geniusnlp.com 2
 getpspt.com 64
 gftskills.com 1
 girovagandoioete.it 3
-glassdeskguide.com 1
-glenwoodfin.org 1
 globaldirections.com.au 16
 globaltableadventure.com 39
 guiltyindulgencebookclub.blogspot.com 1
@@ -181,7 +173,6 @@ hugolienchen.de 1
 hymni.city 4
 ibis-dallas.com 3
 icanteatwhat.com 3
-ihariharan.com 1
 ikatbag.com 12
 ikreatepassions.com 1
 ilmondodifikreta.blogspot.com 16
@@ -263,7 +254,6 @@ machi-log.net 2
 magenbanwart.com 96
 mamygadzety.pl 130
 marcostoehr.de 1
-marimy.net 1
 marksage.net 2
 marshawn.com 8
 masbear.com 32
@@ -288,7 +278,6 @@ munich-wedding.de 3
 mushroommediaonline.com 3
 musicapod.com 65
 musicone.de 1
-musketeerchess.net 1
 my-favs.net 3
 mykhtleah.com 32
 n3vem.com 3
@@ -317,10 +306,8 @@ ombreprom.com 32
 onisisino.xyz 1
 onme.com 8
 open-waseda.jp 2
-ordinateurspaschers.com 1
 ore-cook.com 3
-organizewithlia.com 1
-ourlittlehandmadehome.com 3
+ourlittlehandmadehome.com 2
 p100k.jp 3
 pachinkorecords.com 1
 pallimed.org 9
@@ -336,7 +323,7 @@ persianradio.com 6
 petcitadel.com 67
 pgcomeditions.com 4
 photolog.swapnilkocheta.com 2
-phxgardening.com 33
+phxgardening.com 32
 piabaroncini.com 32
 pillarboxblue.com 3
 pinewindsproductions.com 32
@@ -344,7 +331,7 @@ powellhammer.com 2
 powr.io 64
 prayingwithjamesbaldwin.com 8
 probablythis.com 1
-proverbs31businesswoman.com 99
+proverbs31businesswoman.com 98
 psychedelicadventure.net 7
 quantoforum.ru 16
 railways.ikidane.com 1
@@ -396,7 +383,6 @@ store.wirelesstag.net 2
 storyvents.com 2
 strangebuildings.thegrumpyoldlimey.com 259
 strategyintoreality.com 16
-succeedall.com 1
 sugomorinavi.com 3
 suidou-oyado.osdab.net 1
 superherojacked.com 96
@@ -411,7 +397,6 @@ tariffe.it 128
 taroz.info 3
 tcrumbley.blogspot.com 32
 tech2tech.fr 3
-technologygee.com 1
 technologystuff.co.uk 3
 teensurfer.com 5
 telewest.psend.com 4
@@ -443,7 +428,6 @@ uninformedinvestor.com 3
 uniqueropecraft.blogspot.com 1
 uniquesportz.com 1
 users.cecs.anu.edu.au 16
-vakantiefilipijnen.be 1
 vapsolo.co 32
 vegane-jobs.de 2
 verrekijkerbestellen.nl 2
@@ -479,10 +463,8 @@ xn--mbellexikon-rfb.com 3
 xn--u9j580ggfd24aoyvuwfhw1ahx6f.net 3
 yamakage-suguru.org 2
 yamanokujira.com 1
-yardcaregurus.com 1
 yardsalequeen.blogspot.com 1
 yourlifevalues.com 99
 yuyu-log.com 3
 zakkaroom.com 1
-zinatnieks.lv 1
 zoomy.club 3

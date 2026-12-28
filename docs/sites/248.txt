@@ -4,7 +4,6 @@
 50roads.com 32
 52yuna.net 1
 a-libri.blogspot.com 2
-abasiccomputer.com 1
 abeoffice.net 1
 abzu2.com 12
 acekojilee.com 3
@@ -18,13 +17,10 @@ allthingschristmas.com 17
 amandascookin.com 67
 amyknichols.com 8
 andbluesky.com 67
-andourotheradventures.com 1
 andthenwetried.com 98
-angelalanter.com 1
 anneburtwriter.com 8
 annehuthartist.com 16
 anodetofiction.com 16
-antifoodie.com 1
 anzugkauf.com 2
 aringharapetian.com 32
 ariwisner.com 16
@@ -40,7 +36,6 @@ berkshirelinks.com 3
 beziehungs-investoren.de 3
 bigbearhomestead.com 1
 bigtreeinthehouse.com 1
-bikhareakshar.blogspot.com 1
 billycoffey.com 8
 biography.sabdekho.in 1
 bizandbytes.co.uk 1
@@ -50,10 +45,8 @@ blog.mathbeforebed.com 3
 blog.miraishumbo.com 2
 blog.okashoi.net 1
 bluediamondstaginganddesign.com 1
-bmcextremecustoms.net 1
 bobbiskozykitchen.com 32
 bodyhack.jp 1
-born2luv.blogspot.com 1
 brolgapublishing.com.au 16
 buildmyonlinestore.com 1
 cacerfarien.fr 3
@@ -61,7 +54,7 @@ car-racing.info 4
 carbootsuk.co.uk 2
 carolwestberg.com 8
 cartwrightfitness.co.uk 2
-casosexpeditedfiling.com 97
+casosexpeditedfiling.com 96
 castlebridge.ie 16
 catswhotwitter.blogspot.com 1
 causewecanevents.com 32
@@ -102,7 +95,6 @@ diemitdemrotenlippenstift.com 2
 digitalerdenken.de 3
 dinnerumacht.de 3
 divinesecretsofadomesticdiva.com 1
-docksquadsports.com 1
 docoja.com 3
 donnamundinger-popsicletoes.blogspot.com 32
 dottortrash.it 128
@@ -130,7 +122,6 @@ familie-frey-strobel.de 1
 farmboxliving.com 2
 fashionratings.com 1
 filmsketchr.blogspot.com 3
-firefighter.webrid.work 1
 fluffenfrance.fr 3
 flyingsquadron.com 256
 forexkarma.com 3
@@ -150,7 +141,6 @@ goeverycorner.com 3
 gogo-type1.com 1
 golco31.com 1
 goodfeelingplace.com 1
-gourmetvox.com 1
 gracefulabandon.com 3
 gregorymurphy.com 8
 griffin.cocolog-nifty.com 1
@@ -198,7 +188,6 @@ invertirenbolsa.info 3
 it.gastronomiac.com 1
 jacquelinealcantara.com 8
 jameserith.com 2
-jamesleechen.com 1
 janmoran.com 8
 jboya38.com 1
 jesussoto.es 2
@@ -215,7 +204,6 @@ kidswintercoats.blogspot.com 5
 kiitekiite.net 3
 kodomo3.com 3
 konkatsu-chiaki.xyz 1
-kscuisine.com 1
 ktexperts.com 4
 kuchennymidrzwiami.blogspot.com 4
 kurashi-ii.com 2
@@ -244,22 +232,21 @@ maltipoo.ris-log.com 3
 mamaloveslittles.com 2
 mandyinmorocco.com 2
 manuelavitulli.com 1
-mappcraft.com 33
+mappcraft.com 32
 marchharriet.com 3
 marketer.money 32
 marketrealist.com 8
 markgordonbrown.blogspot.com 3
-marshallfoodtrucks.com 1
 masafumiotsuka.com 3
 mate-systems.de 1
 mayrasdesigns.blogspot.com 32
 mcgil.com 1
-mediaputer.com 3
+mediaputer.com 2
 meditofoundation.org 512
 meganpugh.com 8
 meigen.tokyo 1
 meppener.de 512
-metalcontrol.work 3
+metalcontrol.work 2
 mhy.speed.yukimizake.net 1
 mickherron.com 512
 migusu.com 1
@@ -289,7 +276,6 @@ nathanenglander.com 8
 netherwind-soldiers.de 4
 news.numlock.ch 128
 newscinema.it 2
-nightteer.co.in 1
 nihongo-bdama.net 3
 niigata-repo.com 3
 nohansland.com 1
@@ -310,9 +296,8 @@ oocities.org 167
 ooyakojou.com 1
 opinioniprodotti.it 1
 oxh.tennensui.tyonmage.com 1
-ozswoosh.com 1
 paleoinpdx.com 32
-panchirananpa.com 3
+panchirananpa.com 2
 parisconcarlo.com 128
 passing-note.com 3
 patriciabaileyauthor.com 8
@@ -390,13 +375,11 @@ southwestwriters.com 8
 spc-sakuma.spcstyle.com 1
 spielevz.de 3
 spiritofthelakeyoga.com 8
-spiritualite-reiki.com 1
 st-life.com 3
 staffnet.co.jp 3
 stainedpagenews.com 32
 stardonor.com 2
-stayoutofline.com 65
-stephen-gose.com 1
+stayoutofline.com 64
 stevenmelin.com 64
 sthelenaisland.info 3
 storybistro.com 1
@@ -406,7 +389,6 @@ sub-tle.com 2
 subsc-fun.com 1
 suegrafton.com 8
 sunomono19.com 3
-superhitideas.com 1
 surefeedback.com 32
 susannagebauer.com 32
 suzunone-musicsheet.com 1
@@ -418,7 +400,7 @@ teachingfsl.com 3
 technotes.flaming.ws 2
 tejas-desai.com 8
 tenntexas.com 35
-teologoresponde.org 3
+teologoresponde.org 2
 theamericantravelproject.com 4
 theblurayblog.com 1
 thefairyglitchmother.com 32
@@ -444,7 +426,7 @@ tothemoonandbacksleepconsulting.com 32
 toyboys.org 65
 tracycarpenter.info 32
 traderinsight.com 1
-travelsurflive.com 5
+travelsurflive.com 4
 treasurezoom.com 2
 trendpunjabi.com 3
 tri-tres.com 3
@@ -479,7 +461,6 @@ webright.net 1
 wellness.guide 1
 wholesomesoul.com 3
 wiki.audean.com 3
-wildaboutmovies.com 1
 williambryantlogan.com 8
 work-tvman.com 1
 wp.bedbible.com 32
@@ -498,5 +479,4 @@ yumemarche.com 7
 zappwala.in 1
 zhuchj.warozhu.com 1
 zipacasi.com 3
-zorrocomputers.com 1
 zutto-ne-home.com 1

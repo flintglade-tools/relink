@@ -19,7 +19,6 @@ afghan-web.com 2
 africanliberty.org 4
 ageekinjapan.com 26
 ajarndtbooks.blogspot.com 3
-akitoshiblog.com 1
 aladygoeswest.com 38
 alarmanlagen-abc.de 1
 albapr.net 1
@@ -32,19 +31,15 @@ anglersrest.blogspot.com 8
 annekrook.com 2
 antiquers.com 2
 apageawaybookreviews.blogspot.com 24
-appalachiantrailtravelguide.com 1
 apprendre-par-le-jeu.com 3
-apus-peru.com 1
 argonautswi.com 3
 arnaradovich.com.au 16
 artio.jp 1
 audiblebook.co.uk 16
 audiodramareviews.com 1
-authorscrib.com 1
 avnadvisors.com 1
-ayako-makino.jp 1
 backtofaith.com 1
-bakerbettie.com 3
+bakerbettie.com 2
 bangdesire.com 1
 bankers-hack.com 1
 be-outdoor.de 1
@@ -81,7 +76,6 @@ busymommylist.com 35
 butterfliesandblossomsfl.com 32
 cabezadealfiler.cl 16
 calledtolifecoaching.com 67
-camgirltoolbox.com 1
 canarybirds.net 4
 cappellmeister.com 130
 caraudioconnect.com 96
@@ -130,7 +124,6 @@ doodle-office.work 1
 dorukoma.online 1
 dostinhurtado.com 64
 doyoubi.cocolog-nifty.com 1
-dreamrenovators.com 1
 drg4.dancemania-ex.com 1
 dtm.review-preview.net 1
 dubaifashionnews.com 2
@@ -162,7 +155,6 @@ fitandvogue.com 32
 fitbump.ca 1
 folkvisualjapan.com 3
 formation-magnetisme.net 1
-forza.no 1
 foto-brandt.de 2
 fruitofthewombirth.com 96
 gamerseden.kir.jp 1
@@ -179,7 +171,6 @@ girovaghi.it 1
 glucoseman.com 3
 goldenmeangauge.co.uk 1
 good-topic-map.com 1
-gosuke.red 1
 grayflannelsuit.net 3
 gre.preview.magoosh.com 32
 green-escape.fr 3
@@ -252,7 +243,7 @@ kumatohiyoko.blog.kandh.net 1
 kwai-raku.com 3
 la-casa-bonita.de 130
 lacocinadelolidominguez.es 1
-laptoponbudget.com 3
+laptoponbudget.com 2
 laurence-legrand-auteur.com 1
 leadership.lifeway.com 2
 lebens-traum.eu 3
@@ -268,7 +259,6 @@ lordsgiftshop.com 2
 losimpermeables.com 1
 m2college.net 3
 magicalgoldens.com 1
-mail.nigeriannewsleader.com 1
 mail.thedetox.guru 3
 marginmakingmom.com 99
 marigoldsky.com 3
@@ -281,7 +271,7 @@ millennialprofessor.com 259
 mint-material.de 129
 modellbau-apps.de 3
 mojaszkocja.com 3
-momfabulous.com 35
+momfabulous.com 34
 montie.de 2
 moriyamajun.com 1
 mother-heart.mymemory.cc 3
@@ -292,7 +282,7 @@ myfinancialhill.com 35
 mygutsy.com 2
 myhappyenglish.com 1
 mymoji.jp 1
-myproscooter.com 97
+myproscooter.com 96
 mysimplewild.com 35
 namee.com 32
 naomiyamamoto1.com 3
@@ -325,7 +315,7 @@ paragraph.com 40
 passiondriving.de 2
 pb.brubakers.us 1
 peacehousestudio.com 32
-pennypress.co.uk 7
+pennypress.co.uk 6
 perfmatters.io 32
 personal-coaching-information.com 3
 petitexplorateur.eu 128
@@ -367,7 +357,6 @@ reserveamana.com 1
 robertwestbrook.com 8
 rodirwin.com 8
 rosalynpricenglish.com 1
-rovk.com 1
 royaa.net 2
 rozsavage.com 7
 rumdood.com 2
@@ -404,7 +393,7 @@ skysetter.com 1
 smartguyinatie.com 4
 smartmattressbuy.com 32
 soaring-sound-factory.com 1
-solidsmack.com 65
+solidsmack.com 64
 soniaroadlife.com 1
 speakoutloud.net 2
 sportsjoutatsu.com 2
@@ -444,7 +433,6 @@ tradinstuff.com 32
 treebirdbranding.com 16
 trend-media.com 1
 trendy-innovation.com 32
-trivdaily.com 1
 truetrae.com 3
 tsugitabi.com 3
 turbro.com 32
@@ -455,7 +443,6 @@ vivianbaruch.com 16
 vmusicians.com 1
 vtuber-matomeruyon.blog.jp 1
 wacco.info 3
-watchstar.co.uk 1
 we-need-money-not-art.com 2
 websiteplanningguide.com 16
 weebly.com 68
@@ -464,14 +451,12 @@ welding-advisers.com 7
 whatfriendsdo.com 32
 whatsgonnahappen.com 1
 white-anjel.com 3
-whitedrapes.com 1
 windburnedeyes.com 35
 wingmanwellness.com 32
 wordgalaxy.com 24
 wpxdm.com 3
 wuerzburcher.de 3
 xbox-360-kaufen.de 3
-xpredo.com 1
 yoshida-noujou.com 3
 your-profiling.com 3
 yourdaybymk.com 40

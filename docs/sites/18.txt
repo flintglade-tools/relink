@@ -16,7 +16,6 @@ alejandrocremades.com 8
 alexandrialivingmagazine.com 8
 almanews24.it 1
 alturl.com 128
-alwayswell.club 1
 americanblossomlinens.com 32
 amilliontravels.com 3
 anaelverdier.com 3
@@ -39,11 +38,9 @@ avalonschool.org 8
 awdsgn.com 2
 ayaminherb.com 1
 babytoolkit.blogspot.com 4
-backpackingwithabook.com 1
 balldiamondball.com 2
 bdw.okusan.bufsiz.jp 1
 beaconandburrow.com 1
-beautifulsong.com 1
 beeinspiredgoods.com 32
 beijingcream.com 8
 bellasatticstudio.com 64
@@ -68,7 +65,7 @@ bobpowell.blogspot.com 1
 bokeefarm.com 1
 bosssquash.com 3
 boundforsomewhere.com 16
-brokemountain.com 97
+brokemountain.com 96
 brooke-reports.blogspot.com 24
 brsinghindia.com 16
 bsfind24.it.gg 32
@@ -88,7 +85,6 @@ chariot-lab.com 1
 charlenemalandain.fr 1
 chemicalvoice.com 3
 cherry-blossom-world.blogspot.com 16
-chicagopolicescanner.com 1
 chiikawa.blog 1
 chimicaindustrialeessenziale.org 1
 chinaurbandevelopment.com 1
@@ -96,7 +92,6 @@ christypeterson.com 8
 cimbacreativefun.blogspot.com 32
 clavis-publishing.com 8
 claymontessorischool.com 1
-climbsmith.com 1
 club-caza.com 1
 codomoto.net 1
 comfytummy.com 3
@@ -167,14 +162,11 @@ fiestaybullshit.com 1
 filly-pferdchen.de 3
 finanzwesir.com 3
 findingpinsandneedles.com 259
-findingthelightindementia.com 1
 flyingoffthebookshelf.com 8
 foodmarriage.com 32
 forellesreceptai.lt 16
-forgottenjets.warbirdsresourcegroup.org 1
 formatfamille.fr 2
 forum.cancuncare.com 96
-fosterthefamilyblog.com 1
 freespirits.gr 32
 friendlygolfer.com 3
 friendsoffelines.blogspot.com 4
@@ -187,7 +179,6 @@ gainsayer.me 2
 gandn365.com 3
 ganz-wien.at 1
 gazeboonline.ca 3
-geekria.cn 1
 georginesaves.com 33
 get-a-wingman.com 34
 ghdsem.com 3
@@ -218,7 +209,6 @@ howardsfriedman.com 2
 howtl.com 3
 howto.co.uk 512
 howtoculinaryherbgarden.com 99
-howtodatewithstyle.com 1
 howtodotopics.com 1
 howtoreferral.com 32
 huntinggearguide.com 1
@@ -254,7 +244,6 @@ k9npx.com 1
 kajiakira.asablo.jp 5
 kalisch4kids.de 1
 kamon-art.com 3
-kcast.seesaa.net 1
 ke-tai.org 1
 keepinupwiththetatums.blogspot.com 5
 ken-int.com 2
@@ -288,7 +277,6 @@ loureed.it 1
 lovelik-zaitaku-work.com 3
 luftwaescher-test.net 2
 lynnkelleyrandomactsofwriting.blogspot.com 2
-macvm.com 1
 maerchen-madam.com 1
 mainlymacro.blogspot.com 16
 mapetitemediatheque.fr 2
@@ -306,7 +294,6 @@ mehrtexte.de 3
 mendthermography.com 32
 mensai.jp 2
 mentorshow.com 2
-merrissahardy.com 1
 messerschaerfer-im-test.de 3
 messyyetlovely.com 1
 micai100.com 3
@@ -345,7 +332,7 @@ ochsenhausen-regional.de 3
 okatabi.hill-in-biei.com 3
 omanghana.com 1
 oriental-forest.com 3
-ourjourneytohome.com 33
+ourjourneytohome.com 32
 ourvirginiahome.com 35
 palabrasyletras.com 16
 paolapozzolo.it 16
@@ -361,8 +348,7 @@ pinkinkoriginals.blogspot.com 32
 pixel77.com 36
 pla.credittuuhan.yukihotaru.com 1
 pojok-waroengkopi.blogspot.com 1
-postdynamic.capkite.com 1
-postgresonline.com 5
+postgresonline.com 4
 practicallyboho.com 32
 pretaenerd.com.br 1
 prettysimpleideas.com 3
@@ -374,7 +360,6 @@ raisingsheep.net 3
 raizofsuccess.com 16
 ramblingswithabookworm.blogspot.com 16
 razonpublica.com 16
-reallycoolchairs.com 1
 reframenote.com 3
 regina-web.jp 1
 relibrea.com 2
@@ -416,7 +401,6 @@ skin-drive.com 1
 slow-english.com 3
 smallbusinessonlinenetwork.com 8
 smallshindigs.com 32
-smarthomereviews-eh.ca 1
 smlmobile.com 1
 soko-hakuri.kakei-lab.com 3
 somebooksare.blogspot.com 8
@@ -499,12 +483,12 @@ vindicare.es 64
 virginiagolfguy.com 1
 vogelhauswelt.de 1
 vonbuchzubuch.de 3
-wanderlustandwellness.org 35
+wanderlustandwellness.org 34
 wartimeni.com 1
 wasatchfamilytherapy.com 4
 wasserburg-am-inn.de 3
 we-love.okinawa 1
-weedgadgets.com 99
+weedgadgets.com 98
 weekend-papa.com 2
 weiberhaushalt.de 3
 welcome-thanx.net 1
@@ -512,7 +496,6 @@ wheresnatalienow.com 1
 whitneycann.com 1
 wildardnamurchan.com 3
 willtuttle.com 16
-witl.com 1
 wjbrooksdo.com 8
 women-frauen.com 128
 workingwith.me.uk 1

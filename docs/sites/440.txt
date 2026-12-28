@@ -34,7 +34,6 @@ arcdgs.com 8
 archiebronsonoutfit.net 107
 artpeople.net 128
 artstudio5.com 1
-arwz.com 1
 assertnotmagic.com 2
 astediarte.it 1
 autoblopnik.com 2
@@ -46,14 +45,12 @@ bashar.jp 2
 beccamurrayphoto.com 32
 bedeliberate.com 2
 bedreports.com 32
-bermudalawncalendar.com 97
+bermudalawncalendar.com 96
 best-kindle-reviews.blogspot.com 5
-bestmvno.com 1
-bibliorgestates.librarika.com 1
 big-photography.com 1
 bioartsnyc.com 4
 biombohistorico.blogspot.com 1
-birds4hobby.com 3
+birds4hobby.com 2
 blackeiffel.blogspot.com 34
 blog.easthollow.com 2
 blog.lepetitprince.com 16
@@ -64,7 +61,6 @@ blog.memorize-it.com 2
 blog.riff.org 3
 blog.samanthabusch.com 8
 blog.sherlock.co.uk 3
-blog.sunsoftworld.com 1
 blog.tomiya-daisuke.com 3
 blogger-templates.blogspot.com 4
 blubrry.com 32
@@ -75,10 +71,8 @@ bust.com 10
 bustedcarbon.com 32
 cannaversesolutions.com 96
 cardealerpress.com 32
-catfoodpoint.com 1
 caumont.fr 1
 changemakeracademy.com 24
-chimpanzeefacts.org 1
 coastandcanyonwildlife.org 3
 collegeanswerguy.com 33
 com4shop.info 2
@@ -110,7 +104,7 @@ deliverancedefense.com 1
 derheilpraktiker.de 3
 diabetesstrong.com 64
 differentbydesignlearning.com 1
-dimension1111.com 3
+dimension1111.com 2
 dirkhayhurst.com 8
 disajp.org 3
 discoverthailandnow.com 1
@@ -118,7 +112,6 @@ disruptarian.com 3
 diversitytrust.org.uk 512
 dodomakase.com 3
 donotdisturbgardening.com 3
-doodlenerd.com 1
 dorareads.co.uk 3
 drakelelane.blogspot.com 2
 duckdogtrainer.com 2
@@ -144,7 +137,6 @@ envrak.fr 3
 eshalit.co.il 18
 espirite-radio7.blogspot.com 32
 everyoneeatsright.com 3
-extralab.org 1
 faith.yale.edu 8
 fanboyfactor.com 40
 favbook-reader.net 1
@@ -155,7 +147,6 @@ findwordpressthemes.com.au 96
 flixjunkies.com 2
 floriandennisson.com 3
 fotostrap.com 32
-frame-scarf.squarespace.com 1
 france-portugal.com 3
 frankies-world.de 3
 frederickpedalers.org 32
@@ -166,9 +157,8 @@ gadget.tomsdiary.com 1
 gaelico.net 2
 galpfair.com 32
 gardenstead.com 32
-gearbroz.com 1
 genbeta.com 16
-generatorgator.com 37
+generatorgator.com 36
 generazionegiovane.net 2
 gewinnspiel.tips 128
 gezzmedia.com 2
@@ -190,14 +180,13 @@ happy-bt.info 1
 hauserfoto.com 2
 hausschuh-alternativen.de 3
 heartjiji.com 3
-henscleancakes.com 1
 herrenschuhe.sale 1
 heymarissa.com 1
 hikinginmyflipflops.com 3
 himazine.org 1
 history.sseikatsu.net 3
 holifit.fr 1
-homeandgardencafe.com 33
+homeandgardencafe.com 32
 horrorigins.com 8
 hostingpolice.com 64
 hotaruoop.chu.jp 1
@@ -243,10 +232,8 @@ ktcupoftea.com 32
 laboratorym.com 1
 lakejoyfarmstead.com 2
 landed.beehiiv.com 96
-laughingquill.com 1
 laurenwood.com 2
 lawyeronamission.com 3
-le-spa-gonflable.fr 1
 leaddyno.com 32
 lehoarder.com 3
 lembutambun.com 1
@@ -295,7 +282,7 @@ miriamforster.com 24
 mizo001.com 1
 mjc-k.com 1
 mobile.vinasolutions.net 4
-momcuddle.com 3
+momcuddle.com 2
 monster-island.net 256
 montrealfinancial.ca 3
 morimotty.com 1
@@ -340,11 +327,9 @@ paragraphplanet.com 3
 parsonrob.com 4
 pastormatthew.co.uk 3
 pay.nuphy.com 32
-pdfbooks.ourhindi.com 1
 peacemedie.com 8
 peisersolutions.com 2
 peopleofthestone.com 3
-petdemy.com 1
 pho10.com 1
 pierrade.com 1
 pioneerprimitives.com 32
@@ -410,7 +395,6 @@ sixwordmemoirs.com 8
 smalllifehack.com 1
 smalltownlaowai.com 3
 smile-partners.net 1
-sobergroup.com 1
 solarforum.co.za 3
 sosukeblog.com 1
 southpacificsurvivor.com 16
@@ -445,7 +429,6 @@ thekitchenmagpielowcarb.com 1
 theme-de-soiree.fr 3
 themedsupplyguide.com 2
 themillennialman.com 35
-themoralinjuryinstitute.com 1
 thephilosopherswife.net 99
 thesmokingknife.com 3
 thetreasuretrail.blogspot.com 1
@@ -460,7 +443,6 @@ tokujudou.com 3
 tommywalksagain.com 2
 tomssl.com 2
 topdogtrading.com 2
-transformationspress.org 1
 traversebaycrochet.com 98
 treyolo.com 64
 triathlon-tipps.de 2
@@ -471,7 +453,6 @@ universo-nintendo.com.mx 2
 upload.a-system.net 4
 v-artofwellness.com 3
 vacances-aux-antilles.com 3
-valleyplatinumgarage.com 1
 vapsolo.com 32
 vgsearch.info 1
 vielfalten.com 3
@@ -482,17 +463,15 @@ walpow.com 8
 waschbeckenarmaturtest.de 3
 wastingtimewithalex.com 1
 webergrotte.de 1
-wellness-media.com 3
+wellness-media.com 2
 weltentdecken.eu 1
 wendysandeckelauthor.com 8
 werkzeugkasten-zusammenstellen.de 3
 whitfield.dk 3
 whodatnation.com 32
-wikibioworth.com 1
 williamtemplefoundation.org.uk 512
 wine-tuhan.com 1
 wizmaker.com 32
-wonderside.net 1
 world-charts.de 3
 worldinparis.com 3
 worldmusicpromotion.com 4

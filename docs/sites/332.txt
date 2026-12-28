@@ -35,7 +35,6 @@ blog.idesign-i.jp 1
 blog.mypapit.net 3
 bloggingask.com 32
 bookstoconsider.blogspot.com 17
-brauhauspotd.brauhaus.org 1
 breaking-news.jp 2
 brucerogersvaughn.com 8
 burninglizardstudios.com 3
@@ -60,11 +59,10 @@ combatrifle.net 32
 comicsrus.com 2
 comprarmihumidificador.com 2
 comsafe.de 6
-conniekresin.com 99
+conniekresin.com 98
 copyunlimited.com 3
 corej2eepatterns.com 1
 coreybarton.com 256
-craftplaylearn.com 1
 creatureofhabithairstudio.com 64
 credpr.com 8
 cruisedeck.de 3
@@ -98,19 +96,17 @@ eastcoastoffroading.com 1
 eatbook.sg 16
 echoechostudio.com 2
 edgeoflearning.com 3
-editoreric.com 1
-emergencymedicalparamedic.com 1
 enjoy-ongaku-tabi.tommysomekawa.com 1
 entrepreneurship.columbia.edu 32
 equal-eyes.org 8
 ericmiyashiro.com 3
 eroticmassages.net.au 16
 everymomentcounts.org 8
-exploring-castles.com 9
+exploring-castles.com 8
 fabriquersayourte.fr 2
 farawaypress.com 88
 fdx.it 1
-femestella.com 97
+femestella.com 96
 femtechinsider.com 3
 fetish-randy.com 1
 fightchaos.com 1
@@ -120,7 +116,6 @@ fiscallychic.com 34
 flourishingmama.com 3
 flyinginthespirit.cuttys.net 4
 foodindustry.com 2
-fortytwo-publishing.com 1
 fou-de-voyage.com 128
 fp-zeirishi.com 1
 gapsis.jp 3
@@ -135,7 +130,6 @@ gomenii.com 1
 goroyuru.com 1
 gospeldoctrine.com 2
 gregjones.com 2
-grillsforever.com 1
 guidasanleo.it 1
 guthealthimprovement.com 32
 hagex.hatenadiary.jp 2
@@ -149,9 +143,8 @@ hibino-gimon.com 3
 hidaegoma.jp 3
 hollyannjarvis.com 3
 hollywoodhillswife.com 33
-homeautomationcheck.com 1
 honscha.de 3
-howtomakeart.com 3
+howtomakeart.com 2
 hunde.com 1
 iamtrillyoga.com 32
 idscanner.us 1
@@ -260,11 +253,9 @@ mycraftyfriendjen.blogspot.com 4
 mygolfblog.de 3
 mygolfinsider.com 99
 mystartup.org 4
-nailsenvie.com 1
 nasuneko.com 1
 natufreelife.com 3
 nekonote-studio.com 3
-newburyhall.librarika.com 1
 nishiohirokazu.hatenadiary.org 3
 no-right-no-wrong.com 3
 noisecancellingearbuds.net 3
@@ -273,7 +264,6 @@ nourished-natasha.com 1
 okini.bookmarks.jp 1
 olivierrebiere.com 3
 organicadvices.com 2
-organichealthinizer.com 1
 osteopathicmedstudent.com 7
 outside-the-line.com 9
 oyakudachi-shelly.com 2
@@ -297,7 +287,6 @@ projectsmallhouse.com 3
 psprint.com 32
 purebalancelife.com 32
 ramengers.com 1
-rastaverse.com 1
 readinggroupguides.com 10
 reset.shrm.org 8
 resourcesforhistory.com 7
@@ -311,7 +300,6 @@ rockrivercafe.com 256
 rpin.org 1
 ruth-waters.com 16
 sadironman.seesaa.net 3
-saltwaterpoolandspa.com 1
 sarahwoodhouse.com 16
 sargacal.com 4
 savhixo.com 32
@@ -334,12 +322,11 @@ smarative.com 32
 smartbitchestrashybooks.com 311
 sofielambrecht.be 2
 somelifeblog.com 2
-soverynn.com 1
 sparedirectory.com 32
 sprockerlovers.com 1
 srilanka-promotions.com 16
 standupwithpete.libsyn.com 8
-stldenise3d.com 97
+stldenise3d.com 96
 store.mdwix.com 3
 strippersguide.blogspot.com 16
 studiotsc.com 1
@@ -349,7 +336,6 @@ sudokuoftheday.co.uk 5
 sunovertwomoons.com 3
 superbougnat.fr 3
 sushimachen.com 35
-svgk.librarika.com 1
 sylvias-quilts.blogspot.com 16
 synergynatural.com 16
 syoka-koyoblog.com 1
@@ -358,7 +344,7 @@ tat2designs.com 32
 tekdoze.com 1
 tennisracketpro.com 3
 tessaarlen.com 8
-thatsjustjeni.com 97
+thatsjustjeni.com 96
 theamazingplaces.com 3
 thedailycorgi.com 64
 thedailygardener.com 1
@@ -370,7 +356,6 @@ themakeuprefinery.com 67
 theonlyconsultant.com 32
 thesequinist.com 2
 thesmartlocal.my 16
-thesoothingair.com 1
 tokyozebra.com 3
 tomo-jrc.cocolog-nifty.com 1
 top10contents.com 3
@@ -378,10 +363,8 @@ top5bicis.com 1
 tosimizu.com 1
 true-well.co 3
 truecorsetespana.com 32
-truegabulldogs.com 1
 twocoffee.cafe 1
 udongo.de 128
-ufo-alarm.com 1
 upscstudymaterials.com 1
 uragaminote.com 3
 veteranwoodco.com 32
@@ -401,7 +384,6 @@ wiki.archiveteam.org 16
 wildlyrooted.com 8
 windows-se.knaka00.com 3
 wishfulendings.com 27
-wrinklereview.com 1
 writeful.blogspot.com 8
 writerspulse.org 2
 writingnag.com 3

@@ -22,7 +22,7 @@ alu365.net 3
 amypoeppel.com 8
 andainas.es 1
 anderes-sehen.de 3
-andorastamping.blogspot.com 99
+andorastamping.blogspot.com 98
 andrewjharvey.com 16
 androidworld.nl 128
 andtheniwokeup.blogspot.com 3
@@ -35,7 +35,7 @@ apneaypescasubmarina.com 1
 ashdodcafe.com 2
 astroken.stars.ne.jp 1
 attractionsmagazine.com 1
-auto-facts.org 37
+auto-facts.org 36
 autobahnbound.com 2
 autogiro.cronicaurbana.com 1
 banheirodossonhos.com.br 1
@@ -62,8 +62,8 @@ brasilnaagenda2030.org 104
 brombergtranslations.com 8
 budgetsmartgirl.com 32
 buypiracetam.net 64
-caninepals.com 33
-cannycostumes.com 33
+caninepals.com 32
+cannycostumes.com 32
 capsulecorpgear.com 33
 casis.blog 1
 casques-vr.com 2
@@ -77,12 +77,10 @@ christinamcdowell.com 8
 chugakujyuken-sansuu.com 3
 claimshelp.com 4
 clairegibson.com 8
-cmfdlibrary.librarika.com 1
 cocinaconreina.com 1
 cockneyrhymingslang.co.uk 1
 cotton-candy.fr 3
 cparesourcezone.com 1
-creativewithjaakko.com 1
 criticalengagements.org 8
 crojocorner.com 96
 cybercletch.com 2
@@ -159,7 +157,6 @@ gardenvisit.com 3
 gartenbirgit.de 7
 geekncomics.com 2
 gemmafisher.com 1
-ghapaghapnews.com 1
 ghibli-park.net 3
 giantsizegeek.com 3
 giftsmojo.com 32
@@ -167,7 +164,7 @@ glenwoodatlanta.com 2
 go.creativereadingadventures.com 1
 godeater2.game-cmr.com 1
 gohired.in 3
-greenglobaltravel.com 99
+greenglobaltravel.com 98
 greenthumbrevival.com 99
 gufetto.press 1
 habitante.it 1
@@ -250,9 +247,7 @@ lisakendallconsulting.com 4
 lomasvintage.com 1
 loyalistsagainstdemocracy.blogspot.com 3
 ludo-louis.fr 1
-luggagefactory.com 1
 lynnerickardsauthor.com 16
-m4up.net 1
 magenjennings.com 3
 maggiebrookes.uk 16
 mamarazziknowsbest.com 35
@@ -277,7 +272,6 @@ morganbaden.com 8
 moringa-steam.com 1
 motoroel-portal.de 2
 musingsat85.com 3
-mydecornews.com 1
 mysweetzepol.com 3
 mytuesdaytherapy.com 98
 myviralaffiliatesite.com 1
@@ -321,13 +315,10 @@ petitcraft.com 1
 philsmy.com 3
 pitchingmachinesale.com 1
 pixiesdidit.com 8
-podcastbrunchclub.com 1
 politicalscienceview.com 1
 practicalthreadmagic.blogspot.com 1
-prodietreviews.com 1
 publishlowcontentbooks.com 32
 publygraph.it 1
-purabtech.in 1
 quarterlyspeedbump.com 8
 quiltpatternlibrary.com 96
 rafilevy.com 64
@@ -340,7 +331,6 @@ reiki-zentrum-dresden.de 2
 relationshipsarecomplicated.com 8
 remoteflyer.com 1
 retail.nerdsquare.eu 2
-reviewring.com 1
 richmartini.blogspot.com 2
 richrusso.net 32
 ringword.com 1
@@ -348,12 +338,11 @@ robertforcier.com 1
 romston.com 3
 rosegeorge.com 8
 roukaisen.info 3
-rujak.librarika.com 1
 sachsendreier.com 4
 sagasengoku.seesaa.net 1
 saizero-writing.com 3
 sakuranoouchi.com 1
-salads4lunch.com 35
+salads4lunch.com 34
 samuraicarpenter.com 4
 sarahfit.com 34
 savlabot.com 35
@@ -403,7 +392,6 @@ takeextinctionoffyourplate.com 8
 talkingtechnology.com.au 1
 tambelanblog.com 4
 tamimize.com 3
-taobaohaul.net 1
 tarrask.com 3
 techgamelife.net 3
 techsamurai.net 2
@@ -430,7 +418,6 @@ tipsdemadre.com 2
 tonyyy.com 3
 topbeautybydeliria.com 1
 tr.passfab.com 32
-trailerparkscanada.com 1
 travaddic.com 3
 twimom101bookblog.blogspot.com 24
 typingsolutions.org.uk 1
@@ -444,7 +431,7 @@ v-i-m.be 2
 vanishingnewyork.blogspot.com 8
 vdlz.xyz 3
 veterinarymanagement.net 1
-visitingcooperstown.com 3
+visitingcooperstown.com 2
 vopro.pro 1
 wallydm.com 3
 wanderingtrip.com 32
@@ -458,7 +445,6 @@ worldtravel.de 128
 writermarketing.co.uk 16
 xacobeogalicia.org 105
 xiruca.com 3
-xn--rauchenaufhren24-wwb.de 1
 xn--tfro8rgvf523d.com 2
 xplaner.com 2
 yaegac.com 1

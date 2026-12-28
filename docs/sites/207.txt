@@ -87,7 +87,6 @@ ceridwenanne.com 3
 champ-epiclife.com 3
 chasseurdefantome.com 3
 cheesypennies.blogspot.com 5
-chewablestructures.com 1
 chirontraining.blogspot.com 1
 chizuomori.com 1
 chrisryanauthor.co.uk 512
@@ -105,7 +104,6 @@ colish-yuki.com 1
 comeinhandy.weebly.com 1
 comicsbackissues.com 35
 community.artisdo.com 1
-cookbetterthan.com 1
 coredynamicspt.com 32
 cosmichealthbook.com 8
 cosyhousehold.com 3
@@ -144,8 +142,6 @@ ehon-plus.com 3
 eleandela.com 32
 elegantastronaut.com 1
 empoweredwealth.com 1
-eoildiffuser.com 1
-epoxyresin.ca 1
 erisiantrubble.com 2
 escapehouston.com 3
 essentialanimals.com 19
@@ -195,7 +191,7 @@ hijoji.com 2
 hireauthority.com 1
 hiyasoftech.com 1
 holiday-trends.de 128
-holycool.net 113
+holycool.net 112
 homebodytherapyandyoga.com 16
 homesewnbycarolyn.com 1
 hybridathlete.de 3
@@ -218,7 +214,6 @@ ja.tech.jar.jp 1
 janelittlebotkin.com 8
 janiota-club.com 1
 janjolinka.com 16
-jasgeorgia.org 1
 jdonninibooks.com 8
 jeffzuckerman.com 8
 jen-mcintosh.com 16
@@ -250,7 +245,6 @@ kosodateblog.otou-no.net 1
 kreativ-i-tetblogg.com 128
 kubrick.site 1
 kunst-unterrichten.de 1
-kuperpresents.com 1
 kyomo-meshiuma.com 1
 lahr-regional.de 1
 lapalma7.blogspot.com 1
@@ -266,13 +260,12 @@ lifeofarealmom.com 3
 liflog.net 3
 limitededitioniphone.com 4
 lissamarieredmond.com 8
-liveland.net 3
+liveland.net 2
 livingandlovingourbestlife.com 3
 lkgs.net 1
 lokaltravel.com 32
 lollollol.net 1
 londonsvenskar.com 1
-lotusflowermeaning.net 1
 loveandrenovations.com 96
 loveyourcreativity.com 3
 lpcm.hypotheses.org 16
@@ -311,7 +304,6 @@ moneybyramey.com 3
 montessoriwritersthoughts.blogspot.com 1
 mor10.com 3
 motorsaegenkette-schaerfen.de 1
-moviedeputy.com 1
 mprgroupusa.com 2
 mtdf.de 3
 muhammad-mosque-12.com 1
@@ -342,7 +334,6 @@ okinawagurashi.com 3
 orderofbooks.com 1
 ordinarysherpa.com 1
 ourtipsandtricks.com 1
-palafoxlibrary.librarika.com 1
 palletandpantry.com 99
 paritto-poritto.com 3
 parksideclinic.ch 16
@@ -381,7 +372,7 @@ s-c.seesaa.net 1
 sanjivb.com 8
 savoir-ou-acheter.fr 3
 scanneranswers.com 3
-scarletfire.co.uk 65
+scarletfire.co.uk 64
 schwedencamper.de 128
 scienceandculture.com 4
 securitytoday.com 3
@@ -394,16 +385,14 @@ shirokumagorou.com 3
 shiwaza.com 1
 shootermakeready.com 4
 shop.purrrfectlyholistic.com 64
-shortvolumes.com 1
 sillasyescritorios.blogspot.com 1
 silvisaxena.com 1
 simmformation.de 2
 sittoku.net 3
-sleestakmusic.blogspot.com 65
+sleestakmusic.blogspot.com 64
 slidechef.net 96
 smarttravelroutes.com 1
 smile-times.com 3
-social.americanlifestylemag.com 1
 soufeeljoias.com.br 32
 sourcedexter.com 3
 spatrip24.com 128
@@ -414,7 +403,6 @@ sschan.org 1
 startupdiscuss.com 1
 stilettocity.com 32
 storypirates.com 8
-strandridge.com 1
 sumfeed.com 3
 susumu-diy.com 1
 swarthmorephoenix.com 1
@@ -455,7 +443,6 @@ vetbase.co.uk 1
 vinfo.jp 3
 vintagerock.com 3
 vncommerce.net 2
-vocationaltraininghq.com 1
 voyagebaby.com 3
 wakingtimes.com 54
 walkingtheparks.com 99
@@ -463,7 +450,6 @@ waoline.com 3
 weicherworld.com 512
 weimar-regional.de 3
 wemeantwell.com 3
-west-charm.com 1
 wie-behindert-bist-du-eigentlich.de 3
 wildhistory.org 1
 winddorf.net 1
@@ -475,7 +461,6 @@ workingdogmagazine.com 32
 world-wide-coach.de 3
 writersanctuary.com 33
 writewithharte.com 3
-wrrv.com 1
 wwjournal.ir 16
 xjin.kr 1
 xn--8mro61ayx1a.com 3
@@ -486,6 +471,5 @@ yazaway.jp 3
 yintah.com 1
 youlinguista.com 1
 your-personal-singing-guide.com 2
-yourislands.com 1
 yukiwokuu.com 1
 zukutora.com 1

@@ -6,14 +6,13 @@ activenews.ro 16
 acuariosdiy.com 1
 adorime.com 32
 adv150.net 1
-afashioncoops.com 1
 afb-skin.com 3
 aggiehairshapers.com 32
 aichi15.new-jp.com 1
 aidchild.org 1
 aifx.tech 3
 akibaphotography.net 1
-alicensetogrill.com 65
+alicensetogrill.com 64
 alnoorhomeoclinic.com 3
 amandacook.me 7
 amieandbethanieborst.com 8
@@ -38,15 +37,12 @@ availanetworld.ning.com 4
 awargamersneedfulthings.co.uk 1
 b-moviereview.blogspot.com 1
 babyjoy.ca 32
-bedroomreboot.com 1
 behindthebuckpass.com 32
 bellezaypeinados.com 2
 benjaminrachlin.com 8
 bespangledjewelry.blogspot.com 97
 bestcarweb.jp 1
-bestdecordesign.com 1
-bestmuaythaiboxing.com 3
-bigshoppingtherapy.com 1
+bestmuaythaiboxing.com 2
 biriya.sblo.jp 1
 bkh-katzenwelt.de 3
 blackfemlens.blogspot.com 8
@@ -70,7 +66,6 @@ bubblemanstore.com 3
 buffy.tktv.net 1
 buildaramp.com 1
 business-intelligence.consulting 3
-bwca.com 1
 camperrules.com 3
 cancerjourneysfoundation.org 32
 cardenchronicles.com 3
@@ -108,17 +103,13 @@ cult-of-tech.net 2
 dadicas.com.br 3
 dancesanctuary.com 8
 danielroop.com 3
-datelesstodating.com 1
 dcbengalcats.com 1
-decolleuse.com 1
 delirious.org.uk 3
 deluxecomfort.com 32
-designingvibes.com 1
 developerszone.net 32
 digestifs.world 32
 directory10.org 32
 disney-addicts.com 131
-distilledadrenaline.com 1
 divulgaciontotal.com 1
 dochaku.com 2
 docs.reactheme.com 32
@@ -134,12 +125,11 @@ dyslexiclogic.com 3
 ebinalog.com 3
 ebzoo.com 32
 ec2-44-240-206-123.us-west-2.compute.amazonaws.com 32
-eipelibrary.librarika.com 1
 elmaestromanu.com 1
 elpinatarense.com 1
 embeddedrelated.com 4
 engageexpo.com 3
-engineeranalysis.com 33
+engineeranalysis.com 32
 englischlehrer.de 1
 entrepucheros.com 1
 ereaderoticareviews.blogspot.com 3
@@ -149,12 +139,11 @@ everedia.com 1
 everydayholly.com 35
 eyestrain.sabhlokcity.com 1
 fatvat.co.uk 2
-fedupwithfatigue.com 1
 femmezine.fr 128
 filmdining.com 1
 filmflap.blogspot.com 1
 findingfavourites.com 3
-fitismed.com 37
+fitismed.com 36
 forwardslash.nl 32
 franchise-treff.de 1
 freegeographytools.com 3
@@ -209,7 +198,6 @@ intrinsichemp.com 32
 ishimotohiroaki.com 3
 itrustgodonly.com 2
 ja.myecom.net 1
-jacek-zieba.myapple.pl 1
 jackieshannonhollis.com 8
 jacobklamer.com 16
 japa-cal.com 1
@@ -258,7 +246,6 @@ ljuvamagnolia.se 128
 love-you-big.blogspot.com 16
 loveland.macaronikid.com 32
 lovelifefoodart.blogspot.com 1
-lovelyfoodblog.com 1
 loveselfcare.com 3
 lynchburgtickets.com 1
 m-shibitosuu.com 1
@@ -283,7 +270,6 @@ midorimitome.com 1
 mikwa.de 96
 mind-up-diet.com 3
 mirror.tsundere.ne.jp 1
-mirrorlesscomparison.com 1
 missxoxolat.at 3
 mixance.com 3
 moje-bookreviews.ronjie.com 7
@@ -292,7 +278,6 @@ momblog.de 2
 mominitaly.com 32
 mommygonehealthy.com 35
 moneyguy.com 6
-moriponia.jp 1
 motorsportmagazine.com 3
 mr-fragrance.com 2
 mrlocksmithtraining.com 3
@@ -305,7 +290,6 @@ myflagstaffhome.com 1
 myhometebiki.com 1
 myrtlebeachnews.com 3
 mysewquiltylife.com 96
-mytechclassroom.com 1
 nacionalidad.top 1
 nanndemoyattemiyo.com 3
 netzwerk-ag.ch 1
@@ -326,7 +310,7 @@ ohen.org 2
 old-morgan-addict.fr 1
 olmsteadpublishing.org 4
 oltre12.net 1
-omas-hausmittel.net 3
+omas-hausmittel.net 2
 onceuponadollhouse.com 32
 opac.pref-lib.niigata.niigata.jp 2
 openeducation.co.jp 2
@@ -340,7 +324,7 @@ pearl.hjp.jp 1
 pecolife.com 1
 pegfitzpatrick.com 2
 persona.venhoo.com 3
-petfriendlypoconos.com 33
+petfriendlypoconos.com 32
 petsandauthors.blogspot.com 2
 pettokei.com 1
 pickedbypoison.blogspot.com 16
@@ -362,7 +346,6 @@ raymondbarfield.com 8
 realhardwarereviews.com 1
 rebekahrjones.com 96
 recetto.fr 3
-regendus.com 1
 relocationcr.com 1
 rinnah.ca 32
 rishireddi.com 8
@@ -398,7 +381,7 @@ skiptomyewe.blogspot.com 1
 smartmoneysimplelife.com 51
 smartrecovery.libsyn.com 2
 snugharborproductions.com 1
-southerninlaw.com 561
+southerninlaw.com 560
 spannungswandler.info 3
 spontaneous-evolution.com 2
 ss-blog.com 2
@@ -409,7 +392,6 @@ stromerzeuger-stromgenerator.de 2
 studyandscholarships.com 1
 studyfromes.com 1
 stylelik.com 128
-successtotal.com 1
 surveycrest.com 32
 sustainablelivingpodcast.libsyn.com 32
 suzispooner.com 8
@@ -418,8 +400,7 @@ swashmanor.com 3
 sweetbitesblog.com 6
 taschenmesser-tests.de 3
 taylor-roberts.com 32
-techfishy.com 1
-techmazza.com 3
+techmazza.com 2
 thatspicychick.com 1
 the-hug.org 2
 thead.blog 32
@@ -443,7 +424,6 @@ thoughtparlor.com 1
 threshinggrain.blogspot.com 4
 tiendapink.com 1
 tipsboss.com 3
-tk03.org 1
 toddnief.com 2
 transpressnz.blogspot.com 16
 travishouston.com 32
@@ -457,7 +437,6 @@ twgph348.com 3
 twpcinerama.com 2
 uezon.com 3
 uk.brunomarc.com 32
-ultimategearlists.com 1
 uminecodo.net 1
 uncomfortableconvos.com 8
 unitedbyglue.com 16

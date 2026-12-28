@@ -27,7 +27,6 @@ ashleighnicoleevents.com 32
 astralinfo.org 1
 astroarts.co.jp 3
 asyou.es 1
-aubout-del-aiguille.fr 1
 automotive-technology.de 1
 autorin.writingwoman.de 1
 ayekah.org 4
@@ -55,7 +54,6 @@ blogdofla.com 3
 bloggingexperiment.com 32
 blueberryhome.fr 128
 bluetruth.org 2
-boardgamequest.com 1
 bookersatz.blogspot.com 20
 bookribooks.com 1
 bordeaux-marche-de-la-poesie.fr 2
@@ -87,7 +85,6 @@ creativlei.com 35
 critiquespot.com 32
 critrole.com 8
 cuisinecounselor.com 2
-cync.jp 1
 cynosurex.com 2
 daisyandjackhandmade.com 112
 damiensmithpfister.net 8
@@ -95,7 +92,7 @@ danakaye.com 10
 dashcamforum.de 3
 datsumo-school.com 1
 davidmweinberg.com 16
-debbie-debbiedoos.com 5
+debbie-debbiedoos.com 4
 debrapascalibonaro.com 23
 debtmanagement.goodbuddy.co 2
 decorativelightcovers.com 3
@@ -116,7 +113,6 @@ doitnowenterprises.com 1
 doitsukosodate.com 3
 don-don-dog.com 3
 doolwind.com 2
-dosthana.com 1
 dougahaishin-service.com 3
 drewthaler.blogspot.com 1
 drumalert.com 3
@@ -141,14 +137,11 @@ famiiku.com 1
 fashionableasia.com 1
 fashionair.com 1
 favofull.jp 3
-federal-prison.org 1
-fifth-dungeon.blogspot.com 1
 filmora.wondershare.co.id 32
 findyourfork.com 1
 fishingtails.co.uk 2
 fitmanpower.com 1
 fittolead.at 3
-fizzyparty.com 1
 forgoodbooks.com 8
 fr.carnegiecouncil.org 16
 frenchwineadventures.com 2
@@ -160,7 +153,6 @@ g-zone.come-up.to 3
 gamedoper.com 1
 gamehackerblast.com 3
 gamesourceonline.com 1
-gamingcr.com 1
 gartenelfe.info 2
 geekcaster.com 2
 geld-vergleich.net 128
@@ -192,7 +184,7 @@ hier-sparst-du.de 2
 himazines.com 3
 hirokom.org 3
 histamin-hilfe.de 3
-hollywoodandwine.co 65
+hollywoodandwine.co 64
 howtolearnmachinelearning.com 32
 hr.hajes.org 16
 hukusii.com 3
@@ -218,14 +210,11 @@ jissenpapa.com 1
 journalex.de 1
 juliajustiss.com 8
 justincawthorne.com 16
-kaldi.club 1
 kamihiro.net 1
 kanatomoyose.com 1
 kater-tom.com 3
 katscafe.com 4
-keepingupwiththepenguins.com 1
 ketocoache.com 32
-khakilab.librarika.com 1
 kiharahirokatsu.com 1
 knitbug2.blogspot.com 32
 kodoozi-fire.com 2
@@ -265,7 +254,6 @@ makeupbymaeve.com 64
 mamacolife.com 3
 manabugoto.info 1
 mantalkfood.com 1
-mappedbymegan.com 1
 mariko3.com 1
 markbenn.com 1
 masa10.jp 1
@@ -312,12 +300,10 @@ newregistrars.com 32
 nicorvo.net 8
 nmgenealogy.blogspot.com 5
 no29design.com 32
-noneesworld.com 1
 norealplan.com 1
 note.pandako.com 1
 nufflezone.com 1
 nurie-world.com 1
-nyfitnessbuzz.com 1
 nz.kluwell.com 16
 ofertizer.com 1
 ojw.king.karakuri-yashiki.com 1
@@ -335,7 +321,6 @@ photo.aruweb.net 3
 picantecooking.com 1
 pickawaypies.com 1
 pinaymom.com 1
-plainlight.com 1
 playlist-webradio.net 1
 plpeeters.com 1
 pndsa.co.za 64
@@ -359,7 +344,6 @@ relaxandhavefun.com 2
 renovatedfaith.com 3
 revolutionary-war-and-beyond.com 32
 rfg.jp 3
-roadtripalberta.com 1
 robertlettrick.com 8
 rootnutritionrd.com 35
 ruchikrandhap.com 3
@@ -395,7 +379,7 @@ staudt.info 2
 support.piktochart.com 32
 survivart.net 1
 susanryza.com 64
-syncopatedtimes.com 3
+syncopatedtimes.com 2
 tabitsuzuri.com 3
 tablet.wacom.co.jp 2
 takahashi-kaban.com 3
@@ -434,7 +418,6 @@ tothebatpoles.blogspot.com 2
 tradesecrets.live 32
 triholisticnutrition.com 32
 tripilare.it 1
-tropicalglen.com 1
 trstriathlon.com 3
 trucsastuces.fr 1
 tun.jyanjyan.kumogakure.com 1
@@ -456,7 +439,6 @@ vikistars.com 32
 voice-skill.venusinfurbroadway.com 1
 walkerpercyonline.blogspot.com 1
 walkinclinicnearme.net 1
-walkingnorthengland.co.uk 1
 warkentin-fotografie.de 33
 whatsuppp.com 3
 whilehewasnapping.com 3
@@ -465,7 +447,6 @@ wildoutpost.com 32
 winearomawheel.com 2
 wkevingilbert.me 3
 woodcoop.de 1
-wordpress-1650919-6562059.cloudwaysapps.com 1
 worldontheweb.com 4
 x1-f.com 3
 xn--7or041ccki98z.com 1
@@ -474,6 +455,5 @@ yanadalim.com 1
 yeshetsogyalling.org 1
 ynokenkyuuzyo.com 3
 yogawall.com 32
-yourgiftlists.com 1
 yoursecretrecipes.com 2
 zaivoo.com 3

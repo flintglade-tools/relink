@@ -13,8 +13,7 @@ adrianfaubel.com 3
 adventureawaits.ca 32
 afieldtriplife.com 8
 ageless-startup.com 8
-agoodhueblog.com 97
-agrtech.com.au 1
+agoodhueblog.com 96
 aide-repair.jp 1
 aidemae.com 16
 airflightlog.com 1
@@ -26,7 +25,6 @@ analogrelax.com 1
 anasattic.com 3
 ancover.de 3
 angielskiblog.pl 3
-animalhype.com 1
 annalechmann.com 3
 anne-boleyn.com 1
 annmarielord.com 16
@@ -41,7 +39,6 @@ artisannewsservice.com 3
 artsalliance.org 8
 ascensionlg.com 3
 asios.org 2
-aspartame-research.com 1
 aspatricias.com.br 128
 atxadvisors.com 3
 audia3.wikeo.be 1
@@ -70,15 +67,12 @@ bowdlers.com 3
 boxofideas.com 1
 brandonmull.com 8
 breehive.com 1
-brooklynboard.com 1
-bucketlistbars.com 1
 businessguru.co 32
 buuko.com 1
 bwimaginarium.com 2
 cabincritic.co 3
 cachetejack.com 8
 cafeandrew.com 1
-callmebetty.com 1
 caminochronicle.com 2
 candiceshyhooper.com 8
 caninecarecentral.com 3
@@ -111,7 +105,6 @@ creativeauthors.co.uk 8
 cricileaks.com 1
 crusadeforforgottensouls.com 8
 crystalplus.com 32
-daringtolivefully.com 1
 deboekenkastvan.nl 16
 deepkyoto.com 34
 delphinn.com 1
@@ -123,7 +116,7 @@ diegodecastro.es 3
 digitalmarketingacademy.co.za 32
 dogwoodsanddandelions.com 32
 domenicacooks.squarespace.com 8
-domestically-designed.com 35
+domestically-designed.com 34
 dotolove.com 3
 dropchem.com 1
 drsanity.blogspot.com 1
@@ -146,7 +139,6 @@ escape-team.pt 128
 evergreen.blue 3
 excell.click 3
 exerciseforfitnessonline.com 32
-eyossy.com 1
 faithtilleyjohnson.com 1
 familycarestl.com 1
 familypaws.co.uk 1
@@ -158,7 +150,6 @@ favomate.jp 1
 fbistudies.com 3
 federation-femmes-administratrices.com 4
 ferretsaspets.us 35
-finchbird.org 1
 firstknowwhatyouwant.com 3
 flhanin.com 3
 flippinfurnitureblog.com 64
@@ -175,7 +166,6 @@ frenzypost.com 32
 ftth-news.de 129
 funthingstodoincentralmass.com 3
 futureproof.pt 16
-gamegnome.com 1
 gamer-maus.info 1
 geek-news.net 291
 gerbstedt-regional.de 2
@@ -185,7 +175,6 @@ giftspeoplewant.com 99
 gifttool.com 32
 giga-news.wikeo.fr 1
 gimmieblog.com 34
-glennhughes.com 1
 gohealthybehappy.com 3
 goingindie.tech 8
 governanceschool.ir 16
@@ -198,11 +187,9 @@ gut-grillen.de 3
 gwi-consulting.de 1
 gyouzayasan.blog 3
 hanako-study.com 1
-happyknitter.club 1
 harvardmagazine.com 10
 hasenstall-kaufen.com 3
 healthywithhoney.com 3
-heavy-70s.blogspot.com 1
 hebrews12endurance.com 97
 heleneinbetween.com 35
 hermioneeyre.com 8
@@ -237,7 +224,6 @@ jenfergusonwrites.com 24
 jenniferbrowdy.com 8
 jessicabrody.com 24
 jimiripley.com 3
-jobbify.se 1
 johnbrennanjamboree.blogspot.com 2
 joltjournal.com 3
 joniocamp.com 3
@@ -270,7 +256,6 @@ laufenburg-baden-regional.de 3
 lawn-tech.jp 3
 lawstudentgifts.com 1
 le-message-du-plan-c.fr 1
-legendsondeck.com 1
 lenkradkralle.net 3
 likebeauty-blog.com 2
 lilithpress.ca 1
@@ -319,7 +304,6 @@ naturalnews.com 36
 naughties.net 1
 nellab.net 1
 newnarratives.org 8
-nextbop.com 1
 nicolatwilley.com 8
 noahpinion.blog 8
 nomoregrumpybookseller.blogspot.com 8
@@ -330,18 +314,15 @@ olivetreeclinic.co.uk 4
 one-100blog.com 1
 ookaminote.com 1
 orrohomedubai.com 32
-ourdepartureboard.com 1
-outdoors-international.com 3
+outdoors-international.com 2
 packtreff.de 2
 paddlethecurrent.com 3
 paintcoveredoveralls.com 1
-parrotessentials.co.uk 1
 passionnementcartes.blogspot.com 96
 paulagracedesigns.blogspot.com 4
 pawrpose.org 96
 pc.watch.impress.co.jp 1
 pcporpiezas.com 32
-peoria.citislicker.com 1
 petfriendlyvail.com 32
 petfriendlyvirginiabeach.com 32
 petrieflom.law.harvard.edu 8
@@ -354,7 +335,6 @@ placeofbooks.com 16
 planetaatabex.blogspot.com 1
 poetrystation.org.uk 2
 pokabe.com 1
-prepa.ch 1
 primevice.com 3
 pritzwalk-regional.de 1
 quiltingjewel.com 32
@@ -441,7 +421,6 @@ tarjascrafts.blogspot.com 2
 tegamisha.cocolog-nifty.com 1
 testdude.de 3
 tgelsher.com 3
-thankyourskin.com 1
 the-dr-2021.flywheelsites.com 8
 thebobbinjar.com 32
 thehealthysooner.com 4
@@ -466,7 +445,6 @@ torano-maki.net 2
 tounpipi24.com 2
 traumhawaii.de 3
 travelcontinent.at 1
-travelledsofar.com 1
 triciaisham.com 32
 triunfa-conmigo.com 2
 ttmonday.com 8
@@ -494,7 +472,7 @@ whyaminotrich.com 2
 wiki.frauenstadtarchiv.de 4
 wildrosereader.blogspot.com 8
 wine-planetary.com 3
-wjbq.com 513
+wjbq.com 512
 wolle-jacobs.de 1
 womansfashionbasics.com 2
 womensfashiondesigns.com 96

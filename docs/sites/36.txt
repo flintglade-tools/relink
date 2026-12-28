@@ -59,10 +59,8 @@ basicsofdigitalprivacy.com 2
 basketofcats.com 96
 basseditor.com 3
 bata-yaro.com 1
-bcclibrary.librarika.com 1
 beauty-frenchtouch.com 129
 beerbaseball.com 32
-bestscopeguide.com 1
 bienestarintegrado.com 1
 biglion.com 3
 birdsdepot.com 3
@@ -101,17 +99,14 @@ chatterie-silmalinor.chat-et-chaton.com 32
 chentito.com 32
 cherryfiona.blogspot.com 32
 childrensliteratureassembly.org 512
-chinaclife.com 1
 chita-design.com 3
 chrisconrad.com 2
 christinacameli.com 96
 christinesykes.com 16
 cienciahistorica.com 3
-classicyoyotricks.com 1
 claybyars.com 8
 clothinganalysis.com 32
 cloverhousegifts.com 41
-cmhsmedicallibrary.librarika.com 1
 coating-kakaku-hikaku.com 1
 codecognition.org 3
 coffee-explorer.com 1
@@ -121,7 +116,7 @@ connectwithcharles.com 1
 coupowned.com 3
 courthousecouture.com 1
 covenanter.org.uk 2
-crossicehockey.com 35
+crossicehockey.com 34
 cuisine.land 2
 cultbox.co.uk 2
 cutegirlshairstyles.com 12
@@ -137,13 +132,11 @@ detodomontessori.com 3
 dialog-radolfzell.de 128
 dianarowan.com 8
 digi-joho.com 1
-diycreated.com 1
-dragonlancemovie.com 3
+dragonlancemovie.com 2
 drjeffre.com 256
 drstrangelystrange.co.uk 512
 eastasianews.net 1
 ediscountshopping.com 32
-educationppt.com 1
 elektrische-fussbodenheizung.info 1
 elizabethbillingsley.com 8
 energy310.com 1
@@ -227,7 +220,6 @@ kab.wordpress.org 36
 kabuaf.com 1
 kagerou-kazoku.com 3
 kandroid.com.br 128
-kathyhester.com 1
 kawahara-stove.com 1
 kcrr.com 1
 keiosg.com 3
@@ -259,7 +251,7 @@ limogesjewelry.com 32
 lindyquinn.ie 2
 link.cover.phpslash.com 1
 lisa-choice-theorist.com 1
-litquotes.com 3
+litquotes.com 2
 logicpress.ie 16
 loveandoliveoil.com 72
 lukewreynolds.com 8
@@ -267,7 +259,6 @@ ma-tonblog.com 1
 machinote.com 1
 madisonvining.com 32
 madspad.com 1
-magnanimousrentals.com 1
 mainichi-camp.com 3
 makeindiegames.com.br 1
 makesomething365.blogspot.com 24
@@ -281,7 +272,6 @@ martinlaschkolnig.at 2
 mastersccg.com 32
 mattiekahn.com 8
 maxhartshorne.com 2
-meadowbrookeducation.com 1
 meandmytravelinghat.com 33
 meganmaynor.com 8
 melaniesantos.co 1
@@ -308,7 +298,7 @@ mysimplerlife.com 3
 nagasaki-search.com 3
 narzissmus-psychotherapie.ch 1
 neverendingvoyage.com 96
-news-people.fr 129
+news-people.fr 128
 njgunforums.com 1
 nowsavemore.com 32
 ntweblog.blogspot.com 1
@@ -363,7 +353,6 @@ rnrnow.com 2
 roman-catholic-saints.com 1
 romilybernard.com 18
 roppongi-minato.tokyo.jp 3
-runefactory3.koryaku-memo.com 1
 runningshoeswizard.com 2
 saekita.com 1
 salvomontalbano.it 1
@@ -371,8 +360,6 @@ samchoulove.com 32
 samunikki.seesaa.net 1
 scottsavagelive.com 2
 screwloosechange.blogspot.com 1
-seae.com 1
-selliphone.nyc 1
 semiconfareast.com 5
 semmelweis.info 16
 sendlite.com 3
@@ -422,7 +409,7 @@ tanosihoe.com 1
 tatianastearoom.blogspot.com 33
 tauchsignalgeber.de 3
 techieshe.com 96
-tekuben.com 3
+tekuben.com 2
 tenandsoprano.com 1
 tequilarack.com 2
 textilerecycler.blogspot.com 32
@@ -462,12 +449,11 @@ touristattractionsinmadhyapradesh.blogspot.com 1
 transform-elearning.com 32
 travel-ryokouki.com 2
 travelblurbs.com 2
-traveltmi.net 1
 trends.builtwith.com 32
 tricksroad.com 32
 tudodeviagem.com 128
 twobytwoart.blogspot.com 1
-uavadviser.com 97
+uavadviser.com 96
 uccidiungrissino.com 2
 uchunotane.com 1
 ukclearancecentre.co.uk 1
@@ -496,8 +482,6 @@ wits-corp.com 1
 womenalsoknowhistory.com 3
 wonderfultime.velvet.jp 1
 writersdigest.com 12
-xgamerss.com 1
-xn--nahrungsergnzung-kaufen24-vec.de 1
 xn--zdrt47doycp8lgp1at5b.xyz 3
 yama-mac.com 1
 yoshimura-taxconsultant.com 1

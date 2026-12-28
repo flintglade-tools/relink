@@ -2,7 +2,6 @@
 2bibliophiles.blogspot.com 27
 360roma.it 2
 3heures48minutes.com 3
-4malayalees.com 1
 4nerdy.com 32
 9thstreetbooks.com 8
 a-mei.jp 133
@@ -23,7 +22,7 @@ alchimieventi.com 2
 alexhalberstadt.com 8
 allisajacobs.com 32
 allstarpress.com 3
-alongforthetrip.com 33
+alongforthetrip.com 32
 amamiluka.com 3
 amicusproductions4.blogspot.com 1
 androidconfig.myfitnesspal.com 32
@@ -47,7 +46,6 @@ barackryphal.blogspot.com 1
 baseballdope.com 1
 baseballstats2011.jp 3
 bayareanotary.com 4
-bcisnotes.com 1
 bcmguide.com 2
 be-side.jp 1
 beaulebens.com 2
@@ -67,11 +65,10 @@ blog.schubachstore.com 2
 blog.shi-shi-design.com 1
 blog.tuki.info 1
 bobsbrewandliquorreviews.com 3
-bodyguardtraining.org 3
+bodyguardtraining.org 2
 boeklogboek.blogspot.com 16
 boilies.info 3
 bonblo.com 3
-bookeasytravels.com 1
 books.underthepillow.net 16
 booksbytheircover.blogspot.com 24
 boozebuddyupdate.com 32
@@ -104,7 +101,6 @@ comfynorth.ca 64
 concorsi-pubblici.org 1
 cottoncuts.com 64
 cricketcamping.com 3
-crockpotexpressit.com 1
 crookedcreekranch1.com 4
 cross1-womanlife.com 3
 crystalguidance.com 32
@@ -113,7 +109,6 @@ daisen.hatenablog.jp 1
 danawolterinteriors.com 32
 daniellegervino.com 32
 das-astrobuch.de 3
-data-analysis-stats.jp 1
 de-avanzada.blogspot.com 3
 dennishenson.com 32
 dereklidow.com 8
@@ -170,10 +165,9 @@ gabrielegoldstone.com 4
 genkitummy.blogspot.com 4
 gesegnetleben.de 3
 get-the-flat.blogspot.com 128
-getyourgeekonnow.com 1
 giftbasketsoverseas.com.globalaffiliateprograms.co.uk 32
 gillesenvrac.ca 3
-glutenfreedownhomecooking.com 3
+glutenfreedownhomecooking.com 2
 gmmalliet.com 8
 go4fp.com 2
 gocomics.com.br 8
@@ -198,7 +192,7 @@ healingheartissues.com 99
 healthybodymindsoul.net 2
 hellas-duisburg.xregional.de 2
 hentaibungaku.com 1
-highton-ridley.co.uk 3
+highton-ridley.co.uk 2
 himalayabound.com 8
 hof.ctuuhan.tubakurame.com 1
 hollypapa.com 2
@@ -210,7 +204,6 @@ howzoo.com 35
 hqgaming.de 1
 hrkmblog.com 3
 huahin-blog.com 1
-hyoshionnu.com 1
 iditmohr.co.il 32
 ifuekoogbomo.com 24
 imlindseylewis.com 3
@@ -219,7 +212,7 @@ inboedelopstal.nl 128
 incity-mag.com 8
 inhaltsanalyse.de 1
 insightfulinspirations.com 3
-inspiredbirthpro.com 3
+inspiredbirthpro.com 2
 interdependence.org 8
 investresearch.net 130
 ispm-seminare.de 3
@@ -300,7 +293,6 @@ mallize.com 105
 mamboserver.link 32
 marice.info 16
 masato-terrarum.com 3
-maths.manchester.ac.uk 1
 megane-shufu.jp 3
 memo.toyu3.net 3
 mentoring2mastery.com 2
@@ -323,12 +315,11 @@ mwyc.net 32
 mydistortions.it 1
 myedeleon.com 2
 mypersiankitchen.com 3
-myplaces.de 129
+myplaces.de 128
 myvirtualpianosheets.com 1
 nackenkissen-info.de 3
 nationalmusician.ca 3
 ned4hire.uk 1
-nekosan0.bake-neko.net 1
 ninin-yonrin.com 1
 noahfx.xyz 1
 nomad-hacks.com 32
@@ -362,7 +353,6 @@ portraitofabook.com 1
 pregnancyafterlosssupport.org 64
 progress-hope.com 1
 provaiciao.jp 3
-prowatches.com 1
 psychyogi.org 3
 qastack.net.bd 16
 qsaimarukan.sblo.jp 1
@@ -390,12 +380,10 @@ sankakutoyohaku.com 2
 sapporo-no-kids.com 3
 saraesploratrice.it 3
 sarahlangan.com 8
-schiermonnikoog.info 1
 schoolofrevivalfire.com 16
 searchingfulltime.com 7
 seattlemartialartsclasses.com 1
 shadymountainpetretreat.net 1
-sharkandpalm.com 1
 shop4iphones.de 128
 shopatkei.com 2
 simplysara07.blogspot.com 2
@@ -425,7 +413,6 @@ susannareich.com 8
 sushmahegde.com 16
 sweety-readers.blogspot.com 2
 syozawashin.com 3
-tapeplanet.com 1
 techapa.com 1
 techniktest-online.de 1
 thealbanypost.com 8
@@ -452,7 +439,7 @@ todayshaul.net 1
 tom-farr.blogspot.com 1
 tomas.pihelgas.se 32
 totetote123.com 1
-toyoigaku.genpoudou.com 3
+toyoigaku.genpoudou.com 2
 toyqueen.com 3
 tradingdiary.incrediblecharts.com 4
 travel-loves-photography.com 3
@@ -461,7 +448,6 @@ truddoma.ru 2
 truemag.org 8
 truenorthchurch.com.au 16
 tutuames.com 16
-tv.odontologiavirtual.com 1
 twofelines.com 35
 txantxangorria.eus 1
 udaanpunjabi.com 16
@@ -474,7 +460,6 @@ uslibertyjournal.blogspot.com 2
 usyo.net 2
 utterlypositive.com 3
 uzuragarou.tobiiro.jp 1
-vagabondvanguard.com 1
 vergelijkfotoboekmaken.be 128
 voelkerrechtsblog.org 8
 vst-joho.com 1

@@ -3,9 +3,8 @@
 50s-sm-wb.com 1
 512words.blogspot.com 1
 80smusicmayhem.blogspot.com 1
-9e9.biz 1
 abirdabroad.com 2
-accautomation.ca 3
+accautomation.ca 2
 acolorfuljourney.com 67
 adwenplus.com 32
 affiliatehomeland.marketingdrehscheibe.de 32
@@ -13,7 +12,6 @@ affiliatemarketingadviser.com 32
 akwebdesign.ie 16
 alexcadabravogel.com 1
 algama.it 130
-alldiyideas.com 1
 allievane.com 64
 allthingsfaithful.com 96
 alysonlynn.com 8
@@ -31,7 +29,7 @@ astorybookday.com 3
 atelier-scene.com 3
 auszeitnomaden.de 131
 awario.com 64
-awoodstory.com 3
+awoodstory.com 2
 baumbach-text.de 3
 beautyoutsider.com 3
 berettafleur.com 1
@@ -41,7 +39,6 @@ bibles.from.us.com 32
 bike-canada.ca 1
 billiardsforum.com 7
 bklynbill.blogspot.com 3
-blackandmarriedwithkids.com 1
 blacksinperiodfilms.com 1
 blog.cafe-lalune.com 3
 blog.enakko.net 3
@@ -53,7 +50,7 @@ blogmakesmelookfat.blogspot.com 32
 bonetactical.com 32
 bongobeat.com 3
 bonnieworks.com 1
-bookoblivion.com 5
+bookoblivion.com 4
 bpddemystified.com 8
 brandonwilborn.com 3
 brianasaussy.com 8
@@ -79,7 +76,7 @@ class-e-jp.com 16
 classicstarwars.net 35
 claytonecramer.blogspot.com 3
 cloudbasemayhem.com 3
-cnz.to 111
+cnz.to 110
 coachingleadstosuccess.com 3
 cogopet.com 3
 collierconnections.com 8
@@ -110,13 +107,12 @@ dishbydish.net 32
 dlmnursing.com 34
 docju.de 4
 donalupeskitchen.com 4
-donomite.com 1
 doulabusiness.com 1
 drakesorganicspirits.com 3
 dreamsaga.net 3
 drlaura.com 3
 e-book.accoacco.site 1
-ea-geier.at 3
+ea-geier.at 2
 earthfriendlytips.com 32
 eccentriclifestyle.com 3
 echr-online.info 1
@@ -131,7 +127,6 @@ espace2020.com 1
 espritdegabrielle.com 2
 eternallways.com 1
 eustonarch.org 3
-evanw.com 1
 fantabulouswords.com 8
 fawnchang.com 1
 feistyfrugalandfabulous.com 2
@@ -145,7 +140,6 @@ fitnish.com 3
 flight-services.com 64
 fliist.com 32
 flotality.co.uk 3
-fofrescue.org 1
 foodreference.com 5
 foolchurch.com 2
 footwall.club 1
@@ -181,17 +175,15 @@ hayomnews.com 32
 healthy-holistic-living.com 66
 hellokempfamily.com 32
 hellonutritarian.com 3
-hinaquotes.com 1
 hirowata.com 3
 historywow.com 2
 holdthebox.blogspot.com 2
 hollywoodherstory.com 8
-hostileoperationsteam.com 9
+hostileoperationsteam.com 8
 housingdesigner.uk 3
 howchow.blogspot.com 3
 huestel-gmbh.de 1
 i-mixs.net 1
-i74bridge.com 1
 iipaso.com 1
 ilovesexdolls.com 32
 indiankhanamadeeasy.com 1
@@ -220,7 +212,7 @@ kaya03.com 1
 kerstins-reich.de 3
 kickswalker.com 1
 kidojutu.com 2
-kiloohm.com 3
+kiloohm.com 2
 kimturrisi.com 8
 kingsofadventure.com 3
 kita-s.tomaremiyo.net 1
@@ -253,7 +245,6 @@ longevityfilm.com 104
 lottie.com 2
 luckettstoreblog.blogspot.com 4
 lukasvolger.com 8
-lululook.com 1
 lv.sabhlokcity.com 16
 maedakosen.jp 1
 mail.maplesyrupfarms.org 3
@@ -280,7 +271,6 @@ momstrosity.co 96
 mosoundworks.com 1
 mp-mappin.com 2
 mr-mojo-risin.com 3
-music.nihonsociety.com 1
 muskelaufbau.de 128
 mybookbasket.blogspot.com 16
 mydaintysoulcurry.com 3
@@ -320,7 +310,6 @@ petertremayne.com 3
 photographyclassforkids.com 1
 photos.mauroy.eu 1
 pimpmyseat.de 2
-plantssparkjoy.com 1
 plorganizer.com 1
 pmiyazaki.com 1
 poetrycenterpccc.com 3
@@ -335,10 +324,7 @@ proteus-international.com 8
 psicologiaapplicata.com 1
 psytherapy.ro 19
 pumpsselection.com 3
-qbible.com 1
 qualitystreet.fr 3
-queenofmykitchen.com 1
-queer-mittelrhein.librarika.com 1
 rasenvresser.de 3
 rasierer-tests.de 3
 rbw.pops.obunko.com 1
@@ -352,7 +338,7 @@ religion.wikibis.com 1
 reonatakenaka.com 3
 revelationforkids.com 3
 revivehairco.com 64
-rightmassager.com 65
+rightmassager.com 64
 rinrinto.com 3
 risingpun.com 3
 rokuyan.com 2
@@ -387,18 +373,16 @@ soundcommunities.org 16
 soundsandsymbols.co.uk 1
 spanglishschoolhouse.com 99
 starzip.de 128
-steelydandictionary.com 1
 stevencallahan.net 2
 submarinechannel.com 16
 sue3blog.org 3
-svgnation.com 97
+svgnation.com 96
 sweetnspicydesigns.com 1
 swisswuff.ch 2
 takoshi.com 3
 technicalguruji.net 3
 terral03.com 32
 tetsuya-next.com 3
-textmex.blogspot.com 1
 tezzers.com 3
 the1emptynest.com 1
 thebuckitblog.com 3
@@ -410,7 +394,7 @@ theglamlife.co 3
 themandyemerson.com 64
 thenatureplayground.com 1
 theoriginalheathergraham.com 16
-theothersideofthetortilla.com 5
+theothersideofthetortilla.com 4
 therovingfox.com 3
 thesimplelove.com 3
 thisbrilliantday.com 3

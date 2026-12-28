@@ -1,4 +1,3 @@
-192-168-1-1.wifirepeater.org 1
 38-life.net 3
 52editions.com 32
 acornsnuggetsofgold.blogspot.com 103
@@ -49,7 +48,7 @@ blog.ajpadilla.com 99
 blog.busk.co 2
 blog.dulichbui.org 1
 blog.hertz-works.com 1
-blog.klaushofrichter.net 3
+blog.klaushofrichter.net 2
 blog.leoparddrengen.dk 3
 blog.ookamikun.com 3
 blog.riywo.com 1
@@ -66,7 +65,6 @@ cancerfashionista.addcomdev.com 32
 carlakaplan.com 8
 carolannwebster.com 3
 carsharing-experten.de 128
-cattech-lab.com 1
 cecrisicecrisi.blogspot.com 3
 cedarhouseliving.com 56
 ceuxdenhaut.com 1
@@ -92,7 +90,7 @@ contrarycook.com 34
 convertyoutubetomp4.net 2
 corsedimoto.com 1
 countrymusicmeeting.de 2
-crafterhoursblog.com 3
+crafterhoursblog.com 2
 craftykari.com 64
 creativedayjob.com 64
 creditcardsforbadcredit.noskram.com 1
@@ -100,7 +98,6 @@ crescent-closet.com 3
 croire-en-moi.com 3
 crownones.com 1
 crunchtimefood.com 2
-ctmobiledetail.weebly.com 1
 cuak.com 1
 cursusnetwerk.nl 128
 d-evo.org 1
@@ -109,11 +106,10 @@ debradean.com 8
 deonnawade.com 34
 desafiosesucesso.com.br 3
 detective-conan-blog.com 3
-diannedecor.com 99
+diannedecor.com 98
 diegogallardo.com 129
 digital-produkt.de 3
 doablesimplicity.com 1
-doctordiariesblog.com 1
 dogsrealty.com 3
 drarjan.com 3
 drb.livedoor.biz 2
@@ -163,13 +159,12 @@ globalzone.fr 3
 goetzmd.de 3
 gonando.com 37
 gravitybread.com 3
-great-gift-ideas.org 353
+great-gift-ideas.org 352
 greenpromise.com 34
 greyhollow.com 1
 groovynewlife.com 1
 growingwiththeweb.com 1
 hachi-start.com 3
-hackoutdoors.com 1
 hananamio.com 3
 haseshizuka.com 3
 hawaii-guide.com 64
@@ -221,7 +216,7 @@ jkbhardwaj.com 1
 johncalabria.com 7
 joleisareviews.com 3
 jonathanlethem.com 8
-josiewanders.com 33
+josiewanders.com 32
 joyouslydomestic.com 3
 jrbeilke.com 2
 juliawhicker.com 8
@@ -236,7 +231,7 @@ kenpapablog.com 3
 keybookmarks.com 32
 killingmarketing.com 8
 kirbylarson.com 8
-kissmytulle.com 97
+kissmytulle.com 96
 kitchenist.com 2
 kleine-horst-live-musik.de 1
 kmweiland.com 2
@@ -249,7 +244,6 @@ kunisvision.com 32
 kurabeta.jp 3
 labo.seomix.fr 2
 lafilleauxbasketsroses.com 128
-lamilan.cafe 1
 latitudeb.com 3
 laurieconstantino.com 5
 law-school-books.com 1
@@ -271,7 +265,6 @@ lincolnstudies.blogspot.com 1
 litlovers.com 3
 little-fireflies.blogspot.com 16
 livelovemath.blogspot.com 1
-llero.net 1
 lomaportal.sandiegounified.org 4
 lombricomposteur-vermicomposteur.fr 3
 lostbands.blogspot.com 2
@@ -303,14 +296,13 @@ midlifehealthyliving.com 35
 milliebooks.com 3
 mindandbody.jp 1
 mindstreamconnect.com 1
-missanjiarabegum.com 1
 modellbahn-links.de 7
 momieri.net 1
 mommyshorts.com 111
 momoko-osusume.com 1
 montessoritides.com 2
 moori.musyozoku.com 3
-mostlymorgan.com 3
+mostlymorgan.com 2
 motonisky.jp 1
 motorcycles.news 2
 motorradbekleidung-tests.de 3
@@ -362,7 +354,7 @@ pfk.qom.ac.ir 16
 phoenixflames.co.uk 1
 phoenixway.net 4
 photo-partners.com 1
-photographyspark.com 99
+photographyspark.com 98
 pirateshipwrecks.com 263
 planetcioran.blogspot.com 4
 plitvice-lakes.info 1
@@ -424,14 +416,12 @@ sitesnl.com 3
 skyhawkenterprises.biz 1
 smallbusinessworldjournal.com 8
 smartmen2021.com 3
-sonderraum.de 1
 sousvide.com.au 1
-spiritrenewinghikes.com 1
 spreewelle.de 6
 startwithyou.co 2
 stevenwoodson.com 8
 strongbodypro.com 32
-studynomad.com 3
+studynomad.com 2
 suchnaexpress.blogspot.com 3
 sudoku-drucken.de 3
 supergirlradio.com 8
@@ -449,7 +439,7 @@ thebuenavida.net 4
 theconservativespot.com 1
 thecosydragon.com 18
 thecreativo.xyz 2
-thedaddyslife.com 33
+thedaddyslife.com 32
 thegirlonfoxylane.com 3
 thehappycatsite.com 2
 theistudio.com 32
@@ -472,12 +462,10 @@ timeprime.com.br 3
 tinto-eco.com 3
 todaysrunrun.com 1
 toenning-regional.de 3
-toolslaboratory.com 1
 toukoubouteshima.work 1
 tourguidetim.com 2
 tracers.com 32
 tragamundos.es 128
-traveleatblog.com 1
 tremorcare.com 96
 trident-com.net 1
 trojversie.sk 16
@@ -508,7 +496,7 @@ worldweb.it 1
 wpreset.com 64
 wtf-winningthefight.org 3
 xn--68j626g16bos6c1hv5tidic.net 3
-yakusugi.net 3
+yakusugi.net 2
 yes-we-cards.com 1
 yesforfairtax.org 32
 yourdurhamdentists.com 3

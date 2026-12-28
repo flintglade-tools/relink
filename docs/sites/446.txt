@@ -13,7 +13,6 @@ aidstation.net 3
 akane-shibuya.com 1
 akiyanazawa.jp 1
 albertosavoia.com 8
-alexa-consult.com 1
 alissagrosso.com 8
 allseasonsportfolio.eu 1
 amcarguide.com 2
@@ -25,7 +24,6 @@ anglicanjournal.com 16
 angrybbq.com 32
 anirishpatel.blogspot.com 1
 ann-sheridan.com 2
-anotherworld.librarika.com 1
 antoniodini.com 8
 aoi-gadget.icu 1
 archive.rushkoff.com 8
@@ -41,17 +39,14 @@ atitudinea.ro 32
 atulyabihar.com 3
 autismlife-blog.com 1
 autohistorypreservationsociety.org 3
-autonetlocator.com 1
 autos.seanfrego.com 2
 awayshewentblog.com 3
 awkoelewijn.com 33
-babygearcentre.com 1
 babyledbliss.com 64
 bakagaijins.blogspot.com 4
 balticworlds.com 16
 bands.koeln 1
 barms.jp 3
-basketball.asklatisha.com 1
 bcdietitians.ca 32
 beadsmagic.com 1
 becausereading.com 27
@@ -80,19 +75,18 @@ bridalshowerbingo.org 3
 bruneiresources.com 1
 bse2nse.com 1
 buecher.katjaelsner.net 3
-businesscookhouse.com 35
+businesscookhouse.com 34
 buybestcoffee.com 35
 campinglife.eu 1
 campingtentshub.com 2
 candacenicolephotography.com 3
-cardmunch.org 1
 caribjournal.com 3
 carlomassarutto.it 1
 carolinehattonauthor.com 8
 casa-aguacate.de 3
 catalogues-vpc.com 128
 cattailacres.com 1
-cdn2.couponcuttingmom.com 33
+cdn2.couponcuttingmom.com 32
 chan-bike.com 1
 charlestonlawngames.com 97
 chedenti.it 3
@@ -105,7 +99,6 @@ churchmotherofgod.org 6
 chuzai-china.com 1
 cindyvermeulentv.com 3
 cinemarecall.net 1
-classicalguitartones.com 1
 club-chantal.com 1
 cluttercricket.com 3
 cocoetlavieenrose.com 1
@@ -147,7 +140,6 @@ djuran.gambaya.com 3
 dornstetten-regional.de 1
 dougharvey.blogspot.com 8
 drone-aerialshoot.com 3
-dutchwannabe.com 1
 eblogarithm.com 4
 eco-energie-montreal.com 3
 eco-river.com 1
@@ -197,7 +189,6 @@ globaltravellerblog.com 2
 gls-sprachenzentrum.de 128
 goodbooksgreatlife.com 33
 greatgrillin.com 3
-greenenergy4.us 1
 grillingcompanion.com 258
 grocerystoreshelving.com 96
 groeningen-regional.de 3
@@ -206,7 +197,7 @@ guitarjar.co.uk 2
 haarmodelle-gesucht.de 1
 hajipion.com 3
 hakudai.club 3
-halegrafx.com 3
+halegrafx.com 2
 halvar.at 2
 hapamama.com 11
 hardeybordercollies.com 1
@@ -222,7 +213,6 @@ hgvtpro.com 1
 hietori.site 1
 hitsujigame.com 1
 hogavserier.se 16
-homegardeners.in 1
 hopeforhurtingwives.com 3
 horaiseiyaku.seesaa.net 1
 horn-kei-harmonica.com 1
@@ -240,7 +230,6 @@ immo-magazin.de 3
 inauguralhomes.com 3
 indiecreative.com.au 16
 industrycafebytes.com 1
-infowelt.news 1
 ingelborn.com 2
 inseln-zum-traeumen.de 2
 inspiration.farbenmix.de 2
@@ -320,7 +309,7 @@ lqc.yousi.suki-ari.net 1
 lsa-teamintraining.org 98
 lshapedbunkbed.com 3
 lucabottazzi.it 2
-lvonestopshop.com 33
+lvonestopshop.com 32
 magetopi.com 1
 maliluno.eklablog.com 1
 malinois-unter-schwarzer-flagge.de 1
@@ -361,7 +350,6 @@ nagellackwelt.de 130
 naila.us 1
 nandemoranking.site 1
 nature-kapinon.com 1
-naturescanvas.net 1
 nerd-ranch.de 3
 netbiz-try.com 3
 neteclass.com 1
@@ -369,21 +357,18 @@ new-new.cocolog-nifty.com 3
 newpluralists.org 8
 news-kousatu.com 1
 newwork-newculture.dev 8
-nfs-inside.de 3
+nfs-inside.de 2
 nicolewhitewellness.com 1
 niranjanvenugopal.com 96
 nomadbento.es 97
 notebookcheck-tr.com 32
 nothinglikeasong.com 8
 ocaloca.it 1
-off-grid-basement.com 1
 ohsocutebylisa.blogspot.com 32
 omnivas.jp 3
 omventure.squarespace.com 32
 onelovecooking.com 1
 onestopgolfing.com 1
-oregonlam.com 1
-orehare.com 1
 orthopaedic-surg.com 3
 otaku2shuume.jp 1
 ovis-post.com 3
@@ -409,7 +394,6 @@ portlandobserver.com 8
 positivepersistence.com 32
 preserving-wealth.ca 16
 pressing4truth.blogspot.com 1
-printabletreats.com 1
 python-beginner.blog 1
 quescoaching.com 1
 racetopassiveincome.com 3
@@ -438,7 +422,7 @@ savoiagraphics.com 512
 scoutingresources.org.uk 3
 script.boy.jp 3
 scrollpublishing.com 2
-scrummylane.com 33
+scrummylane.com 32
 secretary4life.com 35
 semisweettooth.com 10
 senzo-kakeizu.com 2
@@ -474,7 +458,6 @@ stormingthefloor.com 32
 studiogoodwinsturges.com 8
 study-guide.hatenablog.jp 3
 suan.tokyo 3
-sugaspiceeverythingnice.blogspot.com 1
 suikouen.co.jp 1
 sundazesaltair.com 3
 supercampingtips.com 3
@@ -488,7 +471,6 @@ technogog.com 32
 teknutrition.com 32
 tenbestly.com 3
 tendance-gourmande.over-blog.com 1
-texaslovely.com 1
 thealmostathlete.com 3
 theculture.org 3
 thefrumiousconsortium.net 3
@@ -538,7 +520,6 @@ yamabuki-syoten.net 1
 yamadatatsuya.com 3
 yogabycandace.com 105
 youyaku-blog.com 3
-yugoblok.com 1
 yujiblog.org 2
 yunnuengonzalez.com 1
 zahf.me 3

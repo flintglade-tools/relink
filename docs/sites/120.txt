@@ -1,14 +1,12 @@
 100historicaldrama.com 1
 120perhour.com 2
 1782farm.com 1
-1sale.com 1
 2009gtr.com 1
 205degrees.com 2
-208.properties 1
 300hertz.de 2
 aboveandbeyondgardening.com 3
 abroad.amary-amary.com 3
-actingcareerinfo.com 5
+actingcareerinfo.com 4
 addyteen.com 8
 afzir.com 16
 aikikaimalta.com 2
@@ -19,7 +17,6 @@ akkuschlagschrauber-test.net 3
 alanflurry.com 12
 allabout3rdgrade.com 3
 ameliawellbeing.com 64
-americanaquabiotech.com 1
 amplifiibook.com 8
 anaimlesswalk.com 1
 anisalewis.com 1
@@ -67,7 +64,6 @@ brainshieldingstore.com 2
 brighteyedbaker.com 3
 buu.ippin.okoshi-yasu.com 1
 caligirltravelsworld.com 3
-campinggearpros.com 1
 capitalcritique.com 32
 cardiosurgeon.co.uk 16
 cardmakingcircle.co.uk 97
@@ -93,7 +89,6 @@ critiquesisterscorner.blogspot.com 16
 dabblingmomma.blogspot.com 1
 dadreaditfirst.com 3
 danaccarver.com 16
-dareviews.com 1
 dawnthegourmand.com 33
 deadtreeedition.blogspot.com 3
 deafpilotboytv.blogspot.com 1
@@ -134,7 +129,6 @@ everyday-vegetarian-recipes.com 4
 explorenewfoundlandandlabrador.com 7
 eyescoffee.com 1
 falque-editions.com 2
-finsavvypanda.com 1
 fionamaclean.com 16
 flyfree.life 3
 foodrecipes.cc 33
@@ -156,14 +150,11 @@ gilsousa.eu 3
 gioorgi.com 3
 girls-real.2chblog.jp 2
 giuseppefava.com 35
-gizmosphere.org 1
 glenntremain.com 32
-golddecornews.com 1
 greenmeetings.info 3
 gsbddigital.com 1
 guide2mobiletesting.blogspot.com 3
 guitareffector.com 2
-guitars-lesson.com 1
 hard-boiled.me 3
 harukaaoki.com 8
 healthheritageresearch.com 5
@@ -172,7 +163,6 @@ hebammesvenja.com 1
 hedgehogdryer.fr 32
 hendoku.xyz 3
 herandherdogs.com 3
-herb1.xyz 1
 herothemes.com 32
 hk.thenomadfamily.org 16
 hmlivorno.com 128
@@ -214,7 +204,6 @@ kenner-potf.blog.jp 5
 kensho-zukan.com 3
 kevinsmokler.com 8
 khabarup.com 1
-kidsbedtimestory.com 1
 kinesio-tape-handel.de 1
 kn-swim-lab.net 1
 knowledge-management-online.com 3
@@ -263,7 +252,7 @@ memoirs.sraghav.in 4
 menos1naestante.com 16
 merkaelalife.com 32
 metroville.fr 3
-micaolinghouse.co 97
+micaolinghouse.co 96
 michellehouts.com 8
 michellepillow.com 523
 mikubeauty.com 3
@@ -278,7 +267,6 @@ mleedecor.com 1
 momofuku.jp 1
 montgomeryteambuilding.com 1
 moonlitmedia.com 32
-motoglasklar.de 1
 motonesu.net 3
 movieswithaplottwist.com 1
 mrmrs.golf 3
@@ -286,9 +274,8 @@ mrschadt.com 3
 msoreadsbooks.com 8
 mukachi.com 1
 mvno.main.jp 1
-myfinalphoto.com 35
+myfinalphoto.com 34
 myflasks.com 2
-myrcic.org 1
 myshabbystreamsidestudio.blogspot.com 16
 mysugarfreejourney.com 16
 nagi-yk.com 3
@@ -337,7 +324,6 @@ potch-wiki.blog 1
 prettytogether.com 16
 priyaparker.com 8
 punkednoodle.com 16
-purepero.com 1
 purplelightvacations.com 96
 r3v-laser.fr 1
 re-bells.com 2
@@ -370,12 +356,11 @@ sewlittlefabric.blogspot.com 32
 shasnadesh.com 1
 shawar3na.com 1
 shemaiahgonzalez.com 1
-sheneedsless.com 67
+sheneedsless.com 66
 shikumikan.com 3
 shiroimokuren.info 1
 shoestringbaby.com 3
 shogaigeneki.com 3
-shopping101.com 1
 shoppinggrab.com 32
 signalproblems.substack.com 8
 simplycyn.com 32
@@ -383,10 +368,8 @@ simplysarena.com 34
 singleguytraveler.com 3
 sio-impression-blog.blogspot.com 1
 smallspacegardenpros.com 3
-smaridge.com 1
 soakoregon.com 2
 soccerland.sports-classics.stream 1
-solarpowerpanels.co 1
 songwritersclubhouse.org 32
 speechandlanguagekids.com 2
 staging.fishlaboratory.com 3
@@ -410,13 +393,11 @@ takingcareofgrandma.com 3
 taxwork2.com 2
 teacharound.com 32
 techetron.com 1
-teletherapycentral.com 1
 testautomatisierung.org 1
 thatsdeelicious.com 3
 the-ballet.com 3
 the-man.gr 96
 theapprofessor.libsyn.com 35
-theasylumforwaywardvictoriangirls.com 1
 thebridgetogrowth.com 8
 thecentercolumn.com 3
 thecheesethief.com 259
@@ -424,7 +405,6 @@ thecrankymonkey.com 3
 thedeepsleepco.com 32
 thedrumrudiments.com 1
 thefinancialjourneyman.com 2
-thefreewindows.com 1
 thegirlwholoveshorror.blogspot.com 3
 thehistoryreader.com 10
 theindependentreviewssite.org 8
@@ -436,7 +416,7 @@ therightgpt.com 1
 thesessionshouse.com 32
 theworld.org 10
 thinkingkidsblog.org 2
-thriftanistainthecity.com 3
+thriftanistainthecity.com 2
 tightwadthursday.com 1
 tipsforlawyers.com 2
 tishnwonderland.com 32

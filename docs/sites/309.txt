@@ -4,7 +4,6 @@
 1momagainstmoney.com 3
 3061.jp 3
 3jsb-joho.com 1
-4wdtalk.com 1
 67care.jp 1
 a-zs.net 1
 academiadecorte.com 1
@@ -32,8 +31,6 @@ amerika.nl 128
 andrewgaia.com 2
 anipassion.com 1
 annapolis-nutrition-fitness.com 2
-anthonybwashington.com 1
-antiquetrader.com 1
 appgefahren.de 226
 archiv2.dasgelbeforum.net 1
 astronote-cam.com 1
@@ -44,7 +41,6 @@ b-paramedical.fr 3
 b5.gaskutsche.de 1
 baliktahanangkatoliko.com 4
 barrancapress.com 8
-base-inf.com 1
 baumportal.de 4
 beagleboard.org 1
 beautifuldayblog.com 3
@@ -60,7 +56,6 @@ blog.karky7.com 3
 blog.ljjones.com 2
 blog.personal-factory.com 1
 blog.sahitahu.com 3
-blog.woga.me 1
 blogh.adrianbischoff.com 2
 blogsbyaria.com 99
 bobseverns.com 2
@@ -75,7 +70,6 @@ camera10.me 2
 casadewinn.com 1
 catsdiscovery.com 3
 chathamjournal.com 1
-cheatscorner.de 1
 chicanol.com 2
 christianleadersinstitute.org 2
 christianmeaningofnames.com 2
@@ -83,7 +77,6 @@ christmascountrymom.com 3
 click.convertkit-mail.com 32
 cmsapi.theepochtimes.com 1
 cobaltapps.com 32
-cocaineandrhinestones.com 1
 compasslearning.us 2
 concrank.com 2
 cookinandcraftin.blogspot.com 4
@@ -106,11 +99,9 @@ disconnectbook.com 8
 domakebuild.com 3
 dominoc925.blogspot.com 3
 downtoearth.org.in 8
-dqw.xlsgm.net 1
 drbookspan.com 2
 drivelanddrool.com 8
 dusseldorf-lleva-umlaut.com 3
-dustydepot.com 1
 duz.douzo.sukimakaze.com 1
 easyaffiliate.com 32
 ecomfio.uk 3
@@ -161,12 +152,10 @@ growwealthadvisors.com 3
 grundstuecksverwaltung-gesucht.de 128
 gudrun-wilhelm-aquarelle.de 1
 guiderecommended.com 3
-gvb.com 1
 gypsymoonapothecary.com 1
 gypsynester.com 8
 h-yamaguchi.net 7
 hackingroomba.com 2
-hairworldmag.com 1
 hamweekly.com 32
 hanabiboy.blogspot.com 3
 hanchizenkai.com 1
@@ -221,7 +210,6 @@ legendelectronic.com 3
 likeshare.co.jp 2
 lipa-lipa.ro 128
 lirerelire.blogspot.com 1
-literarysomnia.com 1
 littlechanges.com 1
 littlenookstudio.com 32
 localpassportfamily.com 99
@@ -277,7 +265,6 @@ nettoyeurhautepression.biz 3
 newmensstyles.com 1
 news.flinders.edu.au 16
 nikkeisangyou.com 3
-nikki-schreiner.squarespace.com 1
 nmortho.com 5
 northlandfan.com 1
 norwegianmentor.com 4
@@ -285,12 +272,11 @@ noworrycurry.com 1
 nsphnmaki.com 3
 nuntype.com 1
 nyc-info.de 3
-okaygambling.com 1
 oldworldsourdough.com 32
 onemomsview.com 1
 oneo8.net 1
 opticiannow.com 3
-optiderma.com 3
+optiderma.com 2
 oqlup.com 1
 ossifymedia.com 4
 ost-impuls.de 128
@@ -308,7 +294,6 @@ peteskillman.com 2
 petitsharicots.org.uk 7
 pferde.world 3
 phasetwofitness.com 1
-pixelhiker.com 1
 planzdiet.com 1
 politics.hakase-jyuku.com 4
 poneteenforma.com 3
@@ -337,13 +322,11 @@ rekishi.sseikatsu.net 3
 reneeskitchenadventures.com 4
 resemom.jp 3
 rhein-fliege.de 3
-ritweb.com 1
 rocktorch.com 2
 router-kaufen.eu 1
 ruicardo.com 3
 runsonespresso.com 99
 ruthcrilly.co.uk 2
-rvandtrailerrentalguy.com 1
 rvcruisinglifestyle.blogspot.com 2
 ryoshr.net 1
 sabanikomi.cocolog-nifty.com 4
@@ -375,7 +358,7 @@ speelkleed-baby.be 3
 spesen-ratgeber.de 1
 spieltheorie.de 3
 splab.org 2
-sportcoaching.co.nz 33
+sportcoaching.co.nz 32
 squeakybooks.blogspot.com 19
 srninfosoft.com 1
 stalag18a.org 1
@@ -394,7 +377,6 @@ talesfromtheturnbuckle.com 4
 tallerdeidiomas.com 1
 tamaracamerablog.com 96
 tameradarden.co 3
-teamimports.com 1
 terracivis.dog 2
 test.rrwr2022.com 2
 the-travel-bunny.com 96
@@ -408,7 +390,7 @@ theliebers.blogspot.com 1
 thepunkrockprincess.com 32
 thesavvycampers.com 3
 thesweetiechronicles.blogspot.com 16
-thewanderfulme.com 97
+thewanderfulme.com 96
 thewiseadventurer.com 3
 thewomanwhosparked.com 2
 thewoolf.org 24
@@ -419,9 +401,8 @@ tiggersscrapplace.blogspot.com 97
 tinysubversions.com 32
 titval.fr 3
 tonymcgregor-tonysplace.blogspot.com 3
-tool.report 1
 topkhoj.com 1
-topteny.com 33
+topteny.com 32
 transitionalwellnesscenterllc.com 32
 transportmaritime.net 3
 travel.iknaru-log.com 3

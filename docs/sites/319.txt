@@ -19,7 +19,7 @@ alejandrogalindotrainer.com 1
 ambervalley.info 1
 andreas-horvath.de 2
 angrygreycatreads.com 16
-apogeephoto.com 3
+apogeephoto.com 2
 aromaintokyo.com 3
 artiestennieuws.nl 128
 arukehashiruna.com 1
@@ -35,7 +35,6 @@ awesomegalore.com 1
 azzacrane.com 2
 bahamasb2b.com 1
 baldselect.com 97
-bassguitarguide.com 1
 becreative-englishschool.com 1
 beesboutiquebooks.biz 16
 beforester.net 1
@@ -53,8 +52,6 @@ blog.isoternet.com 3
 blog.planetargon.com 2
 blog.thefoleyhouse.co.uk 3
 blog.y2ji.co.jp 1
-bloodymarytour.org 1
-bluelightatnight.com 1
 bonesmonroe.com 8
 bookshelf.rikei-style.net 3
 bowhunting.net 1
@@ -63,7 +60,6 @@ brainshottherapy.com 16
 brianmeehl.com 8
 brobible.com 99
 bucharestinsideout.com 34
-buffettfan.com 1
 buildmindpower.com 3
 bullwhips.org 1
 bureainfo.com 1
@@ -75,15 +71,12 @@ calm-living.com 1
 canadiannpizza.com 32
 captainnegative.com 2
 carolineheller.com 8
-casebookofrabbitblack.com 1
 casquebluetooth.fr 2
-catchmarketingservices.com 1
 catnetwork.org 32
 ccmcafeeperspective.com 1
 centergeek.it 1
 cestquoitonkim.com 3
 chadwickfoundation.com 1
-championhealth.com 1
 charitywingsnews.blogspot.com 1
 cheerfullysimple.com 2
 chiepedia.club 3
@@ -115,12 +108,10 @@ cyrilbruneau.com 2
 dagashiya-kashizuki.com 3
 dancersforum.com 35
 dancingyogini.net 3
-dankrell.com 1
 danran-family.com 3
 dateforevent.com 1
-davesite.com 3
+davesite.com 2
 dbu.ctum.hujibakama.com 1
-dealseverywhere.in 1
 debbielevybooks.com 8
 devonbreithart.com 1
 disq.de 128
@@ -132,7 +123,6 @@ editingmee.com 3
 eeyanasakatsu.com 1
 electrowebs.com 3
 elle-log.com 3
-emuljour.net 1
 en.marry-xoxo.com 32
 enecho-shoeneho.jp 2
 enjoy-the-moment.eu 1
@@ -148,10 +138,9 @@ femtechwellness.com 32
 figsmagazine.com 32
 filmwaxradio.com 8
 firedtofreedom.com 3
-fitnessgizmos.com 65
+fitnessgizmos.com 64
 fivestarrpilatesandfitness.com 4
 fixmypagespeed.com 32
-fliesonly.com 1
 floridamancomics.com 32
 flutetunes.com 2
 foodandfitnessnetwork.com 3
@@ -159,7 +148,6 @@ forkinpoint.com 35
 fotoselivros.blogspot.com 1
 foxywow.com 2
 franceotoko.com 1
-franksworld.com 1
 fropane.com 2
 frugal-freebies.com 3
 fumihidekawabata.com 3
@@ -181,7 +169,7 @@ gwenfarsgarden.info 16
 halfords.freehostia.com 4
 halimahmarcus.com 8
 hampton-ceilingfans.com 3
-happilyeverathome.com 3
+happilyeverathome.com 2
 happykaigaitrip.com 1
 hastamitra.org 3
 hawthornewriter.com 8
@@ -195,8 +183,6 @@ hobbytoy.jp 1
 hollypryce.com 64
 homeneer.com 3
 hoshizora-art.com 3
-hot1047.com 1
-huntingandfishingcamp.com 1
 iextendable.com 1
 ikebody.com 1
 ikkyu.livedoor.biz 1
@@ -268,7 +254,7 @@ mamaboo-gift.com 1
 mammailaria.com 1
 marciastrykowski.com 8
 marienel.com 2
-marjoriestieglermd.com 33
+marjoriestieglermd.com 32
 marshallwatsoninteriors.com 8
 mattscafe.co.uk 1
 maxmag.gr 16
@@ -309,7 +295,6 @@ nardettwillphotography.com 33
 nataliefranke.com 10
 naturalhealingclub.com 3
 naturallieplantbased.com 3
-netpcsupport.com 1
 neversettle.com.au 1
 newthinkingallowed.org 5
 ninafickettdesigns.com 64
@@ -341,7 +326,6 @@ positivelylifestyle.com 35
 productividadpersonal.es 1
 profrakesh.com 16
 programmingr.com 2
-project2080.com 1
 ptsupport.com 2
 purplezamurai.com 1
 purposeproductions.org 8
@@ -351,7 +335,6 @@ ranchdaska.fr 32
 raumplaner.net 3
 realexperience-univ.com 1
 realwebsitehints.com 32
-recreationalhobbies.com 1
 renai-jijyo.com 3
 renurawat.com 32
 research-item.com 3
@@ -419,7 +402,6 @@ tgnow.com 64
 thebookedit.co.uk 16
 thebrightestday.net 33
 thebudgetmouse.com 96
-thebyrds.com 1
 thedisplaced.abrams.link 8
 thefashionminx.com 256
 thefedupfoodie.com 32
@@ -470,7 +452,6 @@ wamu-dr.com 1
 watamemo.com 3
 weblog-life.net 97
 wegalsziel.at 2
-wellsr.com 1
 westphal-berlin.de 3
 wholefoodhealing.blogspot.com 32
 whynotflaunt.com 32

@@ -87,7 +87,7 @@ colorfuldrop.net 1
 connect2diving.com 1
 conniebowen.com 2
 coolspotters.com 3
-courseworld.com 3
+courseworld.com 2
 create-journey.com 1
 dairyfreediva.com 2
 danieletedeschi.it 1
@@ -140,14 +140,12 @@ everydayeducation.com 3
 everydaywitheandj.com 96
 expeditionsverige.se 128
 expertphotography.com 98
-f150hub.com 1
 far-east-alexandria.com 3
 fashionhistorian.net 3
 fayi.com.au 4
 fengshui-press.com 3
 fictionforum.com 2
 figuraviajera.es 1
-financeadviceusa.com 1
 firedoglake.blogspot.com 1
 flatbushhistory.com 8
 foodforthoughtmiami.com 3
@@ -160,7 +158,6 @@ frikimatico.es 1
 gaumenschrei.de 1
 geisa-regional.de 2
 gempixel.com 3
-gemstatepatriot.com 1
 gift-navi.net 2
 giventimeandmoney.com 3
 gizmodo.cz 96
@@ -173,21 +170,18 @@ grandtheftautoforever.com 2
 gratisspelletje.startbewijs.nl 128
 growingglobalcitizens.com 3
 grrwoman.com 2
-gutter.help 1
 hachettechildrens.co.uk 512
 hakatakana.com 3
 haveagoodday.ca 5
 havocpoint.it 1
 hctravelfirm.com 64
 healing.matariki.jp 3
-healthcaretoo.com 1
 heather-child.co.uk 512
 hellobetty.co 99
 herlifewithbooks.com 10
 hestervelmans.com 8
 hibi7.com 3
 hive.zenpeacemakers.org 8
-homallgamingchair.com 1
 home.interlink.or.jp 1
 honestly.jp 3
 i.ch-b.in 2
@@ -207,7 +201,7 @@ is-there-a-god.info 16
 isomatten-test.de 3
 itif.org 1
 janellescraps.blogspot.com 32
-janesbestfitness.com 97
+janesbestfitness.com 96
 japanesedogs.bulldoginformation.com 4
 japankyo.com 1
 jardineriepuig.fr 3
@@ -226,7 +220,6 @@ kantan-net.main.jp 1
 kateelizabethrussell.com 8
 katoune.ch 128
 katsutadai-study.net 1
-kawagoe-eki.com 1
 kerriewearing.com 3
 kidgiddy.blogspot.com 32
 kids-happiness.com 1
@@ -236,7 +229,6 @@ koreyome.com 2
 kotaiyoo.com 3
 ksenijasavicblog.com 34
 lapbooksbycarisa.homestead.com 39
-latin-times.weebly.com 1
 laurenkoster.com 32
 le-footballeur.com 1
 le-trois.com 3
@@ -267,7 +259,6 @@ mayuyude.com 1
 mdhsa.com 1
 medievalbookworm.com 27
 medievalcromarty.org 3
-mein-barcelona.com 1
 meiniphoneundich.de 3
 melissagijsbers.com 2
 mightyauthor.com 3
@@ -284,15 +275,12 @@ mona-news.com 3
 mookseandgripes.com 19
 morgenschweis-klimatechnik.de 128
 motherhoodthetruth.com 2
-motorera.com 1
-mouse-viola-kk22.squarespace.com 1
 moylesisters.com 8
 mrsfriday.com 35
 mskham.com 3
 myheadphonesgeek.com 3
 myheartwillgoonandsoonandsoon.blogspot.com 16
 mysaw.com 33
-mywalkingaid.com 1
 nakanode.com 2
 national-preservation.com 4
 nativehomeofhope.blogspot.com 8
@@ -320,9 +308,9 @@ onsen-iyashi.com 3
 orakle.fr 3
 ordinary.co.jp 3
 otoko-ikuji.net 3
-ourgreatbucketlist.com 97
+ourgreatbucketlist.com 96
 outdoorspro.org 32
-paddedspaces.com 3
+paddedspaces.com 2
 paperpursuits.blogspot.com 1
 papier-liebelei.blogspot.com 32
 passionnementalafolie.com 3
@@ -334,7 +322,6 @@ pearlsandparis.com 34
 pegcheng.com 2
 pennellitrucco.it 1
 perfectbearing.com 2
-pergolagazebos.com 1
 petfurnilife.com 3
 petitappetit.de 130
 pink-e-pank.de 130
@@ -367,7 +354,6 @@ salutelab.it 3
 sanfrecce-hiroshima.com 4
 sanma-senmongakkou.com 3
 sanyasou.com 3
-saramehideb.com 1
 scabieshomeremedies.com 3
 schnapsblock.de 2
 seekingderma.com 1
@@ -382,7 +368,6 @@ shirasu-shirasu.hatenablog.jp 3
 shop.lcdtvfernseher.de 128
 significantobjects.com 4
 simplyadditions.com 3
-simplygardenlife.com 1
 simplytasheena.com 67
 skala.keepfree.de 1
 smartcreativesocial.com 32
@@ -416,7 +401,6 @@ tastylicious.com 34
 tatami-kumaki.com 1
 testisemplificati.com 1
 tetsuyaoi.com 3
-thedogman.net 1
 thedollarbillmurrays.com 2
 thehappysleepcompany.com 32
 thelifestylevideocompany.co.uk 1
@@ -437,11 +421,9 @@ tilemakestheroom.com 8
 timonausch.com 3
 tina-iwanitzki.de 2
 tobiaskocht.com 3
-todaybasic.com 1
 toeics.com 2
 tomarbour.com 3
 topcodingwebsites.com 33
-topvettesites.com 1
 toroplus.blog 1
 totalelectricaltraining.co.uk 1
 trailertrashbalderdash.com 1
@@ -460,7 +442,6 @@ ukulelelabo.com 1
 ultra-hdtv.net 3
 unterwegs-in-niedersachsen.de 131
 utahmixologist.com 7
-vaio-gourmet.com 1
 valmg.com 1
 vaststillness.com 1
 vivaciousviews.com 3
@@ -473,7 +454,6 @@ weebox.co.uk 16
 wendymcleodmacknight.com 8
 wilde.website 1
 word-whores.blogspot.com 24
-workshopwelding.com 1
 wp-simplicity.com 2
 xn--persnlichkeitstests-t6b.info 2
 xymag.tv 1

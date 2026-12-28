@@ -13,7 +13,6 @@ age.watamemo.com 3
 alibali.net 1
 all-the-wright-stuff.blogspot.com 1
 allisonblaisdell.vip 1
-allthingspaper.net 1
 amandascottdesign.co 32
 ambarhamid.com 4
 android-dev.fr 1
@@ -73,7 +72,6 @@ caruizdiaz.com 1
 catloveblog.com 1
 cbcai.com 7
 ccmarkswrites.com 17
-cdn.ultraboardgames.com 1
 celadonbooks.com 8
 champagne-lab.com 3
 chanceman.website 1
@@ -88,7 +86,7 @@ classicjonnyquest.com 3
 cleaneater.de 129
 coachseanc.com 1
 code-autoradio.com 1
-collectjurassic.com 33
+collectjurassic.com 32
 coloringbliss.com 1
 computertechsreno.com 1
 connectron.jp 3
@@ -103,7 +101,6 @@ crimefictionblog.com 8
 criticalhit.net 1
 croftsoft.com 1
 dailypreppernews.com 1
-dailysextoys.com 1
 daiseysdoggiechic.com 96
 daniellestinson.com 8
 davidmeermanscott.com 24
@@ -154,13 +151,11 @@ everydaycarryconcealed.com 32
 expectful.com 32
 fabeln-lafontaine.de 3
 fatherhoodnow.com 3
-favehairstyles.com 1
 felixfrancis.com 8
 fielderschoice.blog.jp 3
 filmthreat.com 2
 filosofie.cz 16
 financetody.com 1
-flowersofvice.com 1
 flug-verspaetet.de 16
 foodlibrarian.com 5
 foodpyramid.com 1
@@ -220,9 +215,7 @@ iceskatingworld.com 4
 iheartbacon.com 6
 ilona1.com 3
 iloveftw.com 1
-in.favim.com 1
 inek-training.de 2
-insomnia.net 1
 inspiredstewardship.com 2
 interaktionstheorie.org 1
 ipbri.com 2
@@ -235,7 +228,6 @@ iwe.iqyeohan.mitarashidango.com 1
 jackimeinhardt.com 32
 javipas.com 130
 jenmiskov.com 16
-jepeuxpasjaivaccin.fr 1
 jesseluna.com 1
 jewishstorytellerpress.com 8
 jmc-magazin.de 1
@@ -254,9 +246,7 @@ kalahari-trophy-hunting.com 7
 kanaiannzenn.com 1
 kazokucamp.com 3
 kellytowart.com 1
-kidsbooks.club 1
 kimberlymoynahan.com 1
-kitchensmom.com 1
 kittynorris.com 2
 kix-reviews.com 3
 kkonkatu.net 3
@@ -286,7 +276,7 @@ lorileecraker.com 40
 lynnsanter.com 16
 magiccontainer.com 3
 maikresse72.fr 3
-mail.recipesource.com 3
+mail.recipesource.com 2
 makipapa.seesaa.net 3
 manifestyourpotential.com 3
 mapoflove.org 8
@@ -315,10 +305,8 @@ msnaughty.com 1
 msystyle.net 1
 mundofreak.com.br 2
 munshiweb.com 32
-myayiti.com 1
 myucota.com 3
 myweaponspermit.com 257
-naptimekitchen.com 1
 natural-food-life-mighty.com 3
 naturalhairinsights.com 2
 neckarsup.de 1
@@ -333,10 +321,8 @@ nootropic.tech 99
 northcarolinabacheloretteparty.com 32
 note.hauyashi.com 1
 noteprogressive.horizonsradio.it 3
-novagirl.net 1
 obatherbalterpercaya.com 99
 occasionivacanze.com 128
-oliviadaolive.com 1
 oliviaderecat.com 8
 oneofakindgiftideas.blogspot.com 1
 ongakuroom.com 1
@@ -372,7 +358,7 @@ pockau-lengefeld-regional.de 2
 podcastjapon.com 1
 politicalcompass.org 1
 polyglossic.com 3
-pontoonboatsite.com 3
+pontoonboatsite.com 2
 popular.info 8
 postgradinpumps.com 32
 postman-firediary.com 1
@@ -416,7 +402,6 @@ smilu-geschenkideen.de 2
 snowdoniamountainguides.com 4
 soilclimatealliance.org 8
 sola-books.com 3
-solarenergy.pagven.net 1
 soleilnutrition.com 32
 soma-wellness.com 32
 soperwritings.com 2
@@ -450,7 +435,6 @@ taka-output-blog.com 3
 takacblog.com 1
 tantanquest.com 1
 taptechit.com 1
-taurus3rdeyetarot.com 1
 teachthemdiligently.net 32
 techuseful.com 32
 teilzeitgoettin.de 1
@@ -475,7 +459,6 @@ thissmart.house 35
 thoughtstipsandtales.com 3
 tiloom.com 1
 tinderpress.co.uk 512
-tomoki1970.net 1
 tonpugo.com 1
 topinvest.com.br 2
 toyonoka-quality.com 1
@@ -513,10 +496,9 @@ witze-machen.de 3
 wolfgangherfurtner.com 32
 womensmillionairemagazine.com 1
 worldofwaterfilter.com 67
-writershivemedia.com 1
 xn--dckxbb0dvii1m.com 1
 xn--h9ja3b0eb8xia71a5gc.com 3
-xn--l8jzh916x.com 3
+xn--l8jzh916x.com 2
 yakyuusyounennnohaha.com 1
 yamapan.tokyo 3
 yone-himajin.com 3

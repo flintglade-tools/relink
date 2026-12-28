@@ -11,7 +11,6 @@ almanac.ibl.org 1
 amadeusclassics.com 3
 amakanata.com 3
 american-boi.com 8
-animebusters.org 1
 apcmarketing.es 2
 applecaffe.net 3
 aprilslittlefamily.com 1
@@ -38,7 +37,7 @@ beasbokhylle.blogspot.com 16
 bendavis.me 2
 bennington.edu 8
 bernhardroetzel.de 2
-bibleget.io 3
+bibleget.io 2
 bigpicturepro.com 2
 bizkaibike.com 131
 blazevideo.net 32
@@ -103,11 +102,8 @@ dogcatplant.com 3
 dogsniffer.com 1
 dorobachi.com 3
 drawnontheway.com 24
-dreamswire.com 1
-drhometech.com 1
 drtonybrooksauthor.com 8
 duesseldorf-region.de 1
-earnproudly.com 1
 easy108.net 1
 eatdrinkdeals.com 2
 eclipsemagazine.com 2
@@ -118,7 +114,7 @@ electricteeth.com 64
 elysiawhisler.com 8
 emmafitnessgoal.com 131
 entagency.co 32
-erstes-seebad.de 3
+erstes-seebad.de 2
 es.bestattractions.org 64
 es.positivepsychologynews.com 1
 eselreisen.de 1
@@ -138,7 +134,6 @@ fabricofmylife.co.uk 1
 faci-li.com 3
 farmerswiferambles.com 48
 fat-of-the-land.blogspot.com 8
-fdb.myapple.pl 1
 feelhappy21.com 2
 fernglas-testberichte.de 3
 ffipodcast.com 1
@@ -160,7 +155,6 @@ gizmosmith.com 2
 glutenfreecuppatea.co.uk 528
 goingbeyondcoping.com 1
 gointuition.com 2
-goldenduskphotography.com 1
 goodbye.substack.com 8
 goosehuntertv.com 1
 gowithdog.org 1
@@ -168,7 +162,6 @@ grapplersgraveyard.com 32
 greenbeanteenqueen.com 24
 griddlechef.com 3
 guanacos.com 1
-guyanesepride.com 1
 hakonankit-fd.com 1
 happyparyo.com 1
 haronoya.com 3
@@ -192,7 +185,7 @@ internodomestico.boiteonline.org 16
 irctcloginindia.co.in 3
 isya.unach.mx 64
 it-omurice.tokyo 1
-itahisa.com 35
+itahisa.com 34
 itonlinenews.com 1
 jamiemccanless.com 32
 japan-kyoto.de 3
@@ -209,7 +202,6 @@ kazuemon-fxblog.com 3
 kcokhi.duytan.edu.vn 64
 kenkoukanou.com 1
 kibems.com 3
-kleistermaschine.net 1
 kodomokokoro.jp 3
 kodomomiraiyuiku.jp 1
 kokishimazu.com 3
@@ -249,8 +241,7 @@ melissaclark.net 8
 melissaterras.blogspot.com 1
 metaversejournal.com 4
 miajimyu.com 1
-michelelian.com 3
-mildlymeandering.com 1
+michelelian.com 2
 mishraslover.com 3
 mkko.shop 1
 moinhieristfabi.de 3
@@ -271,7 +262,6 @@ nassef-m-adiong.com 1
 natunashi.com 1
 neilswidey.com 8
 nerd.steveferson.com 3
-networkjutsu.com 1
 newsolds.com 3
 nextstepsblog.org 8
 nicolespanglerphotography.com 2
@@ -308,14 +298,12 @@ quinnmedia.blogspot.com 4
 rakuchin39.com 1
 rapplogic.blogspot.com 1
 rathatep.com 24
-rcsoft.de 1
 recetascocina.info 32
 renewedmindsms.com 1
 review-site.blog 3
 riakyo.com 1
 richardyonck.com 8
 robinlsmith.com 8
-roemenierondreis.nl 1
 roetha-regional.de 3
 rosyrose.jp 3
 ruethen-regional.de 2
@@ -351,7 +339,6 @@ sorakimi.com 3
 speedingbullitt.com 64
 springscolor.com 33
 staging.clueylearning.com.au 16
-starkravingnomad.com 1
 stealthchip.de 3
 steinrein.com 1
 stephaniedray.com 27
@@ -374,7 +361,7 @@ talkaboutladies.com 32
 taniyaparmar.com 32
 tarotstapvoorstap.nl 16
 teachlivingpoets.com 8
-techblogcorner.com 3
+techblogcorner.com 2
 techcolleague.com 3
 techoh.net 1
 techteacherdebashree.com 32
@@ -399,7 +386,6 @@ theorchardhomeschool.com 3
 theprofarmer.com 96
 thestylethatbindsus.com 96
 thetablehockeyshow.com 32
-thewadingkit.com 1
 thisgirltravels.com 32
 thomaswymark.com 1
 thriftyadmin.com 3
@@ -419,7 +405,6 @@ turbo-nutters.co.uk 1
 tvhost.co.uk 3
 ukulele-expert.fr 1
 unburntwitch.com 8
-uniquehomedecor.net 1
 unogamerules.com 2
 unterwegens.de 3
 unveiledstories.com 16
@@ -434,7 +419,6 @@ vitals.app 16
 vuuduu-media.de 1
 walkingrandomly.com 3
 warispersonalbook.com 1
-webindia123.com 1
 weblium.com 32
 weblogtheworld.com 7
 weddingwik.com 1
@@ -458,7 +442,6 @@ yasaoblog.fun 1
 yasubbs.com 1
 ymh-blog.com 2
 yoga-medical.org 3
-yokohama-lifeplan.com 1
 yourhomerevival.com 64
 yourmarketingbff.com 96
 yu-hikai.com 3

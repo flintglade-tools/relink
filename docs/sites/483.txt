@@ -33,7 +33,6 @@ asdr.org 4
 asheritah.com 64
 astro-nut.net 3
 atlanticinstitute.com 2
-authorlucyleroux.com 1
 azer.life 1
 azure-nakame.com 1
 backpackingbrunette.com 1
@@ -44,7 +43,7 @@ bayern-wolln-mer.net 131
 bbqbill.co.uk 32
 beauticurve.com 32
 bernsteinmedical.com 2
-bestbasketballhoops.org 37
+bestbasketballhoops.org 36
 bestconsoletable.com 32
 bethamos.com 8
 bike-ashitsuki.com 1
@@ -62,7 +61,6 @@ blog.rogerwu.com 2
 blog.t-navi.net 2
 blograters.com 1
 blogs.unicamp.br 3
-bluesharp.ca 1
 bodylanguageadvantage.com 4
 books-music-writing.blogspot.com 16
 booksandgiggles.com 1
@@ -75,7 +73,6 @@ buffaloman.net 1
 busyhandsquilts.com 96
 buyingreviews.online 3
 c-community.net 3
-cableuniverse.co.uk 1
 camptocampblog.com 1
 cantonatal.de 3
 carbostudio.com 3
@@ -86,7 +83,7 @@ celtinvest.com 2
 cfreeman.cloud 3
 chalkfulloflove.com 3
 challengeyourself.fr 3
-champagne-tastes.com 3
+champagne-tastes.com 2
 chaptersthroughlife.blogspot.com 24
 cheerful-rabbit.com 1
 chezlouloufrance.blogspot.com 5
@@ -148,7 +145,6 @@ elv75.blogspot.com 1
 empreintesucree.fr 3
 emuheiblog.com 1
 endzeit-glamour.de 1
-engineeringstream.com 1
 englishlifeisbeautiful.com 1
 ericriess.com 2
 erika-inspiration.com 131
@@ -161,7 +157,7 @@ fitness-engineer.tokyo 3
 fixedonfresh.com 3
 flaviliciousfitnesshq.com 1
 flute.etoile-b.com 7
-fourleggedguru.com 3
+fourleggedguru.com 2
 freshlexus.com 1
 fukui-kateikyousi.com 3
 fun-toy-life.com 1
@@ -203,7 +199,6 @@ hp.sakiumi.site 1
 iinegoods.com 3
 ikuo.blog.jp 1
 ilseblogt.at 3
-immunehealthscience.com 1
 infantreflux.org 3
 info-enough5.info 3
 inspiredsquirrel.com 32
@@ -215,9 +210,7 @@ iphone-lab.net 1
 iphone13.com 1
 irrigationtutorials.com 1
 italiani.net 3
-ivylilycreative.com 1
 jackolanterns.net 7
-jaga.biz 1
 jaimerobles.com 16
 japanworldlink.jp 3
 jenncaffeinated.com 11
@@ -268,7 +261,6 @@ littlestepsbighappy.com 99
 loeildelinfo.fr 1
 lucholj.com 1
 lufthygienepro.de 1
-magicalassam.com 1
 mariadismondy.com 7
 mariettamccarty.squarespace.com 8
 marsh-mal-low.com 1
@@ -286,7 +278,6 @@ moneystep.co 3
 moonsanity.blogspot.com 42
 morepars.com 3
 morethanabcand123.blogspot.com 1
-mrfloor.com 1
 mtokkun.com 1
 music-kapustin.com 1
 music.sherpablog.jp 3
@@ -297,10 +288,8 @@ my-cakephp.blogspot.com 3
 mybrownnewfies.com 3
 mydearlizzie.blogspot.com 32
 nakabu-travel.com 1
-nestanddwell.com 1
 netz24.biz 131
 neuropsicologiaweb.it 1
-newcar.technology 1
 nicolegreeneinteriors.com 32
 nksakelife.com 1
 note-tech.com 1
@@ -392,7 +381,6 @@ sonnakonnade.com 2
 southeastqueensscoop.com 512
 spicesinmydna.com 26
 sportsteamgolfbags.com 3
-steveescoffery.com 1
 stonehousepublishing.ca 1
 subzerorepairhouston.com 64
 sviv.se 16
@@ -436,7 +424,7 @@ totalwpthemedemo.com 32
 totoneko.net 3
 tousauxbalkans.net 3
 travelingatomist.blogspot.com 1
-travellerswithtime.com 3
+travellerswithtime.com 2
 tsangiotis.com 3
 uok.douzo.sukimakaze.com 1
 utubepublisher.in 32
@@ -454,7 +442,6 @@ weightvest4osteoporosis.com 2
 weissweinessig.de 1
 werd.io 3
 west-crete.com 2
-willproductionstudio.com 1
 wingx.net 3
 winsen-luhe-regional.de 3
 work-line.jp 1
@@ -469,7 +456,6 @@ xprotemplate.com 32
 y-you-km25.com 3
 yamadata.jp 1
 yeeuu.com 32
-ykita.asablo.jp 1
 yogurt-life.com 2
 youngllama.com 3
 yuhyang93.com 3

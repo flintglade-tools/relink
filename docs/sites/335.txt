@@ -1,5 +1,4 @@
 14byte.net 3
-24x7livenewz.com 1
 6rin.net 2
 ab-zum-bauernhof.de 3
 abbielynnsmith.com 24
@@ -56,21 +55,18 @@ booksforevangelism.org 1
 bossbossradio.com 3
 boyswillbehuman.com 8
 bradney.com 34
-breanamonique.com 1
 brewreviewcrew.com 5
 briannelson.pro 3
 calledtowatch.com 16
-calmcountrycrochet.com 3
+calmcountrycrochet.com 2
 cancerroadtrip.com 35
 candida-albicans.fr 3
 caption-of-the-day.com 3
-careyavalon.com 33
+careyavalon.com 32
 carolmitchellbooks.com 3
-chadchandler.com 1
 cherrypieweb.com 1
 chiba.kw.to 1
 choose-healthy-eating-for-life.com 32
-chrisrogerstheactor.com 1
 cindwoodlooms.com 3
 cinemaeseries.com.br 3
 cinesg.de 128
@@ -96,7 +92,6 @@ creativ-co.de 3
 cucinageek.it 1
 danawhitenutrition.com 3
 danielklotz.com 8
-deadmonton.com 1
 debrabokur.com 8
 dencle.or.jp 2
 denresidence.com 3
@@ -137,7 +132,6 @@ foodandspice.com 3
 forthefeels.com 1
 fpg.com 8
 fr.northpublisher.com 32
-frederic.druilhet.net 1
 freenotbook.jp 2
 freshhomeguide.com 2
 fulogabc.net 3
@@ -149,10 +143,8 @@ geosaitebi.ge 8
 gincker.com 1
 gl.wikipedia.org 16
 globalpea.com 1
-graphios.com 1
 gravure-life.com 1
 greeknewsagenda.gr 16
-greensmoothie.com 1
 gunsafebuyersguide.com 1
 hanadayoshihito.com 1
 hashkafacircle.com 3
@@ -163,7 +155,7 @@ heimkinobeamervergleich.de 128
 hej-skandinavien.de 3
 herzensglueckskind.com 3
 holg.jp 3
-homemadeforelle.com 33
+homemadeforelle.com 32
 hometown-ymgt.com 3
 horsesenseandcents.com 2
 hugtencho-petlife.com 1
@@ -180,7 +172,6 @@ incparadise.net 2
 indianfoodrocks.com 4
 institutum.org 3
 it-founder.de 1
-j-galapagos.org 1
 ja.neverjordinary.com 1
 jacksonfordauthor.com 24
 jaygoodrich.com 32
@@ -192,7 +183,6 @@ journeywomen.org 16
 joyfullifemagazine.com 2
 jugarrol.es 1
 junesixtyfive.com 128
-justamin.blogspot.com 1
 kaigo-pro.com 1
 kaktusmichel.de 5
 kanazawabase.com 3
@@ -258,7 +248,7 @@ minapia.com 3
 mindfulmazing.com 32
 missfinfree.com 3
 mm-moneylife.com 1
-mnightfans.com 5
+mnightfans.com 4
 mobile-sim-geek.com 3
 mobiles-bett.de 1
 mocchiblog.com 3
@@ -294,7 +284,6 @@ openingheartmindfulness.org 8
 openingup.net 2
 optionsactions.com 33
 otomushirecord.com 3
-overhere.eu 1
 pages.e2ma.net 8
 pamvictor.blogspot.com 1
 panannablogdiviaggi.com 2
@@ -360,7 +349,7 @@ solrelami-si.com 3
 sorato01.com 2
 sorcerersskull.blogspot.com 1
 staceytappan.com 3
-start-diet.com 3
+start-diet.com 2
 startupresources.io 32
 stephenshapiro.com 8
 stettssigns.com 32
@@ -374,7 +363,6 @@ sushi-blog.com 1
 suzutano.com 3
 swatchpop.com 96
 sworthley.com 8
-tabcrawler.com 1
 taiyo14.com 1
 tamarawinfreyharris.com 8
 teamworker.de 1
@@ -396,7 +384,6 @@ thepassionistasproject.com 8
 thepractice.co.uk 2
 therupturemag.com 8
 thestorytellerbook.com 8
-thetechhelper.com 1
 thevelvetlair.blogspot.com 1
 thewomenseye.com 8
 time4kindergarten.com 3
@@ -416,7 +403,7 @@ tribalfeast.com 3
 truthseeker-vasiliki.blogspot.com 1
 tryingtogogreen.com 3
 tsucchi.github.io 3
-tv.redwolf.com.au 3
+tv.redwolf.com.au 2
 underpowermotors.com 3
 vacuum-cleaner-advisor.com 7
 victoriaconnelly.com 3
@@ -434,10 +421,8 @@ weedlady.laveda.info 3
 whatsnextpodcast.libsyn.com 8
 whatwouldconando.blogspot.com 16
 wishupon.company 64
-woodbanklane.com 1
 workitout.info 1
 wp-wizard.de 64
-ww2days.com 1
 wynn-blog.com 1
 wyrdbritain.blogspot.com 2
 xn--landschildkrte-6pb.de 2

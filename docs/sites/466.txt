@@ -9,7 +9,6 @@
 7crystalsky.com 1
 aceartacademy.com 3
 actogetherministries.org 6
-adminblog.myapple.pl 1
 admirals-coast.com 4
 adventurekitchen.com 8
 agencia.mipymesdigital.com 32
@@ -52,7 +51,6 @@ birthday-clip.com 3
 blog.cycamart.in 1
 blog.rebosoku.com 3
 blog.rubypdf.com 2
-blog.thenextpursuit.com 1
 blog.vivaxsolutions.com 3
 blogue.jpmonette.net 1
 boisestatepublicradio.org 8
@@ -97,7 +95,6 @@ cuculino.com 2
 damithdanthanarayana.com 3
 darcydayzoells.com 8
 dare2bartzy.com 96
-dare2solve.jaypokale.me 1
 davidherz.org 1
 dbqa.com 16
 deenasbooks.blogspot.com 5
@@ -164,12 +161,9 @@ gurpreetsingh.uk 1
 gurrfamily.com 1
 guystandard.com 35
 hakui-no-tenshichan.com 1
-harmoniatherapies.com 1
 haruharukeitakku.blog.jp 3
 hayama207.com 1
 healthy-skin-guide.com 32
-healthyozone.com 1
-heart-beats.work 1
 heatcagekitchen.com 1
 helldriver-magazine.de 1
 hencorner.com 4
@@ -236,7 +230,7 @@ laney-lee.com 3
 larsdhhedbor.com 24
 latteebiscotti.it 1
 law.onecle.com 2
-ldproducts.com 3
+ldproducts.com 2
 led-taschenlampen-test.com 1
 leslieann-jones-gr51.squarespace.com 32
 letsmakeitdaily.com 1
@@ -309,10 +303,9 @@ ooobop.com 3
 oranges.idv.tw 2
 organicpricezone.com 32
 ouryearoutdoors.com 16
-parentfromheart.net 3
+parentfromheart.net 2
 partnerfinden.com 128
 passivhaus-ahaus.de 2
-pawel-okopien.myapple.pl 1
 pc-troublesupport.com 1
 pcsatmadrid.com 3
 peakperformancefortcollins.com 1
@@ -326,7 +319,6 @@ plusrew.com 33
 pokemon-suki.com 1
 poker-ratgeber.de 2
 polarbear.fun 1
-practicalbike.com 1
 prime.peta.org 3
 projectdiyourhome.com 3
 psczone.co.in 3
@@ -362,7 +354,7 @@ sellcell.com 32
 servidavic.com.es 1
 seven-roses.net 3
 sextoy-reviews.online 64
-shapingfashion.net 65
+shapingfashion.net 64
 shawnachor.com 3
 shoesthink.com 3
 shooting-mag.jp 1
@@ -374,14 +366,12 @@ sitemaps-xml.com 7
 sjsindu.com 8
 sketchyduo.squarespace.com 8
 skywatertank.com 3
-snesclassicmods.com 1
 sophobsessed.com 3
 sotoasobiya.club 1
 sourcenews.scot 16
 splendidtable.org 2
 sprue.org 1
 startcare.jp 1
-stockmarketpartner.com 1
 subecari.com 3
 suehirogari.com 3
 supobiz.com 1

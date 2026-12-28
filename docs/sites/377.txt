@@ -1,6 +1,5 @@
 1142style.com 3
 1173.co.jp 1
-247profootball.com 1
 a-taguchi.com 1
 aartichapati.com 8
 abundcore.net 1
@@ -15,7 +14,6 @@ aleckriebel.com 2
 allabilities.com 99
 amedv.de 128
 amommytalks.blogspot.com 259
-analogsenses.com 1
 animaldome.com 1
 annphoto.net 3
 anthony-tea-es38.squarespace.com 3
@@ -207,7 +205,7 @@ jamiebeck.com 8
 jankoch.co 32
 jasoncochran.com 3
 jeannelenzer.com 8
-jeffontheroad.com 3
+jeffontheroad.com 2
 jennyharada.com 1
 jensrentmeister.ichbinchrist.org 1
 jifu-labo.net 1
@@ -278,7 +276,7 @@ mirai-bridges.com 3
 mishgreen.co.uk 16
 mkoga.biz 1
 mo-no.design 3
-mobile.kabulpress.org 17
+mobile.kabulpress.org 16
 moblabs.info 1
 modamasculinajournal.com.br 128
 modessio.de 128
@@ -288,13 +286,12 @@ mommyandmept.org 32
 moneystimes.com 2
 motifyublog.com 3
 motogpmadness.blogspot.com 1
-mustseeplaces.eu 1
 myprotein.fun 3
 mythology.tea-nifty.com 3
 n-shuhei.net 1
 nagaragawa-r.com 1
 nagoyakampo.com 3
-naijatechguide.com 3
+naijatechguide.com 2
 nakamuramakoto.com 1
 natbrut.org 1
 natsuhana.com 3
@@ -363,7 +360,6 @@ readpurr.com 8
 realitystudio.org 16
 rebeccamigdal.com 8
 reginadoman.blogspot.com 4
-reisbrog.com 1
 resourceshealth.blogspot.com 1
 restaurantreformer.com 2
 richajovsky.com 3
@@ -397,7 +393,7 @@ shawndewolfe.com 32
 shda3wa.com 16
 shegrowsvirtual.com 32
 shogan.co.uk 4
-sicklines.com 33
+sicklines.com 32
 simplebeautywellbeing.com 3
 smilekabagon.com 3
 sobienetre.fr 3
@@ -405,7 +401,6 @@ socallifemag.com 1
 solargraffiti.com 2
 steppingoutofthepage.blogspot.com 17
 stevenallain.co.uk 1
-stock-investing-guide.com 1
 strathprints.strath.ac.uk 16
 styletomes.com 1
 sugitaya.net 1
@@ -487,9 +482,7 @@ wealthyhealthylife.co.za 1
 weblog.rukihena.com 1
 weetalkers.com 64
 welcomefutureyears.com 32
-whitecoattrainer.com 1
 wickedhorror.com 8
-wiki.onakasuita.org 1
 wikivirginia.com 1
 wildblighty.com 3
 wildriversconservancy.org 8

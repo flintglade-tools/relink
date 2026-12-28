@@ -1,4 +1,3 @@
-11prompt.com 1
 121islamforkids.com 3
 1911.seesaa.net 1
 25tama.com 1
@@ -20,7 +19,6 @@ allentucker.com 3
 amenidadesdodesign.com.br 4
 amicoexcel.it 1
 amothersrandomthoughts.com 3
-analizosuweb.com 1
 andy-steves.squarespace.com 8
 angelicpawsdogtraining.com 2
 annejanzer.com 11
@@ -38,7 +36,6 @@ bamco.com 8
 bearbino.com 3
 bebeez.eu 2
 berlintaucher.de 2
-bestgaragegear.com 1
 bestreviews.co.uk 1
 bettertopten.com 3
 betweenthespreadsheets.blogspot.com 3
@@ -52,7 +49,6 @@ blog.triedge-lab.com 3
 bloomingrock.com 3
 blustudios.de 2
 bn-ceo.com 3
-bngx.hatenablog.com 1
 booksuppository.com.au 18
 boughanfire.com 18
 breathesafeair.com 96
@@ -81,7 +77,7 @@ clarkdeals.com 64
 classicliterature.info 1
 colorcommonslab.com 1
 colourwithclaire.com 18
-come2viet.com 131
+come2viet.com 130
 compile-at-night.net 1
 computeruitleg.nl 32
 concive.jp 3
@@ -102,7 +98,7 @@ cyberlaws.it 1
 debbiesassen.com 3
 deerhuntertips.com 3
 demgen.com 32
-derektime.com 33
+derektime.com 32
 dewanand.com 16
 digitaldeathguide.com 8
 dirtsecrets.com 8
@@ -114,13 +110,11 @@ dotnet-asansol.com 32
 dreamers.tutahu.com 1
 drkarawada.com 32
 ds78.ru 128
-easytoretire.com 1
 elderlawrillc.com 8
 elelog.net 1
 elevation.shopping 32
 elmens.com 3
-eltuqueque.com 1
-endurancepath.com 3
+endurancepath.com 2
 enjoypclife.ikaduchi.com 4
 entscheiderblog.de 3
 eny.top.momijioroshi.com 1
@@ -129,7 +123,6 @@ erudora.com 3
 eulabiss.net 8
 everythingfordogs.shop 1
 expatnetwork.com 1
-expert-pick.com 1
 fabriziolarosa.it 2
 farmfitliving.com 32
 fashiontips.de 128
@@ -138,7 +131,6 @@ fav-note.com 1
 ferngladefarm.com.au 16
 feuerstellenwelt.de 3
 finanz-forum.de 4
-fittyfoodlicious.com 1
 fixyourgut.com 2
 flightattendanttraininghq.com 2
 fmotor.jp 1
@@ -155,12 +147,10 @@ fumetto.pcup.it 1
 fumikoat.com 3
 funkotrueque.com 1
 funkyfossildesigns.blogspot.com 32
-fusui.office-link.tokyo 1
 gardeningdiy-love.com 3
 garybarwin.com 16
 generadordecorrientepro.com 1
 gentlemanscodes.com 16
-ggengine.com 1
 gilbertteambuilding.com 1
 gimmethegoodstuff.org 96
 ginnotamagoblog.com 3
@@ -177,7 +167,6 @@ guitarsk.com 1
 guitarworld.com 32
 gusha00fool.com 3
 hacchaka.net 3
-handymanservice.tech 1
 happiness-is-the-only-rule.de 2
 hci.rwth-aachen.de 3
 healthnfitnessadvise.com 3
@@ -188,7 +177,6 @@ hiroshima-massage.com 2
 hiroshima2008.seesaa.net 1
 home-repair.sblo.jp 2
 homehotyoga.com 1
-homeworkouthabit.com 1
 horrorforever.pl 1
 humanite-emergente.com 1
 i-muzzik.com 1
@@ -215,7 +203,6 @@ japon-voyage.com 1
 jayasherlevine.com 8
 jazz-sax.com 3
 jerotic.blogspot.com 8
-jes-football.com 1
 jewelrista.com 1
 jlpressagency.com 1
 jnews1.com 5
@@ -246,7 +233,6 @@ krampuslosangeles.com 3
 kreuzfahrten-blogger.de 128
 kristianasquill.com 8
 kuuipo.org 1
-learningabledkids.info 1
 legadodamarvel.com.br 1
 legresumes.com 32
 leon1101.startdedicated.de 128
@@ -272,7 +258,7 @@ madisonyauger.com 32
 magicstyle.de 4
 maisonsaine.ca 1
 make-your-own-invitations.com 32
-makeupreview.org 3
+makeupreview.org 2
 mama-notes.de 7
 marleyblonsky.com 1
 marsmaedchen.net 3
@@ -282,7 +268,7 @@ mayajune-style.com 3
 meganclendenan.com 8
 memoryboxbooth.com 3
 meridethmorgan.com 32
-metabunk.org 9
+metabunk.org 8
 mimischwartz.net 8
 minhim.al 8
 minnesotabrown.com 3
@@ -315,7 +301,6 @@ nkmstyling.com 2
 nlosource.com 2
 nonobvious.com 8
 obatamariko.com 3
-oceanscubadive.com 1
 ociotec.com 3
 octanage.com 3
 oji-cloud.net 1
@@ -331,10 +316,9 @@ peaksurfer.blogspot.com 1
 penguinpug.com 1
 pennyminney.com 3
 pepper-c.com 1
-photojeepers.com 97
+photojeepers.com 96
 poucasideias.com.br 1
 preaching.org 1
-primmart.com 1
 pt.9marks.org 4
 pursuitathleticperformance.com 1
 pymesyautonomos.com 128
@@ -342,7 +326,7 @@ pypystravelproposals.com 35
 pyrsf.com 8
 querida-alemania.com 3
 quicalabria.net 1
-quiltingcubby.com 227
+quiltingcubby.com 226
 radicalbody.com 64
 radio.voiceofonebutton.net 3
 randomdiyguy.net 1
@@ -350,15 +334,15 @@ rasheednewson.com 8
 referenzaufnahme.de 3
 reform-shinchiku.com 3
 robmansfield.net 2
-romanrobroek.nl 3
-roni-loren-5n5s.squarespace.com 9
+romanrobroek.nl 2
+roni-loren-5n5s.squarespace.com 8
 rosamirabooks.blogspot.com 16
 rosy-day.com 32
 saaaa-blog.com 3
 saikyoustudy.com 1
 sailfarlivefree.com 35
 sandradallas.com 8
-sarahbakesgfree.com 3
+sarahbakesgfree.com 2
 scbwimithemitten.blogspot.com 8
 sciencesortof.libsyn.com 1
 scotlandbackpacking.com 1
@@ -371,9 +355,7 @@ sextalkwitherika.com 1
 shyunsei.9ten.net 1
 sigoto-yokunaru.com 3
 sinatra-forum.de 1
-sindome.org 1
 skilletchronicles.com 2
-smartbiketrainers.com 1
 sneakpeek.ca 97
 soccerprime.com 3
 somarquitectura.es 129
@@ -412,7 +394,6 @@ thebrickcastle.com 519
 thedragonmama.net 1
 thedrinknation.com 2
 thefrostedblueberry.com 1
-thegreencreator.com 1
 thehaircutplace.xyz 32
 thejacketmaker.qa 32
 thelondonmummy.com 528
@@ -432,7 +413,6 @@ tommfranklin.blogspot.com 8
 tomobataraki.work 3
 tomresing.com 3
 tonyfaulknercoaching.com 4
-topcatcondo.com 1
 tradingmindwheel.com 16
 transpace.jp 2
 tuttodanzaweb.it 2
@@ -444,7 +424,6 @@ undergroundartreport.com 32
 upittpress.org 8
 ura.creepfablic.site 3
 urbanikamoda.blogspot.com 96
-usa-emergencygenerator.com 1
 venusathermirror.com 1
 violin-start.com 3
 virginiamccullough.com 8

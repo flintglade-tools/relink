@@ -5,7 +5,6 @@
 51hd.co.uk 1
 9dcc6416a405b7e3c79a9db4a67c63c9-722442765.us-east-2.elb.amazonaws.com 3
 abeyoshitoshi.com 3
-abidingtogether.squarespace.com 1
 abroadtale.weebly.com 4
 acacia-robinier.be 4
 adoptionforlife.com 3
@@ -40,7 +39,6 @@ autoediteur.com 3
 autosvezzamento.it 2
 awakenedsoulyoga.com.au 16
 babycareprof.co.uk 3
-badewannenlack-test.de 1
 barbermiura.tokyo 3
 barrettmorgandesignllc.com 3
 beccagarber.com 2
@@ -76,7 +74,6 @@ catholicbibletalk.com 16
 cdm-optics.com 1
 ceag.herstellerkatalog.de 2
 cheavor.me 3
-chefiso.com 1
 chigu-works.com 1
 chml-iwbht.net 1
 chronolegion.blogspot.com 2
@@ -109,7 +106,6 @@ doctormommymd.com 3
 dogsvets.com 35
 dr-friedl-sicherheitstechnik.de 2
 drgangrene.blogspot.com 1
-eagleplatinumcoin.com 1
 easy2wakeup.com 3
 eatseetv.com 98
 ebikedaily.com 96
@@ -160,12 +156,12 @@ goodnightsweetie.net 3
 gostbooks.com 512
 greenbuildingencyclopaedia.uk 16
 guidesvoyages.be 131
-handball-in-worbis.de 3
+handball-in-worbis.de 2
 hataraka.net 1
 henriska.com 1
 heytherehome.com 64
 highprofilegrounds.com 32
-holistichealthjam.com 3
+holistichealthjam.com 2
 homeliteracyblueprint.com 39
 homeschooltablet.com 3
 how2getfat.com 2
@@ -192,10 +188,8 @@ jobeq.com 1
 joliebabyshower.com 131
 jpgames.g1.xrea.com 3
 juliemetz.com 8
-junkfoody.com 1
 justmarius.de 3
 kathrynkingsbury.com 8
-katzentrinkbrunnen.com 1
 kedamachan.net 2
 kenchanfund.com 1
 kengoyamamoto.com 3
@@ -207,7 +201,6 @@ kkm-store.com 1
 klartexxt.com 3
 kmuw.org 8
 knitsmiths.us 2
-knitting-naturally.com 1
 kns.storemix7.hebiichigo.com 1
 koreanfood.org 2
 kulturedwellnesstraining.com 16
@@ -235,7 +228,7 @@ longwinglearning.com 1
 loujaindreamsofsunflowers.com 8
 lovesblog.work 1
 luciencanton.com 4
-macgenealogy.org 3
+macgenealogy.org 2
 madamerenard.de 2
 madrigalinside.de 2
 mamancadeborde.com 3
@@ -277,7 +270,6 @@ networkcorp.fr 2
 news.starklytech.com 1
 nickyarborough.com 1
 njlp.org 5
-nodesksuccess.com 1
 nukeworker.com 3
 nursingyourbaby.com 32
 o-tea.org 5
@@ -289,13 +281,12 @@ okaneup.com 3
 omaken.com 1
 onapratut.fr 128
 onesmartcrib.com 35
-openroadbeforeme.com 35
+openroadbeforeme.com 34
 ornateresidence.com 3
 oshisan.com 3
 ostermeier.net 7
 panaino.club 1
 patrickchalmers.com 16
-pcsuggest.com 1
 pearllanguage.org 4
 personalfashionhub.com 1
 petsinsured.co.uk 1
@@ -308,12 +299,10 @@ polkadotpapercompany.com 1
 poultrypages.com 3
 powerofpublish.com 2
 powertoolhunter.com 3
-praisingjesusweblog.blogspot.com 1
 predictandprepare.com 3
 presscustomizr.com 32
 pricingprophets.com 16
 propertynational.com 1
-prospecte.net 1
 proveritas.com.au 16
 purposepossible.com 8
 putoldonholdjournal.com 1
@@ -333,7 +322,6 @@ rhrichie.click 1
 ridleypearson.com 8
 rikiblog.net 1
 rivercrestacademy.com 32
-robodoge.net 1
 rockinwhomestead.com 99
 rocky-danse.wikeo.biz 1
 ronireino.com 35
@@ -348,7 +336,7 @@ scrumdillydo.blogspot.com 4
 search.christinesrecipes.com 4
 semio-semio.com 1
 sewingideaswap.com 3
-shakinah.ch 3
+shakinah.ch 2
 shilohwalker.com 30
 shoppinghevanet.com 5
 shops-muenchen.de 128
@@ -388,12 +376,9 @@ teachersbrain.com 2
 tecnoinsider.com.br 1
 tele-visao.com 1
 templin-regional.de 1
-tenniscoffee.com 1
 the-shark.de 3
 thecharlene.com 3
-thecpuguide.com 1
 thecreativesciences.com 1
-thecruisegenius.com 1
 thedvmoms.com 1
 theforwardcabin.com 33
 themoralstories.in 1
@@ -444,12 +429,9 @@ wildflwrchild.blogspot.com 288
 wildheritagegardens.com 32
 willandsarahswedding.com 32
 wingskidsfamily.com 1
-woodenalarmclock.com 1
 wordsintobooks.com 2
 worldmedicinefoundation.com 2
-worldwidekosher.com 1
 wormman.com 3
-wow-power-leveling.org 1
 wp-operation.com 2
 wpcms.ninja 32
 writersfunzone.com 19

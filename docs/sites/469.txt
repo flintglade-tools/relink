@@ -7,7 +7,7 @@ a7la-home.com 1
 abulsme.com 2
 acim.hsconsul.com 1
 acupofassamtea.com 1
-adairinglife.com 35
+adairinglife.com 34
 adriaship.it 1
 ads-vs-reality.com 131
 adyrna.kz 8
@@ -92,7 +92,6 @@ couponbeaver.com 32
 craftingherblooms.com 3
 crochetguru.com 99
 customerstrategy.net 2
-cyclingadvise.com 1
 daigaku-syokuin.com 1
 daihonnei.com 3
 damonlehrer.com 8
@@ -113,7 +112,6 @@ digitalfox.in 1
 dionforster.com 3
 directionhome.uk 1
 distretto12.it 3
-diymomblog.blogspot.com 1
 docutype.net 32
 doitnerd.com 1
 dollycas.blogspot.com 7
@@ -126,7 +124,6 @@ duesenberg.deloreanmotorcar.com 3
 earthaction.org 2
 ec-06.com 2
 edle-oldtimer.de 2
-edmloops.com 1
 effects-factory.com 1
 elefanten-manufactur.de 128
 emaginea.com 1
@@ -164,7 +161,6 @@ gungoal.com 3
 gwaw.jp 3
 halfhalfhome.com 64
 hampremium.com 3
-hankofujisawa.com 1
 harmodiatojazz.com 2
 hawk-a.com 3
 hayeshudsonshouseofhorror.blogspot.com 12
@@ -172,7 +168,6 @@ hazeez.blogspot.com 1
 hellohappymom.com 96
 helpatanycost.com 3
 hesocha.com 1
-highheelsinthewilderness.com 1
 hima-totsu.com 3
 hirohornet.mad.buttobi.net 1
 hobbybrouwen.nl 17
@@ -180,10 +175,9 @@ hojosteachingadventures.com 2
 holistic-coach.jp 1
 home.kingsoft.jp 3
 homegrownandharvested.com 32
-homeremediesblog.com 1
 housethathankbuilt.com 32
 howtogeek.inform.com.de 32
-httprealty.com 33
+httprealty.com 32
 huderen.com 1
 ic-diet.com 1
 idea-waku2-reha.com 3
@@ -213,7 +207,6 @@ justoysustentable.org 3
 k-joseph.com 3
 kaerunokohakaeru-ac.com 1
 kaiun-tesou.com 1
-kaplas.fr 1
 karaoke-master.com 3
 karenbranan.com 8
 kasous.shinobiashi.com 1
@@ -237,9 +230,7 @@ larsbjorn.com 32
 leemurray.info 16
 leesaklich.com 3
 lefouineur.fr 3
-legityeezy.com 1
 lern-ort.de 2
-lichenpaleolovingaip.com 1
 lichtkrieger.com 1
 life-style-geek.chnordiste.fr 3
 life.neophi.com 1
@@ -287,13 +278,12 @@ murattopal.de 1
 muzicisifaze.com 1
 myanmar.de 1
 mycultureinblog.blogspot.com 1
-mywaterearth.com 33
+mywaterearth.com 32
 naomimachimura.com 1
 nashvillestandup.com 4
 natalieranae.com 24
 naturebotanicalfarms.com 2
 neat-n-crafty.blogspot.com 96
-neekzone.com 1
 nerimanpublishing.com 3
 networksolutiontips.blogspot.com 2
 newgreenmama.blogspot.com 1
@@ -315,23 +305,20 @@ paraworlds.com 8
 pathologicalpositivity.com 1
 patopla.com 1
 patriot-box-office.wikidot.com 32
-patriotichunter.com 3
+patriotichunter.com 2
 paulfdavis.com 32
 pawsperouspets.com 3
 peakprospectlabs.com 32
 pelzblog.de 131
 personal-branding.jp 3
-petpom.com 7
+petpom.com 6
 petrauskas.pro 16
 picture-inside.de 2
 piyotaku3.com 1
 pizza-ya.com 4
 planwithlaur.com 96
-powertoolmaster.com 1
 pr-park.com 3
-prabhu-ram.com 1
 pregnancyover44.com 3
-prettyloser.com 1
 primarythemepark.com 3
 printellabankhead.com 2
 prohyptikon.com 2
@@ -356,7 +343,6 @@ richardsrockacademy.com 4
 rick.wadholm.com 1
 rie8salon.com 1
 ripperradio.com 32
-riservatourandtravel.com 1
 riyaz.net 3
 rkobo.net 1
 robmack.blogspot.com 16
@@ -378,7 +364,6 @@ sevenjewishsamurai.com 8
 sewcalsewcialite.com 32
 shellcrafter.com 3
 shirleytempledolls.com 3
-shop.doxy.me 1
 shopinfusion.com 2
 shouronbun.com 2
 silencio.fr 224
@@ -391,7 +376,7 @@ sit-ups.net 2
 skandinavien-reise-2009.info 1
 slopemagazine.com 32
 smartbottoms.com 1
-smarterhomeguide.com 33
+smarterhomeguide.com 32
 smartlifepicks.com 32
 smokepeace.net 1
 solingphotography.com 8
@@ -418,7 +403,6 @@ tanimon.com.ar 1
 taseaqua.com 1
 teachingsuperpower.com 33
 techcenter.in 3
-technicalley.com 1
 tenmangu.gokaku.company 1
 terriefarleymoran.com 8
 texasstarsaddles.com 1
@@ -432,7 +416,6 @@ theblackmoon.com 1
 thedailystandup.com 2
 thedenleader.com 33
 thedivinecouncil.com 2
-thedollprincess.com 1
 thefoodieshop.com 32
 thejetsetgirls.blogspot.com 1
 thejoyousliving.com 3
@@ -505,4 +488,3 @@ zeroyonlab.com 3
 zinaukaip.lt 32
 zincmoon.com 16
 zozoieatgreek.com 32
-zumenya.livedoor.biz 1

@@ -69,7 +69,7 @@ bravemarriage.com 3
 breakuprecoveryplan.com 33
 brickstertees.com 36
 britvsjapan.com 99
-buffyguide.com 35
+buffyguide.com 34
 butchsarma.com 1
 camperz.xyz 2
 cancerassociationofshelbycountyindiana.org 32
@@ -87,7 +87,7 @@ citizencame.blogspot.com 1
 citizenmamsterdamairport.com 1
 cmi-gold-silver.com 2
 cn.gallery-kaikaikiki.com 2
-consciouslylisa.com 33
+consciouslylisa.com 32
 consultant-career-hack.com 1
 cookingcompaniontv.com 1
 cover.gnu-darwin.org 4
@@ -104,7 +104,7 @@ dailysnark.com 3
 daniellevinauthor.com 8
 dawnshift.com 2
 ddc.co.jp 3
-dealninja.com 33
+dealninja.com 32
 deepluciddreaming.com 8
 deer-n-horse.jp 3
 derpfaff.de 3
@@ -159,7 +159,7 @@ fractionmagazine.com 4
 frantoi.org 16
 freerangegeeks.com 4
 ftcb.chu.jp 3
-ftp.nextbigideaclub.com 11
+ftp.nextbigideaclub.com 10
 gadgetslaunch.com 1
 gakkenplusna.com 8
 geneleeauthor.blogspot.com 8
@@ -196,19 +196,17 @@ hobbypesca.com 128
 holtfamilyfarms.com 1
 homebodyhall.com 35
 horsesoup.com 3
-howtorouteswitch.com 1
 hpcch.com.au 16
 huetrition.shop 1
 ikebukuroeastbrothers.blog.jp 1
 ikurich.jp 3
 iloveusa.it 1
-imfelinefab.com 1
 insidegreifswald.de 1
 inthekitchenwithmatt.com 1
 ip-watch.org 16
 ipod.item-get.com 1
 ironandquill.com 64
-isabellesamyn.e-monsite.com 3
+isabellesamyn.e-monsite.com 2
 itstartswiththeegg.com 96
 izoate.com 32
 jackiecushman.com 8
@@ -226,7 +224,6 @@ katharineswan.com 3
 katherinecenter.com 8
 kawasakimidori.main.jp 1
 kenhonda.com 3
-keztranslations.com 1
 kimnicholas.com 24
 kingandprince.jp 3
 kokochilog.com 1
@@ -321,14 +318,12 @@ patientinformationcorner.com 1
 pauljohncaffeine.com 32
 pika.tea-nifty.com 1
 pocketpetcentral.com 1
-podcavern.com 1
 polart.unibuc.ro 16
 polymerclaydaily.com 15
 ponponim.co.il 66
 posiegetscozy.com 2
 prodogromania.de 1
 professornerdster.com 3
-projects.bmannconsulting.com 1
 rakesh-jhunjhunwala.in 3
 read-it.news 32
 realitysabore.blogspot.com 528
@@ -357,7 +352,6 @@ securityandsafety.eu 1
 seikatunohint.com 3
 selfshot-digi.com 3
 seotool.fr 32
-sfloridaclassifieds.com 1
 shannonharvey.com 8
 shannonmckennaschmidt.com 8
 shimoda100.com 1
@@ -372,7 +366,6 @@ singsolfa.com 3
 smartallergyfriendlyeducation.com 36
 smarterhiphop.blogspot.com 257
 sokelys.com 16
-solsalute.com 1
 somanybookssolittletimeblog.blogspot.com 24
 sondralynathome.com 33
 sorasfocus.com 3
@@ -398,7 +391,6 @@ tachita55.blogspot.com 96
 tampalodge240.com 2
 taoofdating.com 2
 tendaysintuscany.blogspot.com 1
-texaswanderers.com 1
 textshopexperiments.org 8
 thebaltimorenewsjournal.com 8
 thechessstore.com 32
@@ -408,18 +400,15 @@ thedrunkprojectionist.com 8
 thegolfgodshateme.com 1
 thehedgescompany.com 10
 theimagealkemist.com 96
-thelifestyleavenue.com 33
+thelifestyleavenue.com 32
 thelisteningexperience.com 16
 thepartsy.blogspot.com 32
 thepeterjohnson.com 2
 thepharmaeducation.com 3
 therealgentlemenofleisure.com 1
 thesouthernhighlander.org 8
-thetimelesscrane.com 1
-theunclutterangel.com 1
 theunpamperedstamper.blogspot.com 64
 theveganasana.com 3
-thevisualtraveler.net 1
 thewildpantree.net 33
 theworkmedic.com 1
 thinkhappyco.com 96
@@ -433,7 +422,6 @@ toshin-kouza.com 3
 travel-lounge.jp 1
 travelguide2portugal.com 2
 trendspots.de 1
-tricotins.fr 1
 trittonsales.com 3
 turistipersbaglio.com 3
 turnitin.ca 8
@@ -445,7 +433,6 @@ uya.jp 1
 vagus.seesaa.net 1
 valenciaenamora.com 1
 vallegirlcreations.com 64
-vanbandits.com 1
 variousplaces.jp 1
 varminter.com 3
 vetwissen.de 3
@@ -463,7 +450,6 @@ wigreports.com 3
 wildcelt.com 8
 wini-moranville.squarespace.com 1
 wonderfoley.com 8
-wwww.theyummylife.com 1
 xn--kruterspirale-cfb.org 2
 yegventures.ca 1
 yoga-postures.com 1

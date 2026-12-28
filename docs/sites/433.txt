@@ -1,6 +1,6 @@
 1st-direct.co.uk 1
 2-blog.net 2
-2d90.com 33
+2d90.com 32
 4demi.com 3
 508ma.com 35
 5manyendekabu.hateblo.jp 1
@@ -20,7 +20,7 @@ almostpractical.com 99
 aluedu.us 2
 amarcoplumbing.com 3
 american-time.jp 3
-amethystbracelet.com 33
+amethystbracelet.com 32
 aminoacidstudies.org 1
 androbit.net 33
 annahamil.com 32
@@ -45,7 +45,6 @@ beautybangtheory.com 16
 beelovedcity.com 3
 best-lifeforce.jp 3
 bestreflexsight.com 64
-bestsnowchains.com 1
 betravel.de 3
 bigmama-odawara.jp 1
 bladeandblue.com 32
@@ -62,7 +61,7 @@ boddiboo.co.uk 3
 bokuthyanblog.com 1
 book-faery.blogspot.com 26
 booksafricana.com 16
-booksharetime.com 17
+booksharetime.com 16
 boucleur.com 2
 bradaronson.com 2
 bradpauquette.com 3
@@ -72,7 +71,6 @@ businessinsightnews.com 8
 busybeescraftplace.blogspot.com 33
 busylifehealthywife.com 2
 byb.pops.obunko.com 1
-bylauragarcia.com 1
 caliballiance.org 8
 captcontent.com 35
 caroli.org 2
@@ -86,7 +84,6 @@ chispiletras.blogspot.com 1
 chooseycats.com 2
 chrisvola.net 8
 churchofklugman.blogspot.com 4
-cinegeek.net 1
 circleaf.com 3
 clairesale.com 16
 clintbyars.com 1
@@ -94,12 +91,11 @@ clubpenguinland.com 3
 clutte.red 1
 comfortcookadventures.com 2
 comiendoconmonty.com 1
-conejovalleyguide.com 3
+conejovalleyguide.com 2
 consultorinmobiliario.net 1
 cookingwithcj.com 32
 cosme-allbeauty.xyz 1
 coven.net 2
-cpgbuffalo.net 1
 crazyfourbooks.blogspot.com 28
 d-wing.co.jp 3
 danrichardsbooks.com 8
@@ -110,7 +106,7 @@ dietitiansidehustle.com 1
 disney-hotel-2ch.com 3
 divergentchurch.com 16
 diyanimation.club 2
-doctorclimax.com 97
+doctorclimax.com 96
 dogdaisuki.info 1
 donaldcatalano-author.com 8
 dongta.lix.jp 1
@@ -144,8 +140,6 @@ fashionink.se 128
 fearlesslydeliver.com 4
 feeney.mba 1
 finanzierungstipps24.de 128
-findstuffsonline.com 1
-floydbayne.com 1
 foodlustpeoplelove.com 3
 forlaps.com 1
 fraterholme.blogspot.com 3
@@ -154,7 +148,6 @@ fromwritertoauthor.blogspot.com 8
 gadget-review.ro 64
 gamesbasis.com 128
 gameshits.com.br 3
-gamifiedclassroom.com 1
 gbarto.com 3
 geekgirlfi.com 128
 genacox.com 8
@@ -165,7 +158,6 @@ glutenmorgentv.com 32
 goinghome.nobody.jp 1
 goldroeschen.de 3
 goodnightsleepsite.com 3
-goshuin.net 1
 gotheborg.com 2
 gps-und-geocaching.de 1
 grabdiscountcodes.com 32
@@ -175,7 +167,6 @@ gryffon.work 1
 guide-hebergeur.fr 128
 habbitts.com 1
 harrowheating.com 1
-healthbestreviews.com 1
 heedthecalling.com 1
 herbal-hunter.de 1
 heritage-house.org 1
@@ -189,7 +180,7 @@ hobbypublicradio.org 16
 hopeanddimples.com 64
 hoshinomeguri.com 1
 howardbehar.com 8
-howbeautifullifeis.com 3
+howbeautifullifeis.com 2
 hughmartin.com 3
 hvq.ippin.okoshi-yasu.com 1
 ia-travel.com 4
@@ -200,7 +191,6 @@ innoviva-consulting.de 2
 insidemediatrack.com 1
 instaladorantenas.com 1
 intelmarketresearch.com 32
-internetfamouspeople.com 1
 iran-cuisine.com 3
 israel613.org 4
 italiaanseproducten.blogspot.com 3
@@ -253,7 +243,7 @@ lejardinetdesigns.com 73
 les-livres-de-philosophie.blogspot.com 128
 letthemleadbybacon.com 8
 lettuceeatcake.ca 3
-lettucegrowsomething.com 97
+lettucegrowsomething.com 96
 limbointernet.co.uk 6
 linksforfriends.com 1
 lionessmagazine.com 10
@@ -278,7 +268,6 @@ melissakeir.com 24
 melozano.github.io 1
 memberpress.com 32
 menofstrengthusa.com 1
-microfiberbroker.com 1
 midesvandelibros.blogspot.com 1
 mieux-se-connaitre.com 1
 milavia.net 1
@@ -335,7 +324,6 @@ promokodik.ru 128
 pt.sleepradio.co.nz 32
 pukalio.com 3
 purch.zousan.world 3
-quittingsitting.com 1
 rachelearp.com 3
 rachelfredericks.com 8
 ramblingsfromthischick.blogspot.com 26
@@ -347,14 +335,13 @@ relentlessgeekery.com 3
 ricejp.com 3
 riggosrag.com 32
 ripassofacile.blogspot.com 1
-ritarega.com 1
 ritecoupons.com 32
 rivergrandrapids.com 1
 roadtonowhere.online 24
 robot-larc.com 1
 robotsrule.com 7
 rogueoverland.com 1
-rootsy.org 33
+rootsy.org 32
 russiancriminaltattoo.com 1
 ryu-ko.net 1
 salarymans.com 3
@@ -375,7 +362,6 @@ shutupandtakemymoney.com 32
 sites.utexas.edu 2
 sparetimebookblog.blogspot.com 24
 spec-tanks.com 3
-speedworld.sports-classics.stream 1
 ss-simplelife.com 3
 stelladimarevela.it 1
 stilescounseling.com 1
@@ -391,7 +377,6 @@ tasmedes.nl 1
 taterstalltails.blogspot.com 24
 tazkirat-ul-anbia.barelvi.in 1
 techbroll.com 2
-techmusea.com 1
 texasescapes.com 3
 theater5418.com 3
 thechristianmeditator.com 3
@@ -414,8 +399,7 @@ thesecretlandlord.com 1
 thestyleversa.com 96
 theunderweardrawer.blogspot.com 8
 thewannabehealthyfruitbat.com 32
-thewellnessinsider.asia 33
-thewhiteoakshop.com 1
+thewellnessinsider.asia 32
 thispicturebooklife.com 8
 thorstenbelzer.de 3
 threadgarden.blogspot.com 3
@@ -429,7 +413,6 @@ translearner.com 2
 treppen-kompass.de 1
 trinitychesshouse.blogspot.com 1
 triplecross.sblo.jp 4
-tripoverlife.com 1
 triptis-regional.de 3
 truefromwithin.com 3
 tsubof.com 3
@@ -454,8 +437,8 @@ wakanacpa.com 1
 we-rock.info 129
 web-freelance-life.com 3
 wheelchairdad.com 1
-whereistara.com 33
-wirelesssecuritycamerasystemreviews.com 7
+whereistara.com 32
+wirelesssecuritycamerasystemreviews.com 6
 wiseo.be 32
 womensswim.com 33
 works-for.me 1

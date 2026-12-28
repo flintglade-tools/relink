@@ -14,7 +14,6 @@ ae-shark.com 1
 agamdhara.com 1
 akamatra.com 99
 albanynyhistory.blogspot.com 1
-alexlarryngton.com 1
 alinas.ro 1
 androidpedometer.com 1
 annbookman.com 8
@@ -28,7 +27,6 @@ archiproducts.co.jp 1
 archive.batmannews.com 32
 artarchi-japan.jp 3
 artificersarchive.com 3
-artistlist.photofeatures.com 1
 artspiral.blogspot.com 8
 atelier-chishou.com 2
 atelierneutrals.com 3
@@ -37,12 +35,11 @@ aukihenry.com 3
 aupieddesvosges.fr 1
 auqa.way-nifty.com 3
 authorbrookepage.com 1
-autopartshorizon.com 33
+autopartshorizon.com 32
 auva.cat 1
 axtell.com 3
 bangkaew.com 1
 be-more-human.blog 1
-betaglyph.com 1
 bettymcknit.com 96
 betweenskyandwater.zalary.net 8
 big-n.fr 3
@@ -59,7 +56,7 @@ bluemediaedit.com 34
 bluzinc.co 32
 bmi-calculator.io 32
 bookishcoven.com 24
-breakerculture.com 33
+breakerculture.com 32
 breastcancer-ranking.com 2
 brookebells.com 1
 bs-h15th.net 3
@@ -93,7 +90,6 @@ coree.kimiko.be 3
 courtney-angela-brkic.com 8
 cowdance.com 32
 creatid.com 2
-csspostal.com 1
 cuctto.com 1
 cuexcomate.com 16
 cyclic.info 1
@@ -105,7 +101,6 @@ delightful-music.com 1
 demariamichele.com 160
 denikalarm.cz 8
 depoisdosquinze.com 32
-detch.moe-nifty.com 1
 deutschlandmalanders.com 1
 die-satzfischerin.de 3
 dielockenflitzer.de 1
@@ -141,7 +136,6 @@ fernbus-deal.de 3
 ferntastisch.de 130
 fieldsofindulgence.com 2
 filetechn.com 1
-fillertierlist.com 1
 fireplaceheaven.com 2
 flavorofitaly.com 99
 floursugarbutter.net 8
@@ -168,7 +162,6 @@ gsthc.org 32
 hacosco.com 2
 haiensheng.com 1
 hakatalife.com 1
-halfcupbra.com 1
 happilyeveradventures.com 3
 happymumhappychild.co.nz 16
 himekuri.net 1
@@ -180,25 +173,20 @@ humbleforest.com 2
 huntingwing.com 1
 hutchings.me 1
 hybridcar.aruyoclub.com 3
-icollectplayingcards.com 3
+icollectplayingcards.com 2
 ikumenkazoku.com 2
 imamcap.com 1
-impactful.ninja 1
-infographicexpo.com 1
 inquest.org 8
 inspirenation.libsyn.com 2
 internationalvanlines.com 32
 irobot-roomba-vergleich.de 3
 isoscella.co.uk 2
-israelfoodguide.com 1
 iwantmyname.com 32
 jakubsafranek.cz 16
 jamiemcallister.com 1
 japanflog.de 2
 jayepeaches.com 2
-jenga-game.com 1
 jerry-retro-camper.de 3
-jestkeptsecret.com 1
 jewelry-world.org 96
 jgsoft.es 1
 jillymacessentials.com 1
@@ -237,7 +225,7 @@ legokei.com 3
 leighhellman.com 8
 lemillericette.it 1
 lemo-nade.com 1
-lindiandruss.com 99
+lindiandruss.com 98
 liquidpurple.com 32
 lisaweldon.com 8
 littlearrowsstl.org 3
@@ -286,7 +274,7 @@ nonsolotortedecoratedidonatella.blogspot.com 16
 noonesucceedsalonebook.com 8
 not-really-southernvampchick.blogspot.com 17
 novaland.info 3
-novosgolfadventures.com 3
+novosgolfadventures.com 2
 nummerneun.de 3
 obernkirchen-regional.de 1
 officekaisuiyoku.com 1
@@ -385,7 +373,6 @@ simoncallow.com 2
 sklptdhair.com 3
 sophielit.ca 1
 soundofmusic-shop.de 1
-spicefactors.com 1
 sportuhr-vergleiche.de 1
 sprechwaisen.com 2
 spriggsnutrition.co.uk 1
@@ -403,7 +390,6 @@ teachingresourceresort.blogspot.com 1
 techgadgetstoday.com 2
 termfrequenz.de 161
 textualtees.com 32
-the-chesapeake.com 1
 the-red-thread.net 32
 thebaroo.com 32
 thebookofcthulhu.com 8
@@ -413,7 +399,7 @@ thedockforlearning.org 2
 theframelab.org 8
 thefuzzysquare.com 256
 thegeekiary.com 15
-thegeneralist.org 7
+thegeneralist.org 6
 thegermanprofessor.com 49
 thegiftygirl.com 99
 thegreatbeachescape.com 32

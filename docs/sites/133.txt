@@ -12,12 +12,9 @@ adamlasnik.net 3
 adesignedlifellc.com 8
 adventuresinbreastfeeding.com 1
 afrogistmedia.com 96
-aidangeorge.librarika.com 1
-aish.dev 1
 akkoatoz.blog.jp 1
 akky.space 3
 aktiva-ritter.de 128
-allthingsrabbits.com 1
 ama-fan.com 3
 americanmcgee.com 1
 amrutam.co.in 3
@@ -33,7 +30,7 @@ atnak.com 3
 atravs.com 3
 attachfromscratch.com 35
 auroreetc.fr 3
-avoidinghighways.com 3
+avoidinghighways.com 2
 avrlearning.com 2
 back2basichealth.blogspot.com 7
 bakazou.com 1
@@ -83,7 +80,6 @@ cbdtruthfinder.org 64
 celebrateandhavefun.com 99
 cellsaviors.com 64
 chavelaque.blogspot.com 8
-clickperros.com 1
 coconut-sports.de 3
 conanlover.com 3
 conroychiropractic.com 1
@@ -91,7 +87,6 @@ coolvintagefinds.com 1
 cosmicwhale.xyz 3
 countdown-to-heaven.com 1
 creditprocounsel.com 32
-cryptomarketpool.com 1
 cscsquestions.com 35
 cushionclues.com 3
 d.whitemint.net 1
@@ -117,10 +112,8 @@ edelmetall-experte.com 3
 edizioniopen.it 1
 edwinbaldry.com 8
 eee-plan.com 3
-ektecknologies.com 1
 elaaskincare.com 1
 ellieandmac.com 99
-englishbreakfastsociety.com 1
 entrepreneuses.org 7
 erotik-expert.de 1
 es.cadaddict.com 4
@@ -144,7 +137,6 @@ frog-blog.com 1
 fromthetbrpile.blogspot.com 25
 frontlinesentinel.com 256
 fumira.livedoor.blog 3
-fundjstuff.com 1
 fwkart.de 1
 gadgetgram.com 2
 garilog.com 3
@@ -181,8 +173,7 @@ hp-maruwakari.com 1
 ichikawamiyuki.com 2
 ideageek.it 1
 imacrazybooklady.com 3
-imasoapfan.com 1
-imprimante-en-question.blogspot.com 3
+imprimante-en-question.blogspot.com 2
 info-america-usa.com 3
 info24.rzeszow.pl 128
 intermittentfastingandketo.com 35
@@ -194,7 +185,6 @@ ironstrikes.com 4
 irvinejp.net 1
 isaleshko.com 24
 isielmanitas.com 1
-islifearecipe.net 1
 ja8mrx.o.oo7.jp 4
 jameslmay.com 8
 jampackdd.com 3
@@ -208,7 +198,6 @@ jmarcellecorrie.com 8
 johnelincoln.com 32
 joyous-wonder.com 33
 jwilliamlewis.com 8
-k923.fm 1
 kalejunkie.com 40
 kamometomachi.com 1
 kanahebiblog.com 3
@@ -237,12 +226,11 @@ linktr.ee 120
 livestylebrand.es 3
 livinglies.me 2
 lloydofgamebooks.com 4
-lltackledirect.com 97
+lltackledirect.com 96
 londonmumma.com 3
 loridevoti.com 27
 lorirobbins.com 8
 lovarevolutionary.blogspot.com 8
-lovecalculator.club 1
 madoyanyan.com 1
 magdeburg-region.de 1
 mano.xyz 1
@@ -302,7 +290,6 @@ optimacamelviewvillage.com 16
 orlandodealhunter.com 32
 osakacafedoku.com 1
 otakufridge.blogspot.com 6
-ovbe.club 1
 pa.litlovers.com 3
 pajamamarketer.com 3
 pamhooten.blogspot.com 96
@@ -311,7 +298,6 @@ paperandcake.com 2
 papix-blog.com 3
 paradigmatrix.net 32
 passionandpresence.com 24
-passover-fun.com 1
 patchworkposse.com 99
 pc.nongkhai-navi.com 1
 pdf.wondershare.fr 32
@@ -321,14 +307,13 @@ petoji.com 33
 pflegenaut.de 3
 photostockonline.net 2
 phuketfighters.com 1
-piercetheveiltour.com 1
 pivotalmoments.co.uk 3
 potatonewstoday.com 3
 prettylinks.com 32
 projectagora.com 32
 prospectivedoctor.com 8
 protein.xyz 32
-proteinaholic.com 41
+proteinaholic.com 40
 provrai.com 1
 ptwatercraft.com 1
 pumonmon.com 1
@@ -396,10 +381,9 @@ startr.co.uk 3
 strategydriven.com 2
 studionorway.blog 1
 studiosero.net 3
-stuffwithanimals.com 35
+stuffwithanimals.com 34
 stxjames.com 8
 subaluna.com 3
-sugarfreelondoner.com 1
 sugublog.org 1
 suki-zuki.info 3
 sunfellow.com 4
@@ -417,8 +401,6 @@ the-reasonable-man.com 512
 theadventurousflashpacker.com 64
 theartyteacher.com 1
 thebent.co 8
-thebestleafblowers.com 1
-thebkthings.com 1
 thebridgingtree.com 16
 theidirectory.com 32
 thelittlefoodie.com 3
@@ -431,11 +413,11 @@ thenotefactory.com 1
 theofficialreviews.com 1
 therapy-stone.com 3
 therecoveryshow.com 3
-theroofershelper.com 3
+theroofershelper.com 2
 thestyledpress.com 64
 thewhiskeyshelf.com 3
 thewritersally.com 2
-theyogiwanderer.com 3
+theyogiwanderer.com 2
 thiswritingdesk.com 24
 tidymom.net 99
 tinkengil.com 3
@@ -459,7 +441,6 @@ virginiae-learning.com 1
 vis-tech.site 1
 vitaestilo.se 128
 webfx.co.uk 32
-websmagency.com 1
 wholecommunities.org 8
 wiki.zeroy.com 1
 woocoders.com 32

@@ -85,15 +85,13 @@ collegebasics.com 2
 connect-the.net 3
 cookcreateanduncomplicate.org 1
 cookinglife.online 1
-cooldesktopgadgets.com 1
 copychief.com 3
-coquettekitchen.com 1
 cowboyslifeblog.com 34
 coworkfrederick.com 32
 cpp7.net 1
 craftliterary.com 8
 ctcnational.com 3
-cupcakesandyogapants.com 35
+cupcakesandyogapants.com 34
 curmudgeons.blogspot.com 1
 curryleafplant.com 1
 cutediys.com 1
@@ -102,7 +100,6 @@ dailygists360.blogspot.com 1
 danicasdaily.com 4
 danielastarke.de 2
 dansdata.com 2
-danthegardener.com 1
 davickservices.com 3
 davidcrowauthor.com 8
 dekunobo1.com 3
@@ -160,7 +157,6 @@ graduatejobtips.com 2
 greaterhoustonmoms.com 3
 greatervancouverparks.com 1
 gregdoig.com 32
-gtautoperformance.com 1
 guitar-dangi.com 3
 hamster-infos.de 2
 handknithugs.com 96
@@ -175,7 +171,6 @@ hispanosemprendedores.com 33
 hodderbibles.co.uk 512
 hokuhokujinsei.com 1
 holidaymainichi.com 1
-holybatcast.com 1
 home-water-distiller.com 32
 hon.cocolotus.net 3
 how-to-play-electric-guitar.net 3
@@ -189,7 +184,6 @@ indietutes.blogspot.com 2
 infoszach.pl 2
 ipodreviews.org.uk 1
 iryoujimu1.com 1
-iswpw.net 1
 jagdfunk.de 2
 janellemccurdy.com 8
 jdautobodygraphics.com 1
@@ -203,7 +197,6 @@ kana-adam.blog.jp 3
 kanbi-life.com 3
 karolinapatryk.com 3
 kategaku-note.com 1
-ketodietexplained.ca 1
 kextukonn.jp 3
 kidsts.com 3
 kirchekreativ.de 4
@@ -223,7 +216,6 @@ leadingthemout.com 16
 leahwhitehorse.com 3
 learnesl.net 33
 learningtobefree.com 35
-leerenpantalla.com 1
 lets-talk-about.tech 32
 leyendoenelbus.com 1
 liesdichgluecklich.de 2
@@ -236,7 +228,6 @@ littlelivinglessons.com 3
 littlemisskindergarten.blogspot.com 2
 lollypalooza.net 96
 lon.tv 64
-loombrand.com 1
 luckyloser.info 2
 lydiajoyphotography.com 3
 madebyaprincessparties.com 99
@@ -246,7 +237,6 @@ maigrirenhyperconscience.com 1
 makinthebacon.com 32
 malphas.de 128
 mamaearthtalk.com 16
-mankanfront.jp 1
 mariannedonley.com 8
 marianpierce.com 8
 marisabrahney.com 1
@@ -261,8 +251,7 @@ michikotone.com 1
 middleeasttransparent.com 3
 mike-baldwin.net 16
 minuevadieta.com 3
-misspursuit.com 1
-mix941kmxj.com 3
+mix941kmxj.com 2
 mmorpgtips.com 32
 mobile-gadget.epilog.jp 1
 monadnockbuylocal.wildapricot.org 8
@@ -291,7 +280,6 @@ ncrenegade.com 2
 nerdwatch.com 3
 nettgrunder.com 1
 netzwerk-gr.ch 1
-newastronomer.com 1
 nihoncha-salon.com 1
 ninjarunner.com 3
 nlc-jp.com 3
@@ -332,12 +320,11 @@ pocketfulofjoules.com 3
 polytetrafluorethylen.herstellerkatalog.de 2
 ponkotsu-antena.cocolog-nifty.com 1
 powerlineessentials.com 3
-practicalwanderlust.com 105
+practicalwanderlust.com 104
 practicingdrummer.com 2
 pxn.ippin.okoshi-yasu.com 1
 qbq.com 8
 qzc.total.makibishi.jp 1
-rajsjustfood.com 1
 randol-news.net 3
 randyelrod.com 2
 reactivetraining.co.uk 32
@@ -368,7 +355,7 @@ scafidiviaggi.com 1
 schwarzwald-aktuell.eu 3
 sciencealert.com 18
 sec.gozaru.jp 5
-seedsandgrain.com 33
+seedsandgrain.com 32
 selfeducatingfamily.com 99
 sencomi.com 1
 sethcardoza.com 2
@@ -385,7 +372,6 @@ sibukichi.torebo-kichijoji.jp 1
 silverbackpacker.com 1
 simple-decaf.com 1
 ski.douen.net 1
-slotcar-autorennbahn.de 1
 smartvidya.co.in 1
 smelltheroses.com 32
 socialmedia4beginners.com 1
@@ -432,10 +418,8 @@ thenaturaltheologyproject.com 3
 thepetitecat.com 128
 thesaturnjunkyard.blogspot.com 1
 theskyfloor.com 3
-thetalentbank.io 1
 thinkhammer.com 3
 timbercreekfarmer.com 3
-timetides.com 1
 torikaworks.com 1
 torisetsubank.com 3
 toshi.tea-nifty.com 1
@@ -445,7 +429,6 @@ trefferblog.de 3
 trimdownclub.com 2
 tropicalmba.com 34
 twinmakerbooks.com.au 8
-twoadorablelabs.com 1
 u2diary.com 2
 uk.bougerv.com 32
 unfearbook.com 8
@@ -478,7 +461,7 @@ wm123.net 32
 woodtipsy.com 2
 wosashimi.com 3
 xn--bdkam3b3db8k4475bco4a.jp 3
-xn--m9jp4402bdtwxkd8n0a.jp 3
+xn--m9jp4402bdtwxkd8n0a.jp 2
 yb-taro.com 1
 yomehan-log.com 1
 youloveit.com 32

@@ -37,7 +37,7 @@ aslany.org 2
 backyardlifeblog.com 3
 balloon-decoration-guide.com 3
 bandradar.de 129
-barbellearrings.com 33
+barbellearrings.com 32
 bauer-seyr.at 1
 beardtasticrecipes.com 1
 beautifullydesigned.com 2
@@ -47,7 +47,6 @@ beckyshomestead.com 3
 beeast69.com 1
 berelj-marketingest.hu 32
 berlin.bahninfo.de 1
-best-of-achensee.com 1
 besteckkasten-besteckset.de 3
 bestsolartech.com 3
 bestsportgear.com 3
@@ -84,7 +83,6 @@ calmingcolic.com 1
 camp-blog.info 3
 cankoro.com 3
 carafefiltrante.net 1
-carefreepuppy.com 1
 carlychamerlik.com 32
 carolethais.com 16
 carolynbuceyeberle.com 1
@@ -127,10 +125,9 @@ dare-up-your-party.com 3
 darumasanto.com 1
 daviddlevine.com 8
 davidealgeri.com 1
-davidoromaner.com 3
+davidoromaner.com 2
 dctree-nation.com 99
 ddggi.xyz 1
-de-vinilo.com 1
 deadmalls.blogspot.com 1
 defyalllogic.com 1
 deserthoneyproject.com 64
@@ -168,7 +165,6 @@ fastdates.com 3
 feedingonchrist.org 4
 feedingthedragon.squarespace.com 8
 festeip-kit.de 3
-figurelist.co 1
 figurinesetpeintures.fr 1
 finansowygeek.pl 32
 flippingfifty.com 32
@@ -214,7 +210,6 @@ hikouki-pilot.com 1
 hiru-q-k.air-nifty.com 1
 hoerspiel-box.de 7
 homeofficewarrior.com 3
-humanintimacy.com 1
 hyperallergic.com 8
 hypnotiseur-bourg-la-reine.fr 1
 iicotoehon.com 3
@@ -241,7 +236,6 @@ julietizon.com 8
 k-ogawa.net 3
 kagetu77.com 1
 kamekozeka.com 3
-kanaja.librarika.com 1
 karencollier.com 3
 karl.kranich.org 2
 kathrynma.com 8
@@ -298,7 +292,6 @@ mifans.nl 32
 millionlittlestitches.blogspot.com 1
 minagu.xyz 1
 mirror.dance 64
-mishpacha.org 1
 mixpockets.com 1
 montgomeryblairsibley.com 1
 mothersandmoms.com 32
@@ -311,7 +304,6 @@ mytravelingbaby.solutions 3
 nabes.net 3
 namiccns.org 2
 naohilog.com 3
-nashvillehomeandstyle.com 1
 nearnormalcy.com 3
 neosmart.net 2
 neoverso.com 1
@@ -333,14 +325,11 @@ onestarreviews.com 2
 onionringsstudios.com 3
 orologismartwatch.com 3
 osteopathe-beausoleil.fr 3
-otime.ca 1
-otonadiet.com 1
 otonano-shumatsu.com 1
 palletssupplier.com 3
 panorama360.jp 1
 panteethai.com 1
 paralacaida.com 3
-pasystemreviews.com 1
 peakenergy.blogspot.com 2
 peg.ltuuhan.yukigesho.com 1
 petrosaurus.de 2
@@ -349,8 +338,7 @@ polemikos.com 3
 poochcoach.com 32
 positivr.fr 128
 powder-skiing.at 1
-ppt-health.com 33
-preppforit.com 1
+ppt-health.com 32
 primatensender.de 1
 pyrexcollector.com 1
 quelbeaujourvraiment.fr 128
@@ -364,18 +352,16 @@ rankpress.de 32
 ratinghardware.com 3
 raynelacko.com 14
 readrelevant.com 3
-readytribe.com 1
 realstarry.com 1
 reflex-mania.com 1
 reggio.constructingmodernknowledge.com 2
-reinventeddelaware.com 1
 retrodeko.de 1
 reviews.yummysmells.ca 2
 reviewsrevealer.com 3
 revisionseditions.blogspot.com 16
 revving.it 1
 reynamardergentin.com 8
-rightreadsinfo.blogspot.com 3
+rightreadsinfo.blogspot.com 2
 ring-team.org 4
 robertcritchley.com 1
 rodalben-regional.de 2
@@ -386,7 +372,6 @@ ruthexpress.com 8
 rvtipoftheday.com 3
 ryoblog58.com 3
 sabotena.com 3
-saidsupport.org 1
 sakukuri.com 1
 sante-redox.fr 1
 sara.jiin.com 3
@@ -400,7 +385,6 @@ sex-toys-for-love.com 32
 sffaudio.com 2
 sfportal.hu 3
 shin-shin.website 3
-shubhu.in 1
 simplyshenanigans.com 8
 singingtibetanbowls.com 64
 skilltrans.com 32
@@ -423,7 +407,6 @@ staging2.sommailier.com 32
 stephaniecainonline.com 3
 stichsaegen-vergleich-test.de 3
 stitchberryblog.com 96
-styleunicorn.net 1
 super-creditcard.com 1
 suzcorner.com 3
 taalcursussen.net 128
@@ -444,14 +427,13 @@ theblackhistorychannel.com 1
 thecleanbeautycode.com 64
 thecottagemystic.com 24
 thedaveblog.net 1
-thediscoverer.com 65
+thediscoverer.com 64
 thefinanser.com 19
 thehermitandthepage.com 3
 thejlr.com 3
 thenomadicvegan.com 3
 theoverstuffedbookcase.com 16
 thepetfox.net 2
-thewowstyle.com 1
 thirdfilerook.jp 1
 thirdstringgoalie.blogspot.com 33
 thismamaslife.com 3
@@ -475,14 +457,12 @@ unisante.ch 16
 unomos.com 2
 upperendtravel.com 1
 utahmomconnection.com 32
-vaunte.com 1
 veggiemall.de 7
 veracity.net 32
 victoriarayburnphotography.com 32
 video-landing-page.de 1
 vidmetoo.com 32
 wasyresearch.com 3
-weakwifisolutions.com 1
 wealthwelldone.com 3
 wearedti.com 8
 wearwild.net 128

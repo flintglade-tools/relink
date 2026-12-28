@@ -15,12 +15,10 @@ alexrichards.nyc 8
 alicantediscovery.com 1
 alkb.se 149
 almostamazinggrace.com 16
-anaesthesia-advice.com 1
 andreaserrano.com 32
 andredubus.com 8
 annasislandstyle.com 16
 annotatedprince.com 3
-antivend.com 1
 arabwalls.com 1
 arcticarticles.com 1
 artandcraftofwriting.com 2
@@ -34,7 +32,6 @@ autismus-spektrum.ch 1
 b2breviews.com 2
 baby-foto-requisiten.de 3
 baby-kleidung.org 128
-backtomysouthernroots.com 1
 badmovies.org 1
 balancingelephants.com 1
 bassfihinglevelup.com 1
@@ -49,7 +46,6 @@ bgl.zkaimono.jakou.com 1
 billigergehtesnicht.eu 2
 binkiesandbriefcases.com 35
 biz.trans-suite.jp 1
-bjbangs.net 1
 bjork.fr 3
 blog.angryasianman.com 11
 blog.ianmiddletonphotography.com 97
@@ -67,7 +63,6 @@ bookreviews.sherlockholmessocietyofindia.com 16
 bossyourheart.org 2
 buchdienst.de 2
 budapest-bound.com 3
-caalibrary.librarika.com 1
 camp.hana87.club 1
 candeefick.com 32
 caninepetproducts.com 1
@@ -75,7 +70,7 @@ carlos.garciaargos.com 2
 cassmiller.com 32
 catherineclaurent.com 2
 cavinelizabeth.com 35
-cbdreliefauthority.com 33
+cbdreliefauthority.com 32
 cfksky.com 1
 chambe-aix.com 129
 charcoalgrillworld.com 3
@@ -105,7 +100,6 @@ coreletics.de 2
 coryleonardo.com 24
 counselingandspirituality.com 8
 countgirlsin.weebly.com 8
-couponconnector.com 1
 creativemomanddaughter.blogspot.com 96
 criminalprofiling.com 1
 crosswalk.com 3
@@ -122,9 +116,7 @@ delegatemytasks.com 3
 delightfullynotedblog.com 97
 departmentstoremuseum.blogspot.com 2
 designdownloads.net 32
-designmorsels.com 1
 deux-fois-maman.com 3
-digagent.net 1
 digito-society.blogspot.com 1
 dinosaurmama.com 96
 dnatestingbuyersguide.com 32
@@ -139,8 +131,6 @@ eeef.seesaa.net 1
 eekim.com 1
 efficacemente.com 2
 einbruch-stop.net 128
-einfachkochenundbacken.de 1
-elementsforahealthierlife.com 1
 elizabethcmock.com 8
 emilymorganti.com 2
 endofmentalillness.com 8
@@ -151,19 +141,16 @@ europortal24.mastertop100.com 32
 extremecakeovers.com 8
 fa.wikipedia.org 16
 feedbolt.com 32
-feedthatgame.com 1
 fig.figpon.com 3
 financialfreedomsloth.com 1
 finanzolio.com 3
 findingjoy.net 35
 findsuccessblogging.com 32
-fireiptvstick.com 1
 fitnessrevue.com 4
 fluffybritish.chat-et-chaton.pet 32
 foreverymom.com 3
 fr.carlinkitfactory.com 32
 fr.dorik.com 32
-fr.packetlosstest.com 1
 franklincovey.hu 8
 freedom01.com 3
 fritzlandia.org 128
@@ -300,7 +287,7 @@ myhangarchat.com 4
 mykitchenincome.com 32
 naminggenerator.com 32
 naoseiinvestir.com 1
-naturalhairqueen.net 3
+naturalhairqueen.net 2
 nefeshdovid.com 3
 netalert.net.au 8
 nethan.karakasa.com 1
@@ -337,7 +324,6 @@ picaiti.com 3
 pinklady.org 2
 pinkpiggywiggy.blogspot.com 64
 playcheap.com 64
-poolspoint.com 1
 poplinclientaccess.com 32
 pp6.yim-i.net 3
 prajnastudios.postaffiliatepro.com 2
@@ -436,7 +422,6 @@ thewhistlingkettle.com 32
 threecrochetchicks.blogspot.com 1
 thyroidlink.com 1
 timevoyagers.com 3
-toaster-kaufen24.de 1
 tomscioli.com 3
 tori-ismart.net 2
 totalpatriot.net 64
@@ -471,8 +456,7 @@ whatwatchnow.com 3
 white-t.sblo.jp 3
 winningcareerfromhome.com 32
 wisst-ihr-noch.de 1
-wordballoon.blogspot.com 5
-workforce50.com 1
+wordballoon.blogspot.com 4
 workplaceless.com 8
 wow-womenonwriting.com 3
 wp-blogging.com 32
@@ -483,6 +467,5 @@ yamanekosuke.com 1
 yo-mablog.com 1
 yourbetterlife.com 1
 zakka-life.com 2
-zgsklep.myapple.pl 1
 zutter.co.uk 3
 zvab.com 128

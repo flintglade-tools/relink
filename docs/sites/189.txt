@@ -21,14 +21,14 @@ alse-net.com 1
 amanoiwato.info 1
 amleto.info 3
 amrron.com 7
-amyshealthybaking.com 33
+amyshealthybaking.com 32
 amyswandering.com 39
 anitajeanine.com 3
 annonyme.com 3
 appgremlin.com 3
 ar.boyiprototyping.com 2
 archive.craftz.dog 1
-ashleyabroad.com 33
+ashleyabroad.com 32
 asimpletweak.com 3
 askheartbeat.com 257
 atelieradair.com 3
@@ -44,14 +44,12 @@ bellezaygente.com 1
 benwoelk.com 3
 best-toys-for-toddler.blogspot.com 3
 bestbbqvideos.com 1
-bestpickist.com 1
 bestrongcalmgrateful.com 3
 bielefeld-guide.de 2
 bigcommerce.com 32
 birchbenders.com 3
 bitburg-regional.de 1
 bksbba.com 3
-bkweblog.com 1
 blackcabproductions.com 8
 blog.kulshitsky.com 1
 blog.michaelhall.us 2
@@ -75,7 +73,7 @@ carworld-24.de 128
 casuallycoastal.com 64
 cautwomen.com 3
 changer-gagner.com 3
-chimerathecomic.com 9
+chimerathecomic.com 8
 chirohas.com 3
 christmastoymemories.com 3
 clicks.reviewsignal.com 32
@@ -85,7 +83,6 @@ coderdojocomo.it 1
 commona-myhouse.blogspot.com 32
 comogabaritar.com.br 3
 computereweb.eu 1
-consumermattressreport.com 1
 cookingmypassion.com 1
 cookwithmilo.com 32
 cosemon100.com 1
@@ -93,7 +90,6 @@ creativitystrikes.com 2
 crossingcitylimits.com 8
 crushtheusmleexam.com 32
 csehtamasprogram.hu 8
-dailylegalpress.com 1
 data4.primeportal.net 1
 de.automotive-coding.com 3
 debbiereedfischer.com 8
@@ -133,11 +129,9 @@ ezcomet.freewebspace.com 4
 fabricadosconvites.blogspot.com 3
 falandodafranca.com 1
 faridascookbook.com 3
-farmersknowbest.com 1
 federationofpoets.com 4
 feelmoregooder.com 32
 fermentersclub.com 32
-feudfun.com 1
 finalbossediting.com 3
 firearmdealersonline.com 35
 fireshaper.com.au 2
@@ -145,7 +139,6 @@ fitness-blog.dk 2
 flier-design.com 3
 forgottenlattes.com 3
 futuremantis.com 512
-gabriela-pietrzycka.myapple.pl 1
 gamergirl.fr 3
 gamesfreezer.co.uk 3
 garten.ch 2
@@ -161,7 +154,7 @@ gohiiki.emma-design.net 1
 goldenlotuspublishing.com 16
 goodnights.rest 32
 greatnorthernempire.net 1
-greecelogue.com 3
+greecelogue.com 2
 greetingsfromthepast.com 1
 grundschultricks.de 3
 guiademanualidades.com 96
@@ -227,7 +220,7 @@ juiceguru.com 2
 julia-brown-photo.com 1
 julieandjoe.eu 2
 jumpstartmag.com 16
-karaokeplayers.info 3
+karaokeplayers.info 2
 karate-schweich.de 2
 karen-eileengordon.com 1
 kateharperblog.blogspot.com 35
@@ -254,17 +247,14 @@ kzhkmsd.jp 1
 laptopproz.com 1
 larryingrassia.com 8
 laundromatresource.com 1
-leah-lynch.com 1
 leahyaellevy.com 64
 lelife.de 1
 letterstorob.com 288
 librotime.it 1
-lightafire.com 1
 link.yam.at 1
 liseslogcabinlife.com 256
 listium.com 112
 literally.cc 1
-litrpgreads.com 1
 localseoresources.com 32
 loclfounders.co 32
 lola-rossi.com 128
@@ -302,7 +292,7 @@ morethanamom.ca 4
 mortgagemanagers.co.nz 3
 moveo-motion.com 1
 msadventuresinitaly.com 36
-mtnbikeriders.com 33
+mtnbikeriders.com 32
 musiccorn.com 3
 muslimtide.com 11
 mwordsandthechristianwoman.com 99
@@ -377,7 +367,6 @@ ryo-himazin.com 1
 sabinehahn.net 16
 sahaj-az.blogspot.com 5
 sakikomasuda.com 3
-sale.kulwantvision.com 1
 saltywoodworking.net 64
 samesamebutblack.co.nz 16
 sanguiscity.com 1
@@ -418,7 +407,6 @@ suemacy.com 8
 sunrisesalonct.com 64
 supermodels-online.com 257
 survivalisthome.com 96
-sysopsguide.com 1
 tabi-english.com 3
 tabinekoko.com 3
 tabloidbaby.blogspot.com 1
@@ -437,7 +425,6 @@ theb2bhouse.com 1
 thecoloredlens.com 3
 thekindergartensmorgasboard.com 3
 thelastamericanvagabond.com 35
-theobservers.co 1
 thepublishedparent.com 3
 thereseblogs.com 8
 theunpopularpea.com 8
@@ -445,7 +432,6 @@ thisweekwithkate.com 2
 tokyonature.com 3
 transferleague.co.uk 1
 travel.tsgn.info 1
-traveleasydeals.com 1
 treasurehuntingresearch.com 3
 truegreenpaper.com 1
 tuningmind.github.io 8
@@ -460,8 +446,6 @@ unfoldingseries.com 1
 usa-und-kanada.info 3
 uswateralliance.org 8
 utsuojisan.com 1
-utvscene.com 1
-vakantiecuracao.be 1
 valkyrieastrology.com 1
 vanillaicedream.com 3
 veganchef.com 1

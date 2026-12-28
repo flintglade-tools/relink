@@ -59,7 +59,6 @@ blog.geooorge.com 1
 blog.listincomprehension.com 1
 blog.pwebs.net 2
 blog.tafworks.com 1
-blu-raystats.com 1
 blues.gr 2
 bobsbs.com 3
 bodyquirks.com 1
@@ -68,19 +67,16 @@ booksparks.com 8
 braintreegames.com 32
 bridge-gallery.co.uk 1
 bridging-realities.com 32
-broaderview.org 1
 budoshop.se 4
 buffalo.fm 32
 buffettstips.com 8
 burmesen-von-maupentagor.de 3
 c-radio.net 5
 caffines.com 1
-caitcrowell.com 1
 cakesbyroxanne.com 3
 calisthenicsrevolution.com 32
 callmeishmael.com 8
 camekiti.net 3
-campchroma.com 1
 capoeira-hd.com 2
 car-accessory-news.com 3
 casinosansdepot.freebiker.net 3
@@ -106,7 +102,6 @@ compliantmbc.com 32
 confettimoments.com 8
 conoha-coolsite.online 1
 consciouscleanse.com 96
-cookbooksandcoffee.com 1
 coolasscinema.com 3
 corene-phelps.com 32
 craftytuts.com 99
@@ -118,7 +113,6 @@ de.pons.com 128
 deborahmoggach.com 512
 decrescitafelice.it 16
 deliciousbaby.com 3
-dementiainsider.com 1
 demontfortliterature.com 512
 dfdlegacy.com 3
 didoland.be 3
@@ -152,10 +146,8 @@ extreme-adventure-sports.com 35
 fbaerin.de 3
 feblissa.com 1
 femmecyclist.com 67
-firstdecorworld.com 1
 fishtanksavvy.com 3
 flatliners.jp 3
-flatscreentech.com 1
 floweredconcrete.net 8
 fluximagery.com 4
 focus-beaute.com 128
@@ -173,7 +165,6 @@ genmai39.com 3
 ggarson.weebly.com 4
 gialloreviews.com 1
 gluten-free-around-the-world.com 34
-glutenfree101.com 1
 grafico-qld.com 1
 greatfloridaroadtrip.com 10
 gundam-nyumon.com 2
@@ -185,7 +176,6 @@ hanashi.jp 2
 handstaubsaugerprofi.de 1
 happypreppers.com 3
 haveinternetwilltravel.com 2
-hawaiiflag.com 1
 hdclub7.com 3
 healthcare-alternatives.info 1
 hepocas.onlc.be 5
@@ -203,7 +193,6 @@ hukahireke.seesaa.net 1
 hungry-apt.com 3
 huntingscopesreviews.com 1
 i-love-futbolsala.cocolog-nifty.com 1
-i2isolutions.co.uk 1
 icafindia.org 3
 ichwerdepapa.de 1
 iezo.net 1
@@ -219,17 +208,14 @@ iplantsman.com 32
 ispirando.it 2
 itkhoshi.com 1
 jenniferthermes.com 8
-jewelrycleanerhq.com 1
 joepfanning.com 1
 journalofanevolvingteacher.com 3
 juc.hikaku.tabigeinin.com 1
 juliezuckerman.substack.com 8
 k-punk.abstractdynamics.org 16
 ka2.org 1
-katieroseguestpryal.com 1
 kazu-life117.net 1
 kcedventures.com 355
-kelseaventures.com 1
 kimamanilife.com 3
 kingdomoftheair.com 16
 kioku.work 1
@@ -277,7 +263,6 @@ mamamemo.jp 3
 mamanzerodechet.com 3
 mame-column.com 3
 mancavekings.com 3
-manhole-card.com 1
 marippe-fishing.com 3
 marketing-campus.jp 2
 matchedbetting.it 128
@@ -285,7 +270,7 @@ meaningofcatholic.com 3
 mediavalley.de 2
 megflanagan.com 3
 melissabehring.com 3
-melissanpage.com 33
+melissanpage.com 32
 memberdev.com 32
 memela.com 2
 memyselfdonuts.com 32
@@ -302,9 +287,7 @@ mokumoku-thai.com 1
 monashdoctors.org 16
 morganfamilyfaves.com 64
 moritan.jp 2
-motorhometrip.com 1
 mouche-bebe.fr 3
-moxs.net 1
 mrchichester.com 3
 mrsterhune.blogspot.com 1
 mwanderer.com 1
@@ -324,7 +307,6 @@ newyorkjazzworkshop.com 4
 nicoblog.biz 3
 nikkifisher.blogspot.com 16
 nintendolife.com 48
-nj1015.com 1
 nlab.itmedia.co.jp 1
 nojapower.com.au 16
 nomore-suicide.com 1
@@ -340,14 +322,11 @@ onecentween.com 1
 ontheroadagain.byasa.se 128
 ordinaryhiker.com 1
 ore.eu 16
-ouroutdoorlifestyle.com 1
 outdoor-spanien.com 2
-outdoorxsports.com 1
 outnumberedmom.com 1
 pakistanifoodbox.com 3
 parrishoaks.xsrv.jp 3
 path2yoga.net 135
-peachstatepress.com 1
 pebblehillchurch.org 8
 personalizaciondeblogs.blogspot.com 1
 petallu.blogspot.com 64
@@ -359,7 +338,7 @@ pink-milk.co.uk 1
 pinoypie.com 16
 pixelgrade.com 64
 planconsulting.it 2
-plentyvegan.com 3
+plentyvegan.com 2
 plfallinphotography.com 2
 polionstage.de 2
 ponkichi.net 3
@@ -383,7 +362,6 @@ residencyforartistsonhiatus.org 16
 resulam.com 1
 revistadehistoria.es 1
 rickdoble.net 256
-rubasicneeds.librarika.com 1
 saint-martial.fr 1
 saintemarie.fr 1
 samon.info 3
@@ -397,7 +375,6 @@ sekaihourou.com 3
 sekainohajimari.com 1
 setsuyaku-rich.com 3
 sg-djk-hattersheim.de 1
-shain-keiei.biz 1
 shannonfraserdesigns.com 64
 sharonabaaron.blogspot.com 32
 shattuckite.com 1
@@ -444,14 +421,13 @@ sypalmer.com 8
 tangletastic.com 64
 tatsukioike.com 1
 tc-lindhorst.de 2
-techgearoid.com 1
 techiwiz.com 1
 testsiege.net 2
 texturemaster.com 1
 theday-style.com 1
 thegushgourmet.blogspot.com 1
 thehomeicreate.com 1
-thehowtomom.com 35
+thehowtomom.com 34
 theincidentaleconomist.com 10
 themkids.com 3
 themuslimnarcissist.com 16
@@ -465,7 +441,6 @@ thrive10commandments.com 8
 tikuonki.amadeusrecord.com 1
 tiltallsupport.blogspot.com 1
 toponelist.blogspot.com 1
-totalwellnesschoices.com 1
 totlb.com 9
 tpg.dvdtiefpreise.com 128
 trainingleadersinternational.org 2
@@ -481,10 +456,9 @@ us.ediblebeautyaustralia.com 4
 veelbouwplezier.nl 128
 vessaglobal.com 32
 vicov.de 5
-video.jduck1979.co.uk 1
 vintage-nude.com 2
 virtualgolddust.com 2
-visionarywatts.com 65
+visionarywatts.com 64
 vnutz.com 1
 vondt.net 3
 wenzelcoaching.com 3

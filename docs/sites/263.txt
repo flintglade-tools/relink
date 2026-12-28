@@ -2,7 +2,6 @@
 1ife.de 128
 245daystogo.blogspot.com 3
 2ldk-life.space 1
-360nhatban.com 1
 4gauge.postaffiliatepro.com 2
 7rodgers.com 8
 a-hiro.cocolog-nifty.com 1
@@ -50,7 +49,7 @@ atelierdolcevita.be 64
 ativanx.com 32
 atsuatsuice.com 3
 atticusbooks.net 8
-automotivemuseumguide.com 33
+automotivemuseumguide.com 32
 background.drascombe-association.org.uk 3
 bailetradicional.muevome.com 4
 ballisticdesign.blogspot.com 32
@@ -74,7 +73,6 @@ black.jmyntrn.com 3
 blog.12jz0105.net 1
 blog.bpsplanning.ie 2
 blog.getmortified.com 4
-blog.iptvinsider.com 1
 blog.yokokanno.com 1
 bookworldgazette.com 8
 boostedaffiliate.com 96
@@ -91,18 +89,16 @@ canyonwalkerconnections.com 3
 captainshults.com 8
 catalystwedco.com 96
 cavalcadesbynanacerise.com 1
-cellarweb.com 1
 chachingonashoestring.com 290
 chansato.com 3
 charitymiles.org 1
 chesterfield-records.com 5
 chezlesz.fr 2
 childfreelifeadventures.com 1
-chinu.com 1
 christian-bill.de 1
 christinemchappell.com 1
 christsummit.org 32
-closetsamples.com 35
+closetsamples.com 34
 cnnn.ru 3
 colorfulgirl1992.com 2
 conannews.org 4
@@ -159,12 +155,10 @@ ekaminhale.com 3
 elttguide.com 64
 en.tab-tv.com 3
 enterthecabinet.com 8
-etraveltrips.com 1
 everymum.ie 16
 evgrieve.com 8
 faithgraceandgiggles.com 291
 fakepretty.com 5
-fatherlystuff.blogspot.com 1
 feastio.com 32
 fengshuilifedesignschool.online 1
 finanzasycontabilidad.net 1
@@ -272,7 +266,6 @@ linkinmall.sylera.com 34
 looker-studio.net 64
 loredanademichelis.it 1
 loudlife-laurieblaumarshall.blogspot.com 1
-louiseroe.com 1
 love.housewifemafia.com 1
 lucazoid.com 16
 machinelearning2010fall.pbworks.com 2
@@ -293,7 +286,6 @@ mikewepsworld.blogspot.com 16
 milindsweb.amved.com 3
 minesot.com 3
 mississippivalleytraveler.com 3
-mmcc.librarika.com 1
 mmpp.org 1
 modded.com 2
 moderntrauma.com 520
@@ -322,14 +314,12 @@ old.pennybutler.com 1
 oldenburg-in-holstein-regional.de 1
 operationvarsity.com 2
 orangeyoulucky.blogspot.com 4
-oursouthernhomesc.com 33
+oursouthernhomesc.com 32
 outline.ninja 32
-paddlingwaves.com 1
 paganparenting.com 1
 paidsurveyupdate.com 32
-palabrasdelcielo.com 1
 pamelayang.blogspot.com 2
-paraguaycourier.com 17
+paraguaycourier.com 16
 patricktours.com 24
 pax.coworking.jp 3
 pcefan.com 3
@@ -360,7 +350,6 @@ reddogfarm.net 8
 redpillparents.com 2
 regalprinter.com 3
 restaurantmanagement.co.uk 3
-rfidwalletshield.com 1
 richardcmorais.com 8
 riclatham.com 2
 rinotrip.com 2
@@ -378,7 +367,6 @@ sapoe.org.uk 16
 saralewisholmes.blogspot.com 8
 schaal-kfz-meisterbetrieb.de 3
 sebald.com 128
-seekingthetravellife.com 1
 seniorenfreundlich.de 2
 senseinote.com 1
 seosoft.net 1
@@ -395,7 +383,6 @@ simonrumble.com 1
 sinblg.com 1
 siritai-mitai-iroironakoto.com 3
 smartmag.jp 1
-smartnetworkgeek.com 1
 smartzindagi.com 1
 societynineteenjournal.com 8
 solveigschmidt.jetzt 1
@@ -428,7 +415,6 @@ tendonitisexpert.com 1
 teng-chan.com 1
 theanatomyoflove.com 1
 theardorist.com 8
-thebestofteacherentrepreneursmarketingcooperative.net 1
 thebestpageintheuniverse.net 2
 thecommontraveler.net 3
 theconjureverseseries.com 24
@@ -455,7 +441,6 @@ torihaschka.com 16
 towering-horizon.com 3
 transcendzen.com 32
 tristipinkston.blogspot.com 1
-tvstreamvisioniptv.com 1
 ug-baseball.com 3
 uk-charts.co.uk 3
 unerasedbws.com 8
@@ -482,7 +467,7 @@ vpnmonde.com 32
 walking-holidays.walkingclub.org.uk 1
 wanderingsol.blogspot.com 1
 weddingplanner.co.uk 2
-weekendcraft.com 99
+weekendcraft.com 98
 weinstein.org 2
 welnessremedy.com 32
 wheelingtodream.com 35
@@ -492,7 +477,6 @@ wizardfkap.com 2
 workathomemomcenter.com 96
 wp.yawugen.com 3
 wpdune.com 32
-www2.neeraj.me 1
 wwwshotsmagcouk.blogspot.com 21
 x250.net 2
 xavboxwii.com 5

@@ -10,7 +10,6 @@ acompass.net 1
 aeroportiparcheggi.it 128
 affwebsites.com 32
 africaindialogue.com 24
-aiartists.org 1
 akki-web.com 3
 alegacythatlastsbook.com 8
 aliveontheshelves.com 3
@@ -27,7 +26,6 @@ articles.centercentre.com 4
 asia-news.tokyo 1
 asktheadmin.blogspot.com 1
 atlrs.chokin-chokin.com 1
-attractivefishing.com 1
 autoelettrica.tv 1
 avoidablecontact.com 1
 awomanthatfearsthelord.com 3
@@ -35,7 +33,6 @@ back-to-iraq.com 4
 bata-coach.net 1
 bbp.jp 3
 bcla.org 16
-bearcusine.com 1
 benjamindreyer.com 8
 beonhome.com 1
 bergbold.de 1
@@ -53,7 +50,6 @@ blog.sayuri-harm.jp 3
 blog.thenibble.com 256
 bloodpressureexplained.com 32
 bocadefresa-carol.blogspot.com 16
-boneview.com 1
 botanicalartandartists.com 3
 boudoirphotographyguide.com 1
 brag.org 1
@@ -78,7 +74,6 @@ clubfitneo.com 2
 clubfordcosworth.fr 1
 cmsongmax.com 1
 codename-croft.com 1
-coderjourney.com 1
 codesremise.com 128
 colabria.com 64
 comic-book-statues-and-busts.com 96
@@ -90,10 +85,8 @@ coralanikatheill.com 4
 corinnasworldofbooks92.de 3
 cosmoscode.de 1
 cotegg.com 2
-coveringbases.com 1
 crackingace.com 1
 craftaliciousme.com 3
-creativeside.me 1
 cuanticus.com 1
 cuttermesser.info 3
 cybaster.net 1
@@ -135,7 +128,6 @@ epaper.krantisamay.com 1
 ercellhoffmanbooksonline.com 16
 ethesis.blogspot.com 4
 eugene00.com 1
-evangelicaltextualcriticism.blogspot.com 1
 ewseco.squarespace.com 1
 explab.jp 1
 exportpro.com 16
@@ -162,7 +154,6 @@ giuseppealferi.com 2
 go-fasting.blogspot.com 2
 gofrenchyourself.com 97
 goodmancoachinginc.com 8
-green-tea-guide.com 1
 gustavprogress.com 1
 haikeisyokunin.com 3
 half-birthday.com 3
@@ -178,11 +169,10 @@ hobbyhappyblog.jp 3
 hold.hu 16
 holypotato.net 2
 hookedonlight.com 2
-howtostophairlossformen.com 1
 hoxiecollective.com 8
 huettenschlafsack.info 3
 hundefutter-tests.org 3
-i-dream-of-sleep.com 97
+i-dream-of-sleep.com 96
 iamjasyra.com 32
 idlethoughtsonline.com 3
 idrlabs.com 2
@@ -192,7 +182,6 @@ inspo.alifinds.net 1
 inuapo.info 3
 island-urlaub.net 128
 iswimforoceans.blogspot.com 24
-iwanttobeasuperteacher.com 1
 jahroc.com.au 16
 janineintheworld.com 96
 japantourdates.com 3
@@ -221,8 +210,6 @@ kizziejones.com 8
 komadakoma.com 3
 kozomemo.com 1
 kraeuterwohl.at 2
-kuenstlichepflanzen.com 1
-ladedaten.wiederlader.tv 1
 ladybritain.blogspot.com 1
 larosadulce.com 1
 lazymeg.com 32
@@ -261,12 +248,10 @@ michellemadow.com 19
 mikekalmbach.com 3
 millionairemob.com 3
 milwaukeebusinessopportunities.com 1
-minecraft-merch.com 1
 money.start4all.com 32
 moneysaver.smart-jp.net 1
 monopra.jp 1
 morioka-nikki.com 1
-mother.com 1
 mountainlakewellness.com 3
 mrc-france.org 4
 mrsmorlanslibrary.com 8
@@ -329,7 +314,6 @@ promoambitions.com 1
 psychotherapie-neuwald.de 2
 publishersarchive.com 3
 puresmilesaiko.com 3
-quantiartem.com 1
 rachybee-the-rest-is-still-unwritten.blogspot.com 27
 raisingrascal.com 3
 raystowatts.com 1
@@ -337,13 +321,11 @@ readsallthebooks.com 24
 reelartsy.com 2
 reinventmyself.net 2
 rencontresenior-fr.com 2
-rokumeibunko.com 1
 roofingppcsolutions.com 32
 sanansa.com 3
 sarkarisuvidha.in 1
 savvyinthekitchen.com 1
 scepticisme-scientifique.com 6
-sciencekiddo.com 1
 scottchristianson.org 8
 sebbi.de 131
 secondcity.com 8
@@ -356,7 +338,7 @@ sewhubs.com 32
 shabonhead.com 3
 shimanami-cycling.net 1
 shin-ka.net 1
-shoeaholicsanonymous.com 33
+shoeaholicsanonymous.com 32
 shopsclub.com 32
 shunichi-arai.blogspot.com 1
 simplyhelpinghim.com 35
@@ -416,7 +398,6 @@ therootedandwell.com 8
 therudehamptons.com 2
 thetestingpsychologist.com 2
 theurbancanteen.com 4
-thewarhorsejournal.com 1
 threadistry.com 96
 tibeo.de 3
 titisse-biscus.com 1
@@ -437,9 +418,8 @@ ubereats-delivery-tokyo.com 1
 ultimatefestivalguide.com 128
 uncommon-grace.com 2
 updateplus.net 2
-urbanlime.com 3
+urbanlime.com 2
 veganvisibility.com 3
-verymanynames.com 1
 vet-dogs.de 1
 vinkkipartio.fi 32
 vip-jikkyo.net 3
@@ -457,7 +437,6 @@ whitelightsonwednesday.com 2
 whitneycatalano.com 32
 wishbear.net 38
 wonderfullytech.com 1
-worldnumismaticnews.com 1
 xn--ccks8f7d9fs72q3w7a0ec83o890g.com 2
 xn--m9jp4402bdtwxkd8n0a.com 3
 xtech.tv 1

@@ -8,7 +8,6 @@ abi.unicum.de 3
 adrenal-fatigue.de 3
 adventureswithdog.com 3
 aicontenthacker.com 32
-airgunsdaddy.com 1
 allcrafts.allcraftsblogs.com 99
 allemaalcentjes.links.nl 128
 amazedmag.de 130
@@ -47,7 +46,7 @@ brainintegrationinstitute.com 2
 bredele-alsacien.fr 3
 breierblog.de 1
 brethorsting.com 3
-brianmcfadden.org 3
+brianmcfadden.org 2
 brightonwestvideo.com 7
 buecherblumen.blogspot.com 1
 business-cards-free.com 32
@@ -63,7 +62,6 @@ carsuta.livedoor.biz 2
 cartonnage-navi.com 3
 catholicgauze.blogspot.com 3
 ccblogc.blogspot.com 8
-celebritybite.net 1
 centralvichay.com 3
 chasingmylife.com 2
 cheap-subscription.com 32
@@ -80,15 +78,12 @@ comqueentao.blogspot.com 16
 corylegendre.com 1
 cours-de-photo.com 3
 courtneykeim.com 3
-cpp4arduino.com 1
 cpw.toys.hatiju-hatiya.com 1
 craftthyme.com 3
 crazyzine.com 1
 crosstolight.com 2
-curlygirlswag.com 1
 cuteandpeculiar.blogspot.com 34
 dailythoughts.in 1
-danpattison.com 1
 daslandkind.de 2
 davidgiard.com 3
 debkastnerbooks.com 8
@@ -132,7 +127,7 @@ fearlesscritic.com 8
 fermentationrecipes.com 1
 finfunmermaid.com 32
 fireteamwhiskey.com 35
-floppycats.com 97
+floppycats.com 96
 flowerchick.com 99
 followingthetrend.com 23
 forevernaturalwellness.com 35
@@ -141,7 +136,6 @@ fortheroadtravels.com 96
 forum.ucdcanoeclub.com 16
 forwardability.blogspot.com 1
 francenetinfos.com 131
-frankschrader.us 1
 freenetmobile-tarife.de 128
 fujori.com 3
 gadgetchronicle.com 32
@@ -167,10 +161,10 @@ harrypotter-xperts.de 4
 heatherharrison.weebly.com 1
 heimbach-regional.de 3
 herdblog.de 2
-hes-extraordinary.com 97
+hes-extraordinary.com 96
 highermind.com 32
 history.brazoriaresearch.com 1
-hokoshoes.com 97
+hokoshoes.com 96
 hottie-biscotti.com 4
 hyphenatedspirit.blogspot.com 2
 ibosblog.blogspot.com 1
@@ -209,7 +203,7 @@ kmg-mj.com 3
 knitrition.com 96
 kontomitkreditkarte.com 1
 kostenlosinhamburg.de 3
-kratzbaum-tests.com 3
+kratzbaum-tests.com 2
 kumilog-japan.com 3
 lafco.com 32
 lalymille.com 35
@@ -227,7 +221,6 @@ livsbookshelf.weebly.com 3
 lkw-abwrackpraemie.de 1
 lofficieluk.com 16
 logo24.de 32
-londoncitygirl.com 1
 lonifasiko.com 1
 losangelily.com 1
 lovestream.io 32
@@ -280,7 +273,6 @@ no-outdoorlife.info 1
 noivasonline.com 2
 nokie.co.jp 3
 nordtombe.fr 3
-northernvirginiafamilylife.com 1
 nosologeneradores.com 1
 nuhw.org 8
 nwadaily.com 32
@@ -292,9 +284,8 @@ onda-honpo.com 1
 onpointpreparedness.net 4
 oratan.com 3
 orchydia.ch 4
-otamachannel.com 1
 oxpdx.com 8
-p-harmony.net 3
+p-harmony.net 2
 packwild.de 3
 papario7.com 3
 parisvoice.com 1
@@ -307,7 +298,6 @@ peterbrav.com 8
 petsthattravel.com 3
 philsimon.com 10
 photo.big-hera.net 3
-planitoutdoors.com 1
 planotxnotary.com 32
 plants365days.com 1
 pooh-pooh-poobah.com 3
@@ -321,7 +311,6 @@ pzlhouse.jp 1
 qef.canonh.nobody.jp 1
 rabenluft.de 5
 rafael-morales.com 8
-rank1one.com 1
 rebirthty.com 3
 regimerecette.com 3
 reman-lab.com 3
@@ -335,7 +324,7 @@ rooah.com 32
 rosewoodwrites.co.uk 3
 sacristy.co.uk 512
 safe-growth.blogspot.com 16
-saltinecracker.com 33
+saltinecracker.com 32
 sam-english.tokyo 3
 saralynncramb.com 24
 sarasotasandy.com 1
@@ -346,7 +335,7 @@ saya-blog.com 3
 scottleffler.com 3
 scrappycafe.blogspot.com 32
 searchhuts.co.uk 2
-searchthebible.com 3
+searchthebible.com 2
 selbstbewusstsein-staerken.net 3
 senmudiary.com 3
 shakeuplearning.com 35
@@ -376,7 +365,6 @@ squeezemylemon.blogspot.com 3
 startresearching.com 1
 stepswithgod.com 3
 storyaday.org 15
-sumahoinfo.com 1
 surfcampbyronbay.com.au 4
 sustaininglakesuperiorlangston.weebly.com 8
 suzukorea.com 2
@@ -439,7 +427,6 @@ vtoura.com 2
 walkopedia.net 3
 wanderingchickpea.com 24
 wein-selber-machen.info 1
-westernsageequities.com 1
 whipperberry.com 99
 whisky-taru-blog.com 3
 whitepages.id 1

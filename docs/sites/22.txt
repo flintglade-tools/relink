@@ -1,5 +1,5 @@
 100kiichinakai.com 1
-24hourfamily.com 97
+24hourfamily.com 96
 48wakuwaku-fuwaku.com 3
 4knines.com 48
 758ryu.com 1
@@ -57,7 +57,6 @@ bibliobytes.blogspot.com 16
 bigrawblog.blogspot.com 3
 bikefriendly.bike 3
 biomags.com 64
-birdingbackyard.com 1
 blackfams.com 1
 blog-les-dauphins.com 3
 blog.dododori.com 3
@@ -110,7 +109,6 @@ creator-assist.com 1
 cruiseshipforum.com 3
 dandelion-c.com 4
 datsuen.digiat.net 3
-davidjrogers.com 1
 dbhumx.com 2
 dearboss-iquit.com 32
 denverchinesesource.com 1
@@ -187,7 +185,6 @@ icreatedaily.com 99
 idolpedia.tokyo 3
 igh-bonn.de 1
 ilvasodipandoro.com 1
-imagenesytarjetasdecumpleanos.com 1
 infini-web.com 1
 innerfrontier.org 2
 ioamomiofiglio.com 2
@@ -201,7 +198,6 @@ jayashankarrakhi.in 1
 jenneverblogs.com 3
 jennifer-seubel.com 3
 jerktavern.com 3
-jetsetgenius.com 1
 jidoshaseibishi.com 3
 jimakudaio.com 3
 jitudas.com 1
@@ -240,18 +236,15 @@ lenizumas.com 8
 leonasevick.com 8
 leun-regional.de 3
 lifewithkleekai.com 32
-liftbridgefurniture.com 65
+liftbridgefurniture.com 64
 ligonier.org 2
 linda-matthews.com 32
-lindseymeek.com 1
 living-in-south-africa.com 16
-localseedsearch.com 1
 lovelive-days.com 1
 loveofacat.com 3
 lpvintage.blogspot.com 1
 lsecret-gardenl.com 3
 lucialashluxe.com 1
-lucianopignataro.it 1
 maggiemanleyhair.com 32
 magiclinks.de 7
 manabi-forever.com 3
@@ -277,7 +270,6 @@ mms12-jp.ssl-xserver.jp 3
 modernemama.com 3
 mof-mof.co.jp 1
 mohi-blog.com 1
-momismore.com 1
 morthunder.com 96
 movie-wave.net 5
 mrtopf.de 2
@@ -301,7 +293,6 @@ nickmartell.com 8
 nicolaslaud.fr 1
 nikkan-spa.jp 3
 nipu-job.com 1
-noobs2pro.com 1
 noowul.com 32
 northwoodsnets.org 32
 nygreenfashion.com 3
@@ -319,7 +310,6 @@ parisatoutprix.fr 128
 pathornsby.com 257
 perpetualprepper.com 2
 petertupper.com 7
-petsoverload.com 1
 photos.entre-potes.fr 1
 piecehairworks.yokohama 1
 pilotedaffaires.wikeo.org 1
@@ -334,7 +324,6 @@ prometheusinternetvisions.com 3
 protrusive.co.uk 3
 psychopathie.info 2
 pulse.com.gh 8
-puravidamoms.com 1
 qgs.hikaku.tabigeinin.com 1
 quotelifeshop.com 1
 quotes.liberty-tree.ca 1
@@ -346,7 +335,6 @@ recomtank.com 1
 reise.online-service-agentur.de 128
 reiterfragen.de 3
 remorselessthriller.com 1
-reptile.guide 1
 rockhoundstation1.com 32
 rodneydietert.com 8
 rptwjoip2.soudesune.net 1
@@ -354,7 +342,6 @@ sachianimal.com 3
 salarimanus.com 3
 samcaron.be 1
 sandboxx.us 8
-santabarbarahomedesigner.com 1
 saruko.studiodive.info 1
 scaffoldbuilders.ning.com 1
 school-lunch-support.jp 2
@@ -366,7 +353,7 @@ selfpublishingadvice.org 8
 seosoftware.net 32
 shallowdou.com 2
 shareaprofit.com 32
-shippingandcommodityacademy.com 3
+shippingandcommodityacademy.com 2
 shop.guanxiweb.com 1
 shoredogwalk.com 1
 shout.sg 16
@@ -391,7 +378,6 @@ store.torokhtiy.com 64
 straelen-regional.de 3
 studentdevos.com 3
 subarasiki.com 3
-successfultradings.com 1
 sunaohair.com 3
 sunsys-blog.blogspot.com 131
 surajlaghe.com 3
@@ -402,7 +388,6 @@ syrupandbiscuits.com 9
 tabletismo.com 1
 tama-negi.jp 3
 taniku-danshi.com 3
-tattooswin.com 1
 taylorandcotravel.com 32
 techdou.net 1
 teinen-atama.com 1
@@ -463,9 +448,8 @@ wallflowerbloom.com 4
 wanderlustinreallife.com 3
 waterfallcascade.blogspot.com 16
 waynemoranphotography.com 35
-wcmap.net 1
 weddingzest.com 3
-westhansen.com 3
+westhansen.com 2
 whatareyoumakingnow.com 3
 whatsgoodtodo.com 2
 wildeflorian.de 1

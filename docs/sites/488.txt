@@ -36,7 +36,6 @@ asontvstore.com 2
 aswissinthepark.com 1
 atasteofmadness.com 1
 atlasorthogonal.com.au 1
-atreks.com 1
 atty-s.com 99
 autocult.fr 1
 backoffice.erinandelaine.com 64
@@ -48,13 +47,11 @@ beadventurepartners.com 33
 beaquilter.com 96
 beautifulguns.com 32
 beauty-concier.com 3
-beauty.beautyandlace.net 1
 beckymmoe.com 27
 bertrand-arnou.com 4
 bestcoyotecalls.com 3
 bestplacetobuy.net 32
 betweenmoonandsun.com 97
-bhcinstall.com 1
 bisbos.com 3
 biz-now.com 2
 blazersandbubbly.com 32
@@ -71,7 +68,6 @@ booksandotherspells.blogspot.com 29
 brandxpress.net 2
 bremner-benedict.com 8
 buyingandsellingtomakemoney.com 32
-bye-bike.com 1
 cambriaturnbow.blogspot.com 32
 campervantraveler.com 3
 campsite7.jp 7
@@ -103,7 +99,6 @@ cuentaviajes.com 128
 dailydoseofstyle.com 3
 damiankarlson.com 32
 danhansengolf.com 4
-danielfasttohealthyliving.com 1
 darkush.blogspot.com 8
 davidfayon.fr 3
 dcoe.org 8
@@ -117,7 +112,6 @@ dev.industrycentral.net 32
 dev.permatrack.us 1
 diainternacional.org 1
 die-drei-vogonen.de 2
-die-katzenseite.de 1
 dieletztevoneuch.de 2
 dmjaquay.blogspot.com 32
 dodgycoder.net 16
@@ -142,7 +136,6 @@ es.blackview.hk 32
 eschlerediting.com 3
 esgthereport.com 32
 esmiradio.es 1
-essentialcleveland.com 1
 essex.thespiritguides.co.uk 2
 everydaywear.net 96
 exchangetraffic.net 32
@@ -164,10 +157,8 @@ franznicolay.com 2
 functionalnaturalhealth.com 4
 funrun.website 1
 furwork.com 1
-gamblingblogger.com.ng 1
 gamerabilia.com 64
 games.jrux.com 2
-gardening101.co 1
 garten-duengen.de 3
 geckopress.com 8
 gerd-albrecht.com 2
@@ -177,7 +168,6 @@ ginazeidler.com 4
 glassesshop.com 32
 global.ipitaka.com 32
 goandance.com 1
-golftamers.com 1
 good-adulttoy.com 1
 gotze.eu 1
 govaju.com 32
@@ -187,16 +177,14 @@ greatime.de 3
 greenoaktheatre.org 16
 greensngoodness.com 1
 griddlesmith.com 3
-grillshill.com 1
 gruenkauf.de 128
 guitargearlab.com 3
 gutshausblog.de 1
-hagiasophiaturkey.com 3
+hagiasophiaturkey.com 2
 halliesawyer.com 8
 hanahappyblog.com 3
 handmade-by-michelle.blogspot.com 96
 happyadler.com 3
-healthandwellbeingtips.net 1
 hibberson.com 16
 highheels4u.com 1
 hiyography.net 1
@@ -208,7 +196,6 @@ hotmen.mffcf.org 1
 howawand.blog.jp 1
 humminghypnobirth.com 3
 humus101.com 4
-hunde-futter-gratis.de 1
 hundeschule-wiefelstede.de 1
 idealtrip.ru 32
 improvewithvictory.com 1
@@ -295,17 +282,14 @@ mommematch.com 34
 mommomonthego.com 96
 momsandmunchkins.ca 99
 monkey.akasatina.com 3
-montbreton.com 1
 montefiascone.artecitta.it 1
 mopubi.com 32
 mothersource.com 32
 mulheralemdamae.com.br 3
 mum-mum.info 4
-munatycooking.com 1
 mycreativemanner.com 1
 myfamilytime.es 1
 mypaceotoko.blog 1
-mysql.gr.jp 1
 nam02.safelinks.protection.outlook.com 32
 nancychurnin.com 8
 naturalhelp.net 2
@@ -318,7 +302,6 @@ newstalk940.com 2
 newworldotter.com 3
 nickfuryagentofshield.com 1
 nicoletteasselin.com 4
-ninhthuantoday.com 1
 nkdesk.com 3
 nlpnow.com 1
 nobull.mikecallicrate.com 4
@@ -331,7 +314,6 @@ oktoberfestingermany.com 35
 onlinetennisgame.com 2
 onthesquid.com 3
 ookuwakan.seesaa.net 1
-organichousewife.com 1
 oskustelabor.com 1
 otamesiquest.com 1
 panaderias.net 1
@@ -357,14 +339,11 @@ promotingbusiness.co.uk 32
 propublica.org 3
 psiqueduelo.com 1
 pt.wikipedia.org 20
-queryok.ikuwow.com 1
-quillcraze.com 1
 quiltgawker.com 33
 quix.us 7
 rabiagale.com 2
 radiosonde.online 2
 raeelizabethdesign.com 96
-rapscores.com 1
 rashtriyakhabre.com 1
 realestatecalcpro.com 32
 realmath.de 1
@@ -440,7 +419,7 @@ torutsume.net 3
 transicionalminimalismo.com 1
 traumdeutung24.org 4
 travejante.com 1
-travellingdany.com 65
+travellingdany.com 64
 trek-center.de 2
 triadreia.org 32
 trinka.ai 32

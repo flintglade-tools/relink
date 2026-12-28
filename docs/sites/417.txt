@@ -2,9 +2,7 @@
 27.harmlessonline.net 2
 2regalos.com 1
 30h.it 1
-4-d.com 129
-864biz.com 1
-99worksheets.com 1
+4-d.com 128
 a2000greetings.com 32
 aaronlawes.com 16
 aaronoon.com 2
@@ -54,7 +52,6 @@ bettrocker.com 3
 beulahgirl.com 32
 bikuma.com 128
 billcotterauthor.com 8
-bitomos.com 1
 blacksheepreviews.blogspot.com 1
 bleib-gesund-service.de 128
 blendradioandtv.com 2
@@ -100,17 +97,16 @@ ckkochis.com 3
 classic-intro.net 1
 clothdiaperpodcast.com 99
 clueless.travel 64
-cncphilosophy.com 97
+cncphilosophy.com 96
 coiffure-romanyck.fr 3
 colorfulrecipes.com 3
 confessionsofafraidycat.blogspot.com 1
-coolthings.us 3
+coolthings.us 2
 corsarios.net 2
 couponingfor4.net 34
 coursdesolfege.fr 2
 covid-calls.com 8
 creativetimeforme.com 1
-cruisers.blog 1
 curtthompsonmd.com 8
 customcaninecare.co.uk 2
 cwmktg.com 1
@@ -147,7 +143,6 @@ emointhekitchen.com 19
 entireweb.com 32
 entusiasmado.com 3
 enuffwiththestuff.com 3
-epicfashion.in 1
 eq2.sam11.de 131
 erins2centz.blogspot.com 2
 estante-da-ale.blogspot.com 1
@@ -181,14 +176,12 @@ goukaku-suppli.com 3
 guiaclashofclans.com 2
 gunpla-szt.com 1
 haitian-truth.org 8
-halloweenoutfitsforcheap.com 97
-hana3.net 1
+halloweenoutfitsforcheap.com 96
 happy-aroma.com 3
 happyhealthyfamilies.com 35
 haremsbook.com 1
 hariest-yu.com 1
 harrietfsenie.com 8
-hbnsos.com 1
 health.nzdf.mil.nz 16
 heathershobbiehaven.blogspot.com 96
 heelsme.com 32
@@ -220,9 +213,8 @@ irispickler.com 2
 is-ok.com 1
 jackpot-arts.com 1
 jamesandersonauthor.com 24
-janschroder.com 3
+janschroder.com 2
 jecreejecut.com 3
-jellyjourneys.com 1
 jesskidd.com 520
 jeweleann.com 1
 jeweljewel4.ukarik.com 3
@@ -243,7 +235,6 @@ kathleenflinn.com 110
 katyasieker.com 2
 kawausoyuko.com 1
 kayakfishers.com 1
-kely1230am.blogspot.com 1
 kenjaques.com 4
 kidsbikesadvisor.com 3
 kiichiroo.com 1
@@ -256,7 +247,6 @@ kungfu-guide.com 3
 kurasuie-k.com 3
 kyabajo.cloudfree.jp 1
 kyo71.com 1
-lamoto.com.ar 1
 lapatiala.com 96
 latinyroma.es 1
 laurentarshis.com 8
@@ -343,7 +333,6 @@ ongamestart.com 3
 oohmygode.com 1
 oresedo.com 1
 organictravelandlifestyle.com 32
-ourprojectideas.com 1
 padhamhealthnews.org 1
 papaskopp.de 3
 patriciabeardbooks.com 8
@@ -368,12 +357,10 @@ proworkk.com 32
 quartertwenty.com 32
 rachelphipps.com 2
 radioopensource.org 11
-rafal-pawlowski.myapple.pl 1
 rakugosha.net 3
 rebeccaelvy.com 3
 rei-farms.jp 3
 resourcescenterusa.com 2
-retrosignblog.com 1
 rinconpepe.com 128
 rivkafriedman.net 3
 roamingastronomer.blogspot.com 5
@@ -403,7 +390,6 @@ shinrindo-kyoto.com 3
 shippinglbc.com 1
 shonanfujisawa.net 1
 shutou.jp 3
-sightingsat60.blogspot.com 1
 simplytwp.com 4
 smalltowngardener.com 3
 sonshinemama.com 3
@@ -417,7 +403,6 @@ spanglishreview.com 257
 sparkleabbey.com 24
 spincoaster.com 3
 starcraft-blog.de 130
-stardustvibes.com 1
 startingstrengthtraining.com 1
 statistics.suttong.com 3
 steelbookbluray.com 259
@@ -435,7 +420,6 @@ tarawestover.com 8
 tarif4you.de 128
 tarosyun.com 3
 tarotandstones.work 3
-tarotdecks.co 1
 tastyeverafter.com 3
 teachingautism.co.uk 3
 tech.id264.net 512
@@ -457,10 +441,8 @@ thejuleboxstudios.com 96
 themaidenscourt.blogspot.com 27
 thepenissizeguide.com 1
 thestudiojune.com 7
-thewaywardhome.com 1
 three-feathers.com 1
 tkmodhemian.com 1
-tnslibrary.librarika.com 1
 tommarch.com 16
 tone-like-bz.com 1
 torten.org 2
@@ -513,6 +495,5 @@ yasuco.info 1
 yguchiblog.com 1
 yukiyoshida33.com 3
 yuugao.jp 1
-zencalculator.com 1
 zero-alcool.com 3
 zoikhem.belove.jp 3

@@ -45,7 +45,6 @@ bikeradar.com 512
 birdmanual.com 1
 bizportal24.page.tl 32
 blendversity.weebly.com 1
-blinker.de 1
 blog.animatomusica.com 2
 blog.impossible-dictionnaire.com 3
 blog.impressive-it.de 2
@@ -62,9 +61,6 @@ bristol-tutor.co.uk 2
 britainexpress.com 2
 brokenheart.livedoor.biz 1
 bssppg.com 1
-bunion-surgery.net 1
-ca.rearz.ca 1
-canistervacuumsforsale.com 1
 carbwarscookbooks.com 2
 carolinejsumlin.com 64
 champagnetastebridal.com 32
@@ -88,7 +84,6 @@ communicationcommunity.com 1
 convinceandconvert.com 2
 copperkettlefarms.com 3
 coru2.com 1
-costcoinsider.com 1
 craftylittlegnome.com 3
 crazyenoughtotry.com 3
 createwhimsy.com 99
@@ -128,12 +123,10 @@ dragonunderglass.com 2
 ebookcode.com 2
 ebooks.enesites.net 3
 edwidgedanticat.com 8
-efitnesssolutions.com 1
 elotrolado.net 64
 em-blogger.at 7
 en-count.com 3
 encouragingtreats.com 4
-enderbowen.com 1
 entre-news.jp 2
 escueladebonsai.online 1
 estudiarcocinaygastronomia.com 1
@@ -141,7 +134,7 @@ evabizz.com 1
 ewinracing.com 32
 expogifts.com 2
 fabriziodascenzi.com 3
-fanserviced-b.com 3
+fanserviced-b.com 2
 farm.koreatravel-expert.com 3
 faulknersociety.org 8
 femmeradiant.com 2
@@ -151,13 +144,12 @@ fidosavvy.com 35
 fishyfoto.com 1
 franklincountyhistory.com 6
 franklincovey.com 8
-fretprints.com 1
 friendsoftilling.com 1
 frokenglobetrotter.se 128
 frommrstomama.blogspot.com 2
 fromunderapalmtree.com 99
 fullnoteblog.com 1
-funtechtalk.com 35
+funtechtalk.com 34
 gamesthirst.com 4
 gearyco.link 32
 giovanninavarria.com 18
@@ -172,17 +164,14 @@ halelismadar.com 3
 handbuiltcity.org 9
 happyliberatedsoul.com 3
 harmonisator.de 2
-hasslefreesavings.com 1
 hatamarin.com 1
 hayatobell.com 3
 hayingen-regional.de 1
 healthrosetta.org 8
-healthymega.com 1
-hellolittlehome.com 33
+hellolittlehome.com 32
 hempourfuture.com 1
 herbadmother.com 2
 hiddennumerology.com 2
-hisdearlyloveddaughter.com 1
 historicalaustraliantowns.blogspot.com 1
 hitherandthither.net 106
 hoeri.de 128
@@ -210,7 +199,6 @@ joyinourjourney.com 257
 judithlindbergh.com 10
 junyatakemura.com 3
 jutanomichi.com 1
-juurtejuurde.ee 1
 kanidikoi.com 2
 katfrog.wegrok.net 1
 kathrynharrison.com 8
@@ -237,12 +225,10 @@ lastlemon.com 2
 launchberg.com 98
 laurendane.com 27
 le-bien-etre-au-naturel.fr 3
-leavingcancerbehind.simpleseasonallocal.com 1
 lebenshungrig-borken.de 3
 lebensversicherungkaufenprivat.info 1
 lefleenunclic.com 2
 legacy.childrenofhoarders.com 6
-lexiconcordance.com 1
 li-shuan.blogspot.com 16
 liberalwoods.com 1
 librarystuff.net 1
@@ -300,7 +286,6 @@ mystereads.com 24
 mytechnology.eu 2
 mzj.teiban.kuchinawa.com 1
 nacoxlog.com 1
-najibpress.com 1
 necogurashi.blog 3
 neeeeeeeeat.com 1
 nerdinitiative.com 32
@@ -336,7 +321,6 @@ papmami.de 2
 patriciazaballos.com 8
 peroty.net 1
 petcasadeperrito.com 1
-petfriendlytaos.com 1
 pewpewmom.com 3
 photographingminerals.com 2
 photonaturalist.com 2
@@ -433,7 +417,6 @@ thechefandthedish.com 32
 theelevate.agency 32
 thefemdomist.com 32
 thefeministwire.com 36
-thehalopets.com 1
 theidolfactory.com 2
 themarytavyinn.com 2
 themedicshack.net 2
@@ -446,7 +429,6 @@ thetravelincowgirl.com 96
 thewolfdoglife.com 1
 thingsforboys.com 18
 thomasvitale.com 16
-tiendasropaonline.com 1
 tiffanyleegaston.com 33
 tobiastenney.com 3
 ton-voyage.com 2
@@ -473,11 +455,9 @@ tuffleadershiptraining.libsyn.com 16
 tuguminikki.seesaa.net 1
 unbocadodehistoria.com 1
 uneekart.blogspot.com 3
-upbeatgolf.com 1
 uranai.select 1
 urbanmommies.com 1
 uviaus.com 8
-vakantienaaroman.nl 1
 vampyreshaven.blogspot.com 2
 veganinnj.wixsite.com 32
 veganyumyum.com 16
@@ -488,10 +468,8 @@ vmatwork.com 2
 wanghui.it 32
 waterloocvb.org 2
 wayoftheheartpodcast.com 3
-webspider24.de 1
 webwerkplaats.nl 32
 weekendseveryday.com 64
-welcome.myballetsteps.com 1
 wendyevans.org 1
 wethegeek.com 32
 whatsinport.com 32
@@ -502,7 +480,6 @@ worldoneit.com 1
 wphostnine.com 1
 www2.augenweide.com 3
 xn--nckg3oobb8186h2y1b.com 2
-y95country.com 1
 yourkidsot.com 19
 yukkiy2021again.com 1
 z-cli.net 3

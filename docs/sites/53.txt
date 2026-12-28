@@ -40,7 +40,7 @@ beckenham.school.nz 4
 beegirl.org 8
 benjeapes.com 16
 bestlettertemplates.com 1
-bforbag.com 3
+bforbag.com 2
 bfq.ryohn.zouri.jp 1
 bikefolded.com 32
 blackkrakenk9.com 1
@@ -49,7 +49,6 @@ blog.andiethueson.com 99
 blog.artand.jp 3
 blog.memetan.dev 1
 blog.relast.de 3
-blog.u-hg.com 1
 blog.unijimpe.net 2
 blog.wmw.eco 32
 blogs.edf.org 4
@@ -79,7 +78,6 @@ cognitivedissidents.org 3
 comicsanddakine.com 256
 courtcoaching.com 7
 coxesroost.net 8
-cricketnational.com 1
 crisconsortium.org 16
 crishdesign.com 2
 daimarubb.com 3
@@ -89,7 +87,7 @@ deaftoday.com 2
 decentdarts.com 3
 decodingworldaffairs.com 3
 decouvertes-archeologiques.blogspot.com 2
-diabetiker-t2.de 129
+diabetiker-t2.de 128
 diannesvegankitchen.com 32
 digitalmediamachine.com 3
 dininghappy.com 3
@@ -98,9 +96,9 @@ dolfilms.eu 3
 doremihiroba.com 2
 doubleaffiliation.com 32
 eaglepubliclibrary.org 8
-easydrawingtutorials.com 3
+easydrawingtutorials.com 2
 easypacelearning.com 4
-eatlivetravelwrite.com 125
+eatlivetravelwrite.com 124
 ebukken.net 1
 ecelebritymirror.com 16
 ecommerceparadise.com 32
@@ -169,7 +167,6 @@ horstwillingshofer.at 3
 humanityinactionmag.com 2
 hunny-good-life.com 1
 hyakuzan.akimasa21.net 3
-id.getappsolution.com 1
 ii.yakuji.moe 16
 ilgiallista.blogspot.com 1
 ilmondodichri.com 2
@@ -209,7 +206,6 @@ kateclancy.com 34
 katerorick.com 8
 katkronenberg.com 8
 keepgoingkat.com 3
-kenhtkxd.com 1
 keppaareblog.com 3
 kingtaroblog.com 3
 kirinoukifune.com 3
@@ -255,7 +251,6 @@ manime.de 3
 marketingsignallab.com 32
 markus-blume.com 3
 marronfranc.com 1
-materielcuisine.com 1
 meetthebeatlesforreal.com 1
 megancaper.com 8
 meghansmindlessmuttering.blogspot.com 1
@@ -307,10 +302,8 @@ ota42y.com 3
 outdoordriving.com 3
 pancakejake.org 8
 partisanlines.com 4
-pastthepotholes.com 97
+pastthepotholes.com 96
 peggyorenstein.com 8
-peppermint-tea.com 1
-perpetualchesspod.com 1
 piccolino500.net 1
 pirateswithoutborders.com 2
 pixelo.net 32
@@ -378,7 +371,7 @@ soc.cashd.moryou.com 1
 sogosight.com 1
 solaris-g.com 1
 solcoresolutions.com 4
-soundretirementplanning.com 3
+soundretirementplanning.com 2
 southerncalwriters.org 11
 spiritstraveler.com 259
 sportsmansmag.com 3
@@ -387,14 +380,12 @@ squarefootgardening.org 16
 staravis.com 32
 staygoldpony.com 8
 stcroixbirth.com 1
-steven-bragg-5hpm.squarespace.com 1
 stray-cats.net 1
 suisuisuizoo.com 7
 superduper-tennis.com 1
 supernaturalsnark.blogspot.com 24
-surftrip.com 1
 suzannedaniel.net 8
-sweetsofties.com 33
+sweetsofties.com 32
 sweetvalleyacres.com 2
 syokuki.com 3
 tailorvibe.com 32
@@ -405,8 +396,6 @@ teachinghighschoolsociology.blogspot.com 5
 teachingvisuallyimpaired.com 1
 technologyelevation.com 1
 techsurprise.com 3
-thebakersguide.com 1
-thebraidsbybretteacademy.com 1
 thecookiepuzzle.com 257
 thecryptocapersseries.blogspot.com 9
 thedavincigame.com 2
@@ -415,7 +404,6 @@ theflairindex.com 32
 theroadtohellispavedwithbooks.blogspot.com 1
 thesmokerking.com 3
 thethingis-thenovel.blogspot.com 8
-thishealthykitchen.com 1
 thismamablogs.com 35
 thyselfolord.blogspot.com 4
 tidbitsfortechs.com 3
@@ -440,14 +428,13 @@ viajarporfilipinas.com 1
 vietnam-vagabondages.com 4
 virtual-youtuber.com 3
 visbythevirtuoso.com 16
-visions2images.com 97
+visions2images.com 96
 visiterlemexique.com 3
 volcanoseven.com 1
 voltagedropformula.com 1
 wagstail.dog 1
 wakale.com 3
 wanderingdanny.com 512
-wandrlymagazine.com 1
 warasugo.com 3
 webdisk.superileri.com 34
 weebattle.ning.com 1

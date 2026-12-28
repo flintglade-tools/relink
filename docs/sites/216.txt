@@ -1,11 +1,9 @@
 100starwars.com 1
 3dgeeks.com 1
 3hdenki.xyz 1
-4keta-blog.com 1
 90sfashion.com 3
 abacademies.org 16
 abcsigningkids.weebly.com 32
-abetterdesk.com 1
 accountingtroubleshooters.ca 1
 adamsteltzner.com 8
 adh-sj.info 16
@@ -13,7 +11,6 @@ adriennelouisephotography.com 34
 agenciacopycom.com.br 3
 ai10-happylife.com 3
 air-gaming.com 1
-airlabcreative.com 1
 algento.site 1
 alittleblogofhygge.com 64
 alsikkan.net 2
@@ -53,7 +50,6 @@ blog.h13i32maru.jp 1
 blog.parikalpnasamay.com 1
 blog.premiumstonegallery.com 1
 blog.qzen.net 1
-blog.sarkiko.com 1
 bloggertropolis.blogspot.com 4
 blogintelligence.fr 1
 bluedaisy178.com 1
@@ -61,7 +57,6 @@ bn.wikipedia.org 16
 bookkaholic.com 1
 bpar.org 1
 bradystefani.com 8
-brightspeaking.com 1
 brubakers.us 35
 burning-chef.de 3
 bushoojapan.com 3
@@ -108,7 +103,6 @@ denverconcreteincorporated.org 32
 designingagoodlife.com 35
 dietarysupplementnews.com 35
 digitaldataschool.com 32
-doctormeclever.com 1
 dogtails.dogwatch.com 12
 doingnature.com 3
 douglasadams.eu 1
@@ -124,8 +118,7 @@ elissablountmoorhead.com 16
 ellustarfashionworld.com 32
 erinlaudesign.com 3
 eurasia-blog.cocolog-nifty.com 3
-everyday-reading.com 107
-explorenewtrails.com 1
+everyday-reading.com 106
 expresstechsoftwares.com 64
 extrahyperactive.com 3
 facciamoilpresepe.it 2
@@ -137,7 +130,6 @@ feminasty.com 8
 fewerthanthree.com 32
 fintech-start-up.com 1
 fitness-freunde.net 1
-flower-of-life.net 1
 frankgelmeroda.com 3
 fujiway.jp 2
 fukukero.com 1
@@ -225,9 +217,7 @@ kostenlos.cx 4
 la-vie-de-mes-reves.com 1
 ladyavellanaviajes.com 1
 laura-lau.com 1
-laurelanne.media 1
 lawschoolnumbers.com 2
-lb.getappsolution.com 1
 leadsync.me 32
 lentokenttahotellit.com 128
 leostehlik.com 3
@@ -249,9 +239,7 @@ losrein.de 131
 loveandlifetoolbox.com 2
 lynnebarrett.com 8
 maccast.com 3
-mail.pontosworld.com 1
 makiharmonica.com 1
-maksymilian-rybicki.myapple.pl 1
 malaysiaurlaub.net 128
 mammamode.com 2
 marfagarden.com 8
@@ -262,7 +250,6 @@ marshallscholars.org 8
 maryfan.com 24
 mattbilsky.com 3
 melavitamins.com 32
-middle-earth-diaries.com 1
 miley.loveshade.org 1
 miner-bitcoin.com 3
 mineurs.fr 1
@@ -274,7 +261,6 @@ moja.asia 3
 mondopolitico.com 1
 monkey.org 1
 monzzy.tokyo 3
-mooncatcrystals.com 1
 morefreedomfoundation.com 1
 mormonfoodie.blogspot.com 4
 mtberos.com 128
@@ -310,7 +296,6 @@ paperbackcastles.blogspot.com 16
 parisx.me 1
 pelletstoverepair.net 1
 petclever.net 3
-petpetshop.com 1
 petscribbles.com 3
 petsshops.org 3
 petunia.com 32
@@ -329,10 +314,8 @@ primaryresources.co.uk 1
 prjnv.com 3
 programarfacil.com 1
 projectbliss.net 3
-provideoshop.com 1
 quenotebookcomprar.com.br 128
 quietandstrong.com 3
-rafael.lv 1
 rafweb.org 4
 rcj.life 3
 rechnungshof.de 2
@@ -352,7 +335,6 @@ ryokolink.com 1
 sabbaticalplanner.com 2
 saltpepperskillet.com 96
 sangam.org 16
-sapomonacorps.librarika.com 1
 sarahsalway.blogspot.com 20
 schoenberg-regional.de 3
 scifi4me.com 4
@@ -365,9 +347,7 @@ sewddelicious.blogspot.com 34
 sewmanyquilts.blogspot.com 7
 sgc-obaraoffice.jp 3
 sharesolo.com 1
-shigin-fan.net 1
 shiratamaotama.com 1
-shoppingrecipe.com 1
 shouldeyeshop.com 32
 sidehustleincomestrategies.com 1
 skaana.org 2
@@ -385,7 +365,6 @@ stacyroynutrition.com 32
 staging-website.coschedule.com 32
 stayclose.co.jp 1
 stillbeingmolly.com 107
-stringkingsmusic.com 1
 sugarsnippets.com 96
 sukoka.com 3
 sunnyboota.com 1
@@ -406,7 +385,6 @@ theamericanculture.org 1
 thebeerjunkies.com 99
 thecaffeinatedmomclub.com 3
 thedancingsoul.com 1
-thediaryofacakemaker.com 1
 thefamilywithoutborders.com 1
 theflexiblechef.com 3
 thegamechanger.network 12

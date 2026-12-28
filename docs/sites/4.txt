@@ -4,7 +4,6 @@
 2ch.su 16
 abnormallyparanormal.blogspot.com 19
 abundancehighway.com 2
-acnnewswire.blogspot.com 1
 affutexpress.com 3
 afsanapress.uk 512
 agilisters.org 2
@@ -47,7 +46,6 @@ bestsoccergearinfo.com 1
 biancajagoe.com 16
 bikeshaven.com 1
 bitstory.it 1
-blackpaperpublishing.com 1
 blinkstarmedia.com 33
 blog-non-standard.blogspot.com 1
 blog.eveearley.com 18
@@ -58,17 +56,14 @@ blog.s-elever-par-l-art.com 3
 blog.shoghlonline.com 32
 blog.thorsten-schneider.org 3
 blog.voina.org 3
-blogpyramid.com 1
 blushingladies.naughtyblog.net 2
 bon-appetit-jp.com 1
 booksdreamer.blogspot.com 1
 bousai-note.com 3
-briancwatkins.com 1
 bronkalla.com 3
 brucecordell.blogspot.com 3
 c2ccruises.blogspot.com 5
 calebparke.com 35
-canadianaconnection.com 1
 carolinafunctionalnutrition.com 64
 carolynbrady.com 2
 casandrakrammer.de 3
@@ -76,7 +71,6 @@ champagneandshade.com 32
 charactersignatures.com 3
 charmcitypt.com 32
 chesapeake-bay.org 3
-chiangmai-life.net 1
 chn-bikes.com 1
 chrisformant.com 8
 christian-raetsch.de 3
@@ -89,8 +83,6 @@ city-rausch.de 128
 clasec.sono-sys.net 3
 climbingtalshill.com 32
 cock.fp2se.com 3
-coffeeimpresso.com 1
-communityclinic.librarika.com 1
 cosplaytimes.jp 1
 covertrip.com 32
 crestwoodhattiesburg.com 1
@@ -99,10 +91,9 @@ crowheartcreative.com 8
 cruusoo-kreuzfahrten.ch 128
 crystalviden.com 96
 dafuku.com 3
-dailyproperties.com 3
+dailyproperties.com 2
 dalemariebryan.com 16
 danshariplus.com 3
-dateme2.com 1
 debramonroe.net 8
 decoracionbodas.net 2
 designleaves.com 3
@@ -127,12 +118,11 @@ elec-stock.com 1
 elespejodelaentrada.blogspot.com 1
 elisazied.com 8
 elliotbrooksnovels.com 16
-emigrateworld.com 5
+emigrateworld.com 4
 emilybryan.blogspot.com 24
 englishwand.net 1
 enjoyyourself112.com 1
 enlightenthislife.com 2
-epicwatchreview.com 1
 evangelionbr.com 1
 expertworldtravel.com 35
 familyandkidsga.com 3
@@ -147,14 +137,13 @@ fleastand.com 32
 flightparent.com 2
 floridadaily.com 1
 flushingfriends.org 8
-foodsharkmarfa.com 33
+foodsharkmarfa.com 32
 forum.doctissimo.fr 1
 franklincoveyla.com 8
 freshouttatime.com 35
 friedrichroda-regional.de 3
 fruitofherhands.com 1
 fukugyo-etcetera.com 2
-fullofplants.com 1
 futuraindonesia.org 1
 futurestartup.com 2
 gamelovebirds-minatomo.link 3
@@ -189,7 +178,7 @@ huyunosonata.com 1
 hypertomoness.com 1
 iloveugly.com 16
 implasticfree.com 35
-indiegamebundles.com 65
+indiegamebundles.com 64
 indonesian.dalangpublishing.com 8
 indoor-freedomlife.com 3
 innertoxicrelief.com 3
@@ -233,7 +222,6 @@ kronberg-im-taunus-regional.de 1
 kumao-blog.com 3
 kurihara-keita.com 1
 kusonete.net 1
-lachambredessecrets.com 1
 landp.jp 1
 largadoemguarapari.com.br 4
 lastminutechristmas.com 132
@@ -295,7 +283,6 @@ nekonoku-pun.com 3
 newstimes.jp 3
 nfidiet.co.uk 1
 nhsofarizona.com 3
-nikutuku.com 1
 ninjaplayfitness.com 32
 noemiescribano.com 1
 nostalgichitsong.com 1
@@ -307,7 +294,6 @@ onlinepaidlook.com 1
 orbspins.com 1
 ourlifeinacaravan.blogspot.com 3
 outsideboogie.com 3
-parosparadise.blogspot.com 1
 pascalesthoughts.blogspot.com 1
 patrickstomlinson.com 8
 paula-wagner.com 8
@@ -320,7 +306,6 @@ photolocationsguide.com 1
 picturelockshow.com 1
 pinkypromiseaccs.com 2
 pixevent.fr 1
-playsmarthome.com 1
 pnwnature.blogspot.com 3
 polaris-factory.jp 2
 portugal-linha.pt 1
@@ -400,8 +385,7 @@ swimfolk.com 3
 teaincoffeecups.com 3
 tech-magazin.de 1
 tech.absolutefusion.my 64
-techgadgeteer.com 97
-techvicity.com 1
+techgadgeteer.com 96
 tedsrvpark.com 32
 tegamini.it 1
 telestadesign.com 2
@@ -415,7 +399,7 @@ thefivefoottraveler.com 32
 theflourish.co 1
 thenumberswhisperer.com 3
 thepathtonibbana.com 16
-therituals.co 33
+therituals.co 32
 theteachingtexan.com 3
 thewoodfashion.com 3
 thisthatother.co.uk 1
@@ -430,7 +414,6 @@ trading-to-win.com 3
 train-littlelibrary.com 1
 trainx.de 3
 treatmentinprogress.com 1
-treatstock.com 1
 tredynasdays.co.uk 16
 trevaligie.com 1
 tryhomefitness.com 3
@@ -461,7 +444,6 @@ whiteboardworkshop.blogspot.com 1
 wholebodyrevolution.com 1
 wildernessplots.com 8
 wildradar.com 3
-winningfitnessgoals.com 1
 wired4business.co.uk 32
 wiseguysmoving.com 3
 witchslife.com 3
@@ -475,6 +457,4 @@ xn--v8jf7i4ba8d1b.com 1
 xn--vital-glcklich-nsb.de 3
 yoshimaru-life.com 3
 yourdailydish.com 2
-yukix.hatenablog.jp 1
-znlive.com 1
 zumasi.blog 1

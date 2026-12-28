@@ -40,7 +40,6 @@ autv.org 3
 backview.eu 2
 bansidhesenterprises.com 2
 beckywade.com 8
-bhyg.librarika.com 1
 billiard-lab.com 1
 biosourcelabs.postaffiliatepro.com 2
 bit.ly 1021
@@ -61,7 +60,7 @@ bogenschiessenwien.at 3
 bogoss.com 1
 boulderskillsfoundation.org 32
 brighthubeducation.com 4
-brophisticate.com 33
+brophisticate.com 32
 cameleondeslangues.be 3
 capeusa.org 8
 carnitiviaggi.it 1
@@ -114,7 +113,6 @@ djwebdesigner.com 32
 dmipartners.com 32
 doctorjeal.com 3
 dor.pops.obunko.com 1
-dotnet.freetechsecrets.com 1
 drvishaalbhat.com 1
 dvp.iqyeohan.mitarashidango.com 1
 e-doctor.seesaa.net 1
@@ -124,12 +122,10 @@ eightdeuce.com 2
 electricalengineeringinfo.com 3
 electronzap.com 1
 elevatedaestheticsspa.com 3
-ellocutorio.com 1
 ellrich-regional.de 1
 emeliestravels.com 128
 engawayoga.com 3
 entermn.com 8
-ericbrooks.com 1
 erinnphillips.com 64
 eu.nubia.com 32
 eulathesquarecat.blogspot.com 8
@@ -145,7 +141,6 @@ factforever.com 3
 falandosaude.com 1
 familien-blickpunkt.de 130
 famillebarcelone.com 1
-fashfactor.net 1
 fatgirlreading.com 8
 fatherhood.org 2
 filmtrooper.com 35
@@ -164,7 +159,7 @@ funinkatu.com 1
 funtensity.com 64
 gamopat.com 3
 gbrnr.com 3
-geekycostumeideas.com 3
+geekycostumeideas.com 2
 gentrythomas.com 32
 glcl.co.jp 3
 gleeclub-kagawa.jp 3
@@ -214,7 +209,6 @@ internetmarketingiq.com 32
 inupochi.com 1
 issgesund.de 1
 it-toranoana.com 3
-jameswasem.com 1
 javierruescas.blogspot.com 16
 je-teste.com 3
 jeffreyveffer.com 2
@@ -264,7 +258,7 @@ life-table.com 1
 liftoff.tokyo 3
 link.mbh.at 1
 littlestoriesstudio.com.au 16
-livinginashoebox.com 65
+livinginashoebox.com 64
 ljaero.com 96
 longevitylive.com 131
 lostandfoundministries.org 1
@@ -276,16 +270,13 @@ machikadolog.net 2
 maestrack.com 32
 maestrobebe.com 3
 maisonchicdubai.com 96
-makecashwithapps.net 1
 malpacaccia.com 1
 maniac-hongkong.com 162
 marilynwoodswriter.com 8
 martyafterdark.com 8
-masheu.co.il 1
 massimilianocitta.it 1
 matemagi.com 16
 mattlapaglia.com 1
-mcnprofessional.com 1
 meetsmore.com 3
 meetsobsession.com 256
 megaleaper.com 32
@@ -321,7 +312,6 @@ mytwocentsediting.com 8
 myvegasmommy.net 35
 mzl.hyban.jougennotuki.com 1
 nadiacoppola.com 1
-namebrandmattresses.com 1
 nana7chan.com 3
 nancysdailydish.blogspot.com 1
 narm.org 2
@@ -347,7 +337,7 @@ onlinementalhealthreviews.com 32
 operafresh.blogspot.com 1
 orbilook.com 1
 orera-savepoint.com 3
-organicallyblissful.com 33
+organicallyblissful.com 32
 organiziran.si 16
 orunakeblog.com 3
 othercinema.com 4
@@ -357,7 +347,7 @@ out-the-box.fr 3
 p-compass.com 3
 pachimaga.com 1
 pages.cs.wisc.edu 2
-pamelagroppe.com 99
+pamelagroppe.com 98
 parentingboyspeacefully.com 8
 passwortbibel.de 128
 patio.work 3
@@ -366,9 +356,7 @@ pecron.com 32
 perks-gaishi.com 16
 peterblauner.com 8
 pfiffigste.blogspot.com 3
-pinkii-life-g3lakmini.blogspot.com 1
 pontchartrain.net 35
-popularfitness.com 1
 positivegrace.com 3
 pote10.com 3
 poweredbybirds.com 2
@@ -380,7 +368,6 @@ quickandeasywebbuilder.com 32
 rachelbrathen.com 64
 racheljoybaransi.com 2
 radicalcandor.com 8
-raf.omiinternational.org 1
 rahenyheritage.ie 16
 rangeshop24.weebly.com 32
 rantingsofareadingaddict.com 11
@@ -396,12 +383,10 @@ rewards.synced.io 2
 ritaglidiviaggio.it 1
 rivernetwork.org 8
 robmensching.com 2
-rosenheimer-schachverein.de 1
 ryoentame-game.xyz 1
 sa-cdlab.com 3
 sa10.dpdns.org 1
 sarahluann.com 8
-seanstoops.com 1
 selfxml.de 3
 sentakukamoku.com 2
 sfplan.jp 3
@@ -412,7 +397,7 @@ shimam5.cocolog-nifty.com 1
 shinjuku-keizai.com 1
 shoarai.com 1
 sidehustle.education 32
-sigonimacaroni.com 97
+sigonimacaroni.com 96
 simplyblue.jp 1
 sistemademantenimiento.com 1
 skmayhew.blogspot.com 16
@@ -477,10 +462,8 @@ torahcalc.com 2
 traditionalbritain.org 4
 travel-info-backpacker.com 3
 travelgravy.com 1
-trendsandproductreviews.com 1
 tropica.jp 3
 turus.net 128
-ultraiptvus.com 1
 umezz.com 1
 umiwakeseikou.com 2
 underthefreedomtree.com 1
@@ -512,8 +495,7 @@ wittlich-region.de 3
 wpradar.com 128
 writer.nakagawatairo.com 2
 writing-mylife.com 3
-wupe.com 1
-wweek.com 65
+wweek.com 64
 www2.itc.kansai-u.ac.jp 2
 xde.atuu.kimodameshi.com 1
 xn--68jq6k1a3xsa3e9dse1a7089l92raxj9fja449v.xyz 3

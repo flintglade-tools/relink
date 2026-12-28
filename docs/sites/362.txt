@@ -31,7 +31,6 @@ artofhappymoving.com 8
 asavoryfeast.com 7
 asianacircus.com 97
 assyrianvoice.net 1
-atelierlesherbesfolles.com 1
 atomicbearpress.com 3
 auditionballetok.info 2
 australianauthors.net.au 16
@@ -57,7 +56,7 @@ blog.anothercrew.com 1
 blog.carlynbeccia.com 1
 blog.djyasu.com 1
 blog.lucadiana.com 1
-blog.seatsforeveryone.com 97
+blog.seatsforeveryone.com 96
 bradford75.com 2
 brandonguyer.com 1
 breakdhack.com 3
@@ -81,7 +80,7 @@ claas2saas.com 32
 clcannon.net 2
 cocoa.fr 2
 cocoamix.jp 3
-coffeeonfleek.com 3
+coffeeonfleek.com 2
 confessionsofanover-workedmom.com 99
 copplaw.com 32
 corinneconsulting.com 8
@@ -117,7 +116,6 @@ dirkosada.de 7
 disasterproofyourfam.com 3
 dlz.co.il 64
 doitinparis.com 128
-dokearney.blogspot.com 1
 dominicanrepublicindex.com 1
 downtowndallasnews.com 32
 drauger.tolkien.ru 1
@@ -152,7 +150,6 @@ fabianafondevila.com 16
 faithalone.org 2
 fanaticosdelbit.com 1
 faruzeru.com 1
-finbold.com 1
 firstonlineprofits.com 32
 fitmomjourney.com 35
 flogthebunny.co.uk 3
@@ -190,7 +187,7 @@ haohaotaiwan.com 1
 haolymachine.com 64
 hautekippy.com 1
 heartwired.co 1
-hellohappy.net 97
+hellohappy.net 96
 henryturner.com 8
 hikeforpurpose.com 33
 hitech-us.com 3
@@ -200,14 +197,11 @@ homepoditalia.it 1
 homeschoolforms.com 2
 honya1167.site 2
 hoshi-tori.com 3
-hotairfrying.com 3
+hotairfrying.com 2
 hotokenewbrunswick.com 99
-hotravels.com 1
-hpo.hatenablog.com 1
 hrocks6969.xyz 2
 huisvlijt.com 144
 hungryforgoodies.com 1
-hymnslab.com 1
 i-fioretti.com 1
 i-plan.bz 3
 i2ivision.com 32
@@ -318,7 +312,7 @@ ourcouponchronicles.blogspot.com 33
 ourhomeschooljourney1.com 3
 outdoorrealityshows.com 2
 outstandingcreator.com 1
-overthebigmoon.com 99
+overthebigmoon.com 98
 owao.net 3
 oyajiman.net 3
 p.dwdw.net 3
@@ -330,7 +324,6 @@ petergeorgescu.com 8
 physicaltherapyproductreviews.com 3
 pittwateronlinenews.com 24
 pleasantvalleypotato.com 1
-pokertablescanada.com 1
 powerofanxiety.com 2
 pradhanblog.com 32
 programme66.com 3
@@ -338,7 +331,6 @@ pscs.org 3
 psicomusica.it 1
 puzzlescore.com 98
 raechelmyers.blogspot.com 2
-rattengift-kaufen.info 1
 raumfahrtbuecher.de 2
 readerscozycorner.blogspot.com 16
 rebeccalately.com 120
@@ -368,7 +360,6 @@ saving-thrift.com 2
 scannerfrequencies.com 3
 sciencecafekoza.hatenablog.jp 3
 scnforyou.com 3
-seenetworth.com 1
 seglerinfo.de 1
 sexysobriety.com.au 8
 shannonhunt.com 2
@@ -376,10 +367,8 @@ shelbyfamilyfun.net 1
 shinn08.com 3
 shopping.ortoegiardino.it 3
 shouehara.net 1
-si1230.com 1
 silvercitymainstreet.com 8
 simplyalexjean.com 32
-slimefun-guide.com 1
 small4style.com 256
 smithhonig.com 35
 socaarmy.nyc 1
@@ -454,14 +443,13 @@ vegefulpocket.com 3
 vegginoutandabout.com 43
 video-hilfe.de 3
 vidzhome.com 1
-vintagepaintandmore.com 3
+vintagepaintandmore.com 2
 vivaxsolutions.com 3
 voipmonitor.net 33
 voyage-sejour-vol-martinique.com 3
 wakingthesleepinggiant.com 8
 water-scribe.com 3
 wciwear.com 33
-weatherwidget.activeuser.co 1
 weddingring.wmjp.net 3
 wedsites.com 96
 welconnect.net 1
@@ -469,7 +457,6 @@ weldersmanual.com 3
 wesmontgomery.de 2
 whatswithjeff.com 98
 williamroy.fr 3
-williamshatner.com 1
 windmusicmania.club 3
 wirelessnoise.com 288
 wmpaulyoung.com 12
@@ -479,4 +466,3 @@ xn--n8jtc0b1g815qjrki7fj8nrmn5l6e.com 1
 xn--qevqlv5z86d.net 3
 yozemi.jp 1
 yuunon.com 3
-zamzuu.neocities.org 1

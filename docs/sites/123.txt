@@ -1,5 +1,4 @@
 10pickup.com 3
-12stepnationalmeetings.com 1
 2012survivalaid.com 64
 314th.org 2
 4goodhealth.com 3
@@ -8,7 +7,7 @@ absoluteunderground.tv 2
 accessniagara.com 2
 acnr.co.uk 16
 adamerace.com 8
-adventuredaily.com 65
+adventuredaily.com 64
 aedigi.com 32
 afitnurse.com 2
 aiselatravel.com 3
@@ -34,7 +33,6 @@ aonami.aonami-akaushi.net 1
 aoseed.com 32
 appflieger.de 2
 ashevillefm.org 8
-ashwaubenonnews.newztream.com 1
 asrlife.ca 16
 asun86.com 3
 atozenlife.com 99
@@ -64,7 +62,6 @@ bethscoupondeals.blogspot.com 32
 betterthandreams.com 531
 bhupalsapkota.com 2
 birdbathsforsale.com 3
-birrificiodelsannio.it 1
 blackandburn.com 32
 blackholly.com 24
 blacknerdscreate.com 8
@@ -116,14 +113,13 @@ craftyc0rn3r.blogspot.com 2
 crazychina.jp 1
 creativindie.com 32
 creditcardpointers.com 64
-creditcoco.com 1
 crunchylikeamother.com 32
 cryptozoo-oscity.blogspot.com 2
 cubaamor.org 2
 cuisineorientale.com 4
 curlytea.com 1
 cutiewing.net 3
-da.k9mask.com 3
+da.k9mask.com 2
 darkveins.com 1
 darshanaavila.com 8
 dartgoals.com 1
@@ -157,9 +153,7 @@ emilycraigwriter.com 24
 en.hekireki.net 3
 entershikari.com 16
 es.mjgivingtree.com 32
-exposureguide.com 1
 extremethedojo.com 1
-faileddemocrats.com 1
 famousobama.blogspot.com 2
 farwestchina.com 1
 fermodes.de 2
@@ -170,9 +164,7 @@ firealarmsonline.com 3
 firearmsradio.tv 1
 firstthings.com 6
 fit-discovery.info 8
-foodphotographyblog.com 1
 fossibot.com 32
-foundationsforscientificinvesting.com 1
 fp-money-no-tsubo.com 3
 fpmagazine.eu 1
 fr.3dilla.com 1
@@ -212,7 +204,7 @@ hauloffame.co 3
 hausbauforum.org 1
 hayashikejinan.com 1
 healyourchurchwebsite.com 32
-helpfulhorsehints.com 3
+helpfulhorsehints.com 2
 henrychancellor.com 2
 herplate.com 32
 hitchclamp.com 1
@@ -221,7 +213,6 @@ hoaxbuster.com 32
 hobby-ws.com 3
 holdoncafe.cn 1
 holiday-portal24.de 128
-homeloverschoice.net 1
 hormonespecialist.net 32
 howtobecomeacatladywithoutthecats.blogspot.com 1
 howtogrowyourownmarijuana.com 32
@@ -230,7 +221,6 @@ hustletofinancialfreedom.com 2
 hutariblog.com 3
 icxm.net 2
 ideavisionaction.com 2
-ideiasdafia.pt 1
 impactdisc.net 1
 inflatablesupauthority.com 32
 international-entrepreneurship.teachable.com 1
@@ -246,7 +236,6 @@ jenniferannshore.com 24
 jessisanfilippo.com 32
 joepulizzi.com 8
 josephrein.com 8
-just-gamers.fr 1
 justlink.org 32
 justthebathroom.com 3
 kaileipewbooks.com 8
@@ -259,7 +248,7 @@ katiekuperman.com 16
 keen-teens.de 3
 kennethjohnson.us 1
 kera-3.com 3
-kidsdiscovernature.com 3
+kidsdiscovernature.com 2
 kinkadesign.bluefieldnet.com 3
 kittycrochettwo.blogspot.com 8
 kotterinc.com 8
@@ -295,9 +284,7 @@ marinadehaan.com 16
 mariongracepublishing.com 3
 marisaporges.com 8
 marladeen.com 3
-matthewgerstman.ghost.io 1
 mauryasimon.com 8
-meeqvse.librarika.com 1
 meganontheradio.com 1
 meghanandmattb.com 96
 mein-bugaboo.de 128
@@ -326,7 +313,6 @@ nasimeyablog.com 2
 naturalknit-ecru.com 1
 negerimusik.com 1
 neograss.co.uk 2
-neustadt-leben.de 1
 neverbakeinblack.blogspot.com 4
 new.hollywoodgothique.com 7
 newportartmuseum.org 8
@@ -351,7 +337,6 @@ organizingla.com 2
 orolo.com 1
 osotocamp.com 1
 ouchiservice.com 1
-paleodiettips.net 1
 pamelaannbooks.com 1
 paper-cloth.com 32
 parentingpage.com 1
@@ -361,16 +346,13 @@ philayres.com 1
 phoenixfans.de 2
 pinkcypress.com 9
 plainsborolibrary.org 8
-planevents.ca 1
 plantasartificiales.vip 1
 playgroupwa.com.au 2
-podcastrigs.com 1
 popandmore.work 1
-pouted.com 33
+pouted.com 32
 powerofchange.org 2
 procesosysistemas.es 1
 puntodiriferimento.webnode.it 3
-quadratactics.com 1
 rachaeluwadaclifford.com 8
 raisingkinley.com 2
 randallhartman.com 2
@@ -382,7 +364,7 @@ recipeatlas.net 1
 recolog.jp-unite.com 2
 redac-expert.fr 2
 redfermentedgrapes.com 3
-reinventingrobin.com 35
+reinventingrobin.com 34
 reiseziel-kompass.de 2
 remappingdebate.org 8
 retirefabulously.com 1
@@ -400,7 +382,6 @@ sanskritbooks.com 2
 santsys.com 2
 sarahicksmalone.com 36
 schilder-flensburg.de 1
-scude.hatenablog.com 1
 secretfunspot.blogspot.com 1
 selbitz-regional.de 1
 sergeyyoung.com 16
@@ -441,7 +422,6 @@ tetsumon-sora.com 1
 teublitz-regional.de 1
 thaicityfarm.com 16
 the-trinity.net 1
-theantitrustattorney.com 1
 thebureauchiefs.com 11
 theclevelandbucketlist.com 32
 thecottagewife.com 3
@@ -466,7 +446,6 @@ tiendachollos.com 2
 timoevaniglia.com 32
 tiposhormigas.com 1
 tjklunebooks.com 8
-tomasz.myapple.pl 1
 topbest10reviews.com 1
 totalhiker.com 3
 tottori-sakyu.net 1
@@ -488,19 +467,16 @@ urban-cafeteria.com 1
 utunomiyazoo-daidougei.com 1
 vapouround.com 32
 vetiveroakland.com 64
-vipfaq.com 1
 virality.life 1
 viralking.com 1
-vivandtimhome.com 1
 vivaperipheria.de 3
 waitingroomrevolution.com 8
-warfare.6te.net 1
 wayfinderali.com 35
 wbtrends.com 32
 wcc.pops.obunko.com 1
 webmarketingidea.com 2
 webnauta.it 16
-wheatbythewayside.com 65
+wheatbythewayside.com 64
 wirtschaft.dergloeckel.eu 2
 woodball.jp 1
 woodbat3.com 1
@@ -511,12 +487,11 @@ xn--ntexpert-0za.se 32
 xn--r9jfb9671asuv520a3vjhx6c.com 3
 yafutaminc.com 1
 yamatoweblog.com 1
-yanktanks.co.uk 3
+yanktanks.co.uk 2
 yasai.dev 3
 ylovephoto.com 3
 yockow.jp 1
 yotsuba.online 1
-youthfulhome.com 1
 ys-bodyblog.com 2
 yukosonlineincometips.com 33
 yurumini-biyori.com 3

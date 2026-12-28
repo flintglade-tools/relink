@@ -15,12 +15,10 @@ advancedaquariumconcepts.com 1
 affinitychurch.org 3
 algunasrecetasyalgunostips.blogspot.com 1
 ali-rosen.com 8
-allfreebiesforyou.com 1
 alltheworldtravel.blogspot.com 7
 alohako-life.com 1
 alwtog.com 3
-americandashboard.com 1
-ameridisability.com 65
+ameridisability.com 64
 amirahkassem.com 8
 amyelilly.com 1
 andreapfeifferbooks.com 8
@@ -93,7 +91,6 @@ cuisine-et-molecule.fr 1
 cycleforward.org 8
 dancingtheglobe.at 2
 deanandmindygotochurch.blogspot.com 1
-decathome.com 1
 deideeplearning.com 3
 demandprediction.github.io 16
 des-poules-dans-mon-jardin.com 3
@@ -106,7 +103,7 @@ digital-dxer.com 1
 diy-eco.com 2
 dog-world.maremmano.com 1
 drain-it.co.za 32
-droold.com 33
+droold.com 32
 dubaimalls.blogspot.com 256
 duni-cheri.de 2
 dwagrosze.com 16
@@ -170,9 +167,7 @@ hisa-magazine.net 3
 histoire-du-polar.com 1
 historiamilitaris.org 6
 hitparades.fr 128
-hobbygraderc.com 1
 hollyrossi.com 8
-homebrew.asklatisha.com 1
 honwakalife.info 3
 horoscope.com 34
 horrifichistory.com 7
@@ -204,9 +199,7 @@ jenniferlarmentroutfse.blogspot.com 16
 jeroensangers.com 4
 jewcy.com 8
 jillneimark.com 8
-joeldare.com 1
 joelkallman.blogspot.com 3
-jonetsukokuto.jp 1
 josecolorado.com 1
 journey-through-grief.com 35
 joyfulbraveawesome.com 64
@@ -232,7 +225,7 @@ latoyalove.com 3
 lavocedellaquila.com 2
 le-train-miniature.fr 3
 learn-to-draw-right.com 16
-learnlatinamericanspanish.com 33
+learnlatinamericanspanish.com 32
 leenarts.net 2
 letsreimagine.org 8
 levenswandel.be 32
@@ -312,9 +305,7 @@ pigmentcraftco.com 32
 plamodelife.com 1
 planet-nomad.com 1
 planet-roxette.com 6
-powertoolsgeek.com 1
 prep.ivyglobal.com 1
-prettywebz.com 1
 prittytimes.com 1
 productosalicantinos.com 1
 profoundlypurple.com 32
@@ -326,7 +317,6 @@ reciprocatingsawreviews.com 3
 redistributionrecession.blogspot.com 8
 relishments.com 35
 rental-space.enjoybusiness.xyz 1
-resourcefuldesigner.com 1
 reynameinhardtphotography.com 96
 rituals-fuengirola.es 1
 roadslesstraveled.us 35
@@ -350,7 +340,6 @@ scienceblog.com 2
 sciences-faits-histoires.com 3
 sciencespo.blogintelligence.fr 3
 scotthahn.com 1
-scottserafin.co 1
 scrapbook.creativebusybee.com 291
 screwtheaverage.com 35
 sebastianoarmelibattana.com 3
@@ -358,7 +347,6 @@ sedonabizmag.com 35
 shareorlando.com 32
 shigerusblog.com 3
 shirtpocket.com 1
-shop.avidog.com 1
 shougaiotaku.com 3
 sidebarsaturdays.com 8
 simplehappykitchen.com 16
@@ -393,7 +381,6 @@ tachitto.com 1
 takeblog.org 1
 takumi.bz 3
 tanayashiki.com 3
-teachfamilies.org 1
 templateparablogspot.com 128
 terrassenstrahler.waermelampen.com 6
 territorioandroid.com 1
@@ -401,7 +388,6 @@ teruo3.com 3
 thanhs.com.vn 1
 theartemist.com 16
 theatlantisgrail.com 16
-thebeachmuse.com 1
 thebiohackerbabes.com 32
 theblondeabroad.com 32
 thebutchdickcollection.com 512
@@ -414,7 +400,6 @@ theshavingedge.com 3
 thesimplyorganizedteacher.com 99
 thesmartmission.com 8
 thestilettogang.blogspot.com 8
-thisblessedlife.net 1
 thriftyandchic.com 35
 thriftycraftmama.blogspot.com 1
 tizzielizzie.blogspot.com 2
@@ -448,7 +433,6 @@ web.bridge-net.jp 3
 weiterbildung-coach.de 3
 weltbevoelkerung.info 1
 west-civ.com 1
-wheelchairsagainstguns.org 1
 whereiszemoola.blogspot.com 1
 whitecrosslibrary.com 4
 wildlifegarden.jp 1
@@ -468,4 +452,3 @@ youngbrokers.net 3
 yucari.co.jp 2
 yucco.jp 3
 yujinagaya.com 3
-yuuki.design 1

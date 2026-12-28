@@ -41,8 +41,6 @@ bekkelund.net 2
 belleitaly.com 35
 benzmodz.com 1
 bestbiblecommentaries.com 3
-beststyleculture.com 1
-bestwatchadvice.com 1
 betterworld.info 20
 bhavak.in 1
 billposer.org 2
@@ -110,7 +108,6 @@ creators-accelerator.com 32
 creepyla.com 33
 crowfae.com 8
 cul.shox.media 32
-curlscan.com 1
 cutehuur.com 17
 dailyartfixx.com 35
 danjarianimanga.com 1
@@ -127,7 +124,6 @@ drleighwagner.com 1
 drunkcyclist.com 4
 dunhamproducts.com 512
 e-arriver.com 1
-easycheesyvegetarian.com 1
 eclectichomelife.blogspot.com 1
 economie-denergie.wikibis.com 1
 ehrenfriedersdorf-regional.de 1
@@ -159,7 +155,6 @@ florepower.com 3
 fmep.org 16
 focusleon.es 2
 fountainsofhome.blogspot.com 3
-frankrobinson.co.uk 1
 fromzero2wealth.com 32
 fubo.tv 2
 fujiyuri.com 3
@@ -187,7 +182,6 @@ handycookbook.com 3
 harold-williams.com 3
 hcm.sungraffix.net 2
 headphonereviewsguide.com 1
-healthtipsfor2022.com 1
 heartcomms.com.au 32
 heythatsmysong.com 8
 hifu-labo.com 1
@@ -208,7 +202,7 @@ importcube.fr 1
 inaiharuka.com 1
 influenceurs.net 4
 informationtransfereconomics.blogspot.com 3
-inherited-values.com 99
+inherited-values.com 98
 inside-graz.at 1
 intellisoft.com.sg 4
 interfaithveganalliance.org 2
@@ -253,7 +247,7 @@ lacosanostra-kartenspiel.de 2
 lalasreisen.de 128
 lauralexx.co.uk 512
 le-curcuma.eu 4
-leluandbobo.com 99
+leluandbobo.com 98
 lifewithacapitall.com 8
 linseylanier.com 1
 liquidcaffeine.com 32
@@ -261,9 +255,8 @@ littlesloveandsunshine.com 2
 livingthecollegelife.com 3
 lm.wm123.net 32
 lmbpn.com 2
-locomotivesuk.alltheinterweb.co.uk 1
 loomered.com 64
-loveandspecs.com 3
+loveandspecs.com 2
 lowbro-sports.com 64
 luckybag-selection.xyz 2
 lucylean.com 3
@@ -334,7 +327,7 @@ nurse-chiebukuro.com 1
 ofbatteranddough.com 32
 okachinmedia.com 1
 okataduke-happy.info 1
-oldpocketknives.com 65
+oldpocketknives.com 64
 oldschoolreview.com 2
 onomatopee.red 1
 orenolife.com 1
@@ -348,10 +341,8 @@ paymykidstuition.com 1
 pbbmedia.org 16
 perfectgardenhose.com 2
 personaltracker.nutrihand.com 2
-pickeroflocks.com 1
 pinnedupink.com 1
 pokibom.com 16
-politica.think.bm 1
 positivelysplendid.com 67
 positivelywoof.com 9
 pr.wte.jp 32
@@ -385,7 +376,6 @@ s-ringo.net 3
 s-watanabe.work 1
 sarahcelebrates.com 33
 sarahjeanmelito.com 1
-savvynaturalista.com 1
 savvynursewriter.com 32
 schleth.com 2
 searchfind24.it.gg 32
@@ -394,7 +384,6 @@ sennohana0121.com 3
 sewcutepatterns.com 32
 shaherazadshelves.com 16
 shar.lt 3
-simplegardenkitchen.com 1
 simplehomeblessings.com 35
 site.occasioneora.com 128
 slipcoveramerica.com 96
@@ -412,7 +401,7 @@ strategische-wettbewerbsbeobachtung.com 32
 study-kz.net 3
 studyimedia.co.uk 3
 suitcaseandamap.com 1
-sunglassesid.com 33
+sunglassesid.com 32
 sunrise033.com 1
 susanbishopcrispell.com 24
 swc-forum.walkingclub.org.uk 1
@@ -436,8 +425,7 @@ tellmetour.com 64
 teranoko.website 3
 tetoteto.info 1
 the-new-dispensation---tnd.com 32
-the1870.com 1
-thealwayzfashionablylate.com 33
+thealwayzfashionablylate.com 32
 thebooksmugglers.com 283
 thecostaricanews.com 1
 thecraftchop.com 99
@@ -459,7 +447,6 @@ thinkaboutsuchthings.com 35
 thisismygarden.com 3
 thomaste.com 1
 thx-design.net 3
-tikkido.com 1
 tips4you.in 1
 tobinmichael.com 1
 totaltherapysolutions.com 3
@@ -470,14 +457,11 @@ traversejourneys.com 64
 triffdiewelt.de 3
 trilltrombone.com 1
 tucomplicedeamor.com 1
-turftamerslawn.com 1
 twilightersdream.com 8
 twodragons.co.uk 4
 universityfox.com 32
 unstoppablerobotninja.com 4
-updevelopment.org 1
 viajabaja.com 1
-vijebhatia.in 1
 vinnyohare.com 35
 visionfactory.org 32
 voelkerrecht.eu 1
@@ -497,7 +481,6 @@ wingsofprophecy.blogspot.com 3
 worldofbasketball.org 32
 wowloretldr.com 3
 writtled.blogspot.com 1
-wsv-asbach.de 1
 xn--pckc4fxfwbyc2046bd0h9xfr03m.net 1
 xneo.jp 1
 y-pon2.com 1
@@ -505,7 +488,6 @@ yabai-design.com 34
 yds.ideb.nukenin.jp 1
 yogahealthandhealing.com 8
 yogaperbambininoto.com 1
-yogasinfronteras.com.ar 1
 yoi-art.seesaa.net 3
 yosoymami.com 35
 yoyutama.com 1

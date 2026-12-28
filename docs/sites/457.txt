@@ -32,7 +32,6 @@ ardent.jp 3
 artfreaks.com 1
 artsandbudgets.com 32
 artwithtoni.com 16
-ashlylocklin.com 1
 ashlynwrites.com 96
 ashvircreations.com 1
 aucoeurdunemaman.fr 3
@@ -55,7 +54,7 @@ biomasse-nutzung.de 6
 biwakoguide.com 3
 bizpenguin.com 16
 blacktowncaregroup.blogspot.com 16
-blinkfueer.de 3
+blinkfueer.de 2
 blog.az-tek.co.uk 2
 blog.be-dama.com 3
 blog.bounyuu.com 3
@@ -72,10 +71,8 @@ bloomingdaleneighborhood.blogspot.com 8
 bodeswell.com 3
 bonniemarcusleadership.com 12
 bonobono.info 1
-bouffier.jp 1
 bouger-la-vie.com 1
 brandedgirls.com 3
-breastfeedingpump.com 1
 breathofthebeast.blogspot.com 1
 brechthold.contempt-it.com 3
 brianweisfeld.com 8
@@ -94,17 +91,14 @@ ceme-jpeg.net 1
 cfscentral.com 7
 changmoh.com 16
 chastitylifestyle.club 1
-cheapguitarguide.com 1
 chiaraconsiglia.it 3
 chineselanguageguide.com 32
 choice-catalogue.50webs.com 4
 christopherhusberg.blogspot.com 11
-chypra.com 1
 cigarsecrets.com 3
 cobipedia.bloxxstar.de 1
 code.danyork.com 2
 concertinapress.blogspot.com 3
-consetta.com 1
 cosmeticaemfoco.com.br 1
 cpplover.blogspot.com 3
 creativephoto.in 1
@@ -113,7 +107,6 @@ culinarytravels.co.uk 2
 cupidlovecalculator.com 32
 cycle-tv.com 1
 da.promonix.com 32
-dailycoloradonews.com 1
 dailydotnettips.com 3
 dallyumemo.com 3
 damahapress.com 1
@@ -162,7 +155,6 @@ futbol-fun.tokyo 2
 gbcwarsaw.com 4
 genogenogeno.com 1
 gestionpasiva.com 2
-getbestelliptical.com 1
 getbetterwellness.com 98
 getreadytorock.com 1
 girlslife.com 8
@@ -174,14 +166,13 @@ growingupwithgirlpower.com 2
 guadagnorisparmiando.com 128
 hamiruno.com 3
 happy-bt.com 1
-happysimpleliving.com 1
 haralab.com 3
 haustiger.info 2
 hauteintexas.com 2
 health-livening.com 3
 healthy-eating-better-living.com 3
 hedgehogdryer.fi 32
-hellowonderful.co 51
+hellowonderful.co 50
 hensa40.cutegirl.jp 3
 hensai2016.com 1
 hetmoederbedrijf.com 128
@@ -216,7 +207,6 @@ johnthorndike.com 8
 jollyroast.com 3
 joshualandis.com 2
 kaeruen.com 2
-kevinfitzgerald.net 1
 kirari999.com 1
 kita-maria-regina.de 1
 kontovollmacht.de 131
@@ -259,7 +249,6 @@ marioeggers.de 3
 matanki.com 3
 matthewbogart.net 2
 mattika.com 2
-mbasahm.com 1
 mechanictoolsworld.com 2
 mensyell.com 1
 mgn.co.jp 3
@@ -267,12 +256,11 @@ michaelsjazzblog.com 1
 michelebergh.com 35
 michellejmorgan.com.au 16
 mindseeds-r.com 3
-ministry-of-links.com 1
 moderncultureoftomorrow.com 2
 modernstylemom.com 32
 moeiro.net 1
 momkidsbiz.com 1
-mommoneymap.com 35
+mommoneymap.com 34
 monobox.jp 3
 montemagno.com 1
 morinotokei3.com 1
@@ -307,7 +295,6 @@ orgasmiccrosstraining.com 32
 oslivros.com 3
 otfocus.com 1
 otklife.info 3
-ourdavidwintercottages.com 1
 outdoorninjas.com 3
 outdooronkel.com 2
 pagosasupply.co 96
@@ -324,7 +311,7 @@ peggypayne.com 8
 penneystoprada.com 16
 peoplesketching.com 3
 peterdaley.net 4
-pfguru.com 33
+pfguru.com 32
 phasetr.com 3
 phillips-kurve.de 2
 pi-tak.asia 1
@@ -340,8 +327,7 @@ precision-meubles.fr 1
 primalpioneer.com 33
 psychology-tools.com 2
 purewaterblog.com 35
-qaautomation.co.in 1
-quiltingdigest.com 99
+quiltingdigest.com 98
 rabattkod44.se 128
 rachaelquevargas.com 2
 radictionary.site 3
@@ -451,8 +437,6 @@ tupalabrabastaraparasanarme.blogspot.com 1
 tuyennhatvo.com 2
 u-plums.com 3
 ui-blog.com 3
-unblockmygutters.co.uk 1
-upexercise.com 1
 urlaubsdealer.com 128
 urlaubsreisen-check.de 3
 uselesscritics.com 2
@@ -475,7 +459,6 @@ welderreview.com 1
 wfsites.websitecreatorprotool.com 9
 whereisroadster.com 1
 wiredlifesolutions.com 1
-wobm.com 1
 wolleweb.de 1
 womenandcruising.com 3
 workingmommagic.com 32

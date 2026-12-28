@@ -2,7 +2,6 @@
 101coffeemachines.info 1
 1192-diary.com 3
 3upkobetujuku.com 1
-48by7news.com 1
 a-to-g-minicon.com 1
 abigailmarygreen.com 96
 academicfamilylaw.com 1
@@ -10,7 +9,6 @@ aegis4training.com 1
 afshigebibouroku.work 1
 akdenizli.de 3
 akwild.fr 3
-alanalight.com 1
 allsolutionsnetwork.com 1
 alwaysbcmom.com 3
 amyjdelightful.blogspot.com 2
@@ -44,9 +42,7 @@ bassoj3.blogspot.com 3
 bbqandbottles.com 1
 behancommunications.com 8
 belizeans.com 1
-bestceilingfans.net 1
 betsielawnbott.com 1
-bettertogether.jillsavage.org 1
 bibleandenglish.com 1
 bioethik-konvention.de 2
 bitonio.us 4
@@ -116,7 +112,6 @@ da.global-discount-codes.com 32
 dancingthroughlifeblog.com 7
 dancockerell.com 8
 darahorn.com 8
-dealsberg.com 1
 dekirumens.com 1
 depthpsychologyalliance.com 7
 designermoebel-outlet.de 1
@@ -127,14 +122,13 @@ diywoodworker.com 3
 diyzo.com 3
 dk.westradeholding.com 128
 dolloutfit.gooner14.com 3
-dominiquecheylise.com 1
 dontgivetheenemy.com 8
 doodlecraftblog.com 99
 drlenlopez.com 3
 drongeek.ru 67
 drug-addiction-support.org 3
 duper51.me 2
-dyzanaconsulting.com 33
+dyzanaconsulting.com 32
 ecoccasion.com 64
 egollusion.de 1
 eisbahn.jp 3
@@ -160,8 +154,6 @@ fitandfed.net 32
 fitnessatbusiness.de 2
 flin.pro 3
 followerbyfaith.com 32
-forensicscienceexpert.com 1
-forumosa-12829.kxcdn.com 1
 freeasia2011.org 1
 french4tots.co.uk 3
 fussballfanbuecher.de 128
@@ -181,7 +173,6 @@ haus-garten-ideen.com 32
 heardeverything.com 3
 hiija.net 3
 hikidashi.fantagraphica.com 1
-homeinbabylon.com 1
 housefulofnicholes.com 99
 huronpointacupuncture.com 32
 idobata1.com 1
@@ -212,7 +203,6 @@ jongorey.com 2
 journal.moon-cycle.net 3
 jrsnyderjr.com 1
 justlikesushi.com 128
-k-houmu-sensi2005.hatenablog.com 1
 kalika.com 32
 karenpokras.com 8
 karlaporter.com 2
@@ -220,7 +210,6 @@ karte24.net 128
 katehorrell.com 3
 kennstobbe.com 8
 kissingonthemouth.com 1
-kivaspirit.org 1
 klettersteig.de 128
 kniivila.net 16
 knitgrammer.com 99
@@ -229,7 +218,6 @@ kouenirai.net 1
 kreuzfahrtradio.de 128
 ksrwriter.blogspot.com 16
 ktcom.jp 1
-kubinashi.zombie.jp 1
 kuroninniku.up-mylife.net 3
 kz-invest.com 3
 lab.umizo.net 35
@@ -287,12 +275,10 @@ myonlinesojourn.blogspot.com 1
 nabe-outdoor2.com 3
 napasdailygrowl.com 3
 narelleatkins.com 27
-nattodad.com 1
 naturechaussures.com 1
 nbsdc.co.uk 1
 network.oreda.net 1
 networkadvocates.org 8
-news-nav.com 1
 newyork-italian-food-wine-guy.com 7
 ngomyanmar.com 1
 nicis-shop.de 1
@@ -324,7 +310,6 @@ paulmarktag.com 2
 pcnetmiami.com 1
 pcprofi.com 1
 peled-arch.com 16
-perfectwithpilates.com 1
 perlboot-verlag.de 2
 perswipe.com 1
 petraalexandra.ca 96
@@ -340,14 +325,12 @@ psicologiagay.com 1
 puretwostrokespirit.com 1
 qrpblog.com 2
 queridoblog.com 2
-quickfever.com 1
 r-bender.de 2
 radiotoday.uk 3
 raikumakoto.com 1
 rain-tree.com 2
 raterrell.com 3
 rebeccacliogould.com 3
-recommended.gifts 1
 recoverdata-tool.blogspot.com 1
 red27creative.com 32
 reinventingpinkfloyd.com 1
@@ -378,12 +361,11 @@ skillsconverged.com 3
 sokkonews.info 3
 soullove.com 2
 soundsightheadphones.com 3
-sportivecyclist.com 3
+sportivecyclist.com 2
 sportsthenandnow.com 36
-staging.mindjoggle.com 1
 startupcolorado.org 8
 statorec.com 1
-stringandstory.com 97
+stringandstory.com 96
 stringerssociety.com 32
 studio29blog.com 96
 stylishparadox.com 32
@@ -408,7 +390,6 @@ thebookshop.pl 16
 thegradstudentway.com 4
 thegreat80s.com 32
 thegrinningdog.com 32
-thehorrorclub.blogspot.com 1
 theilluminerdy.com 3
 themoldhound.com 3
 themself.org 3
@@ -427,7 +408,6 @@ tomdavenport.com 8
 toodalookatie.com 34
 travelshepherd.com 3
 trickedoutshowkase.com 32
-triplebarcoffee.com 1
 tsukinamiya.com 3
 ttpm.com 32
 tuisnider.com 3
@@ -440,7 +420,6 @@ uttarpedia.com 1
 vanvanlife326.com 1
 vayafail.com 35
 veroniquechemla.info 16
-vhan.net 1
 vikinsa.com 3
 vintagestars.com 3
 virginiabeachlovebird.com 32
@@ -448,7 +427,7 @@ vitorec.co.jp 2
 viztadaily.com 3
 voguehaus.com 160
 wakkake.com 3
-watchherthrive.co 3
+watchherthrive.co 2
 watchwpsn.com 64
 westbocanews.com 3
 westridge.org 8
@@ -457,16 +436,13 @@ wiredforyouth.com 3
 wisesmallbusiness.com 33
 wjproducts.seesaa.net 3
 wohnen-kueche-bad.de 3
-www2.lunapic.com 1
 xn--wifi-to4c4jf0d.tokyo 2
 yamajyo.info 3
 yokohamamalog.com 3
-youngstrokers.de 1
 yourhealthandtechfriend.org 35
 youthfootballonline.com 3
 yucca.de 128
 yumemap.info 3
 yummy-castella.com 1
-z1073.com 1
 zenvc.org 18
 zoomdigital.com.br 1

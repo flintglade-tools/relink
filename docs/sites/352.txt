@@ -34,7 +34,7 @@ approachanxiety.com 2
 ara422.com 3
 architectures.danlockton.co.uk 8
 arsmart.in 1
-artfulhomemaking.com 97
+artfulhomemaking.com 96
 artyulia.co.uk 16
 asakusa.org 1
 astrorudraksha.com 3
@@ -43,9 +43,7 @@ autocarelabs.com 3
 avenuesofartistry.com 8
 az-enjineering.com 3
 azrayates.blogspot.com 32
-b1027.com 1
 babyrecorder.com 2
-babytrage-test24.de 1
 balance-holistic.com 2
 baldnerd.com 2
 ballenblogger.com 32
@@ -54,9 +52,8 @@ bassblab.com 1
 beatsofmytrips.com 2
 beingthechangeblog.com 1
 belle-cheveux.org 3
-belleslibrarybookreviews.blogspot.com 3
-best-spa-breaks.com 33
-best-speech-topics.com 1
+belleslibrarybookreviews.blogspot.com 2
+best-spa-breaks.com 32
 bestofbothworldsnc.com 32
 bharatsastra.com 1
 bibbe.com 1
@@ -105,14 +102,13 @@ clubglobals.com 129
 columbiajournal.org 8
 comfortablydomestic.com 34
 conniedeal.com 3
-cpsoft.us 1
 crawl.tokyo 3
 creative-love-affair.blogspot.com 96
 creativeenabler.com 35
 creepyandcrafty.com 64
 crossroadstrading.com 8
 ctb.gg 1
-cynthiawylie.com 9
+cynthiawylie.com 8
 dadverb.com 64
 daisuki-oozumou.blog 3
 dapperedchic.com 32
@@ -147,7 +143,6 @@ faial.fr 131
 faidatehobby.it 2
 familyfirsthsa.com 2
 findingbrave.org 16
-finservwealth.com 1
 fixintoteach.com 1
 flachbildschirm-info.de 1
 fleischerverse.com 1
@@ -155,7 +150,7 @@ floriancafe.blogspot.com 8
 fluxdevie.com 1
 food4healthybones.com 2
 for-toru.com 1
-forksnflipflops.com 33
+forksnflipflops.com 32
 fortune-rioko.com 1
 frankmwenda.com 1
 freeyork.org 128
@@ -173,7 +168,6 @@ gizmosreviews.blogspot.com 24
 globotreks.com 32
 go-by-bike.com 3
 goalsforyourlife.com 2
-gopackandpaddle.com 1
 grahamjones.co.uk 35
 growabonsai.com 2
 gsheetsguru.com 1
@@ -268,7 +262,7 @@ lighttrick.co.uk 2
 link.schloesserstrasse.at 1
 lisbete.fi 128
 littlefreeradical.blogspot.com 32
-livefitnessnow.com 65
+livefitnessnow.com 64
 lolitalobosco.it 1
 lolliblog.de 2
 lookthepart.tv 96
@@ -277,7 +271,6 @@ loveandtreasure.com 3
 lovefibre.com 18
 loveonaplate.net 99
 lovinkproject.com 1
-lowendguru.com 1
 lpbr.net 513
 lynxotic.com 3
 m-w.cc 5
@@ -285,7 +278,7 @@ magedok.com 32
 mainereview.com 8
 makinglearningfun.com 1
 mamastoday.com 2
-mamatheexplorer.com 17
+mamatheexplorer.com 16
 manami-works.com 3
 maplewebdesign.ca 32
 marfergas.it 160
@@ -357,7 +350,6 @@ pexels360.com 1
 pianobajao.com 1
 pinlitmarketing.com 8
 pixel2pixeldesign.com 96
-plastimistic.com 1
 poeta.jp 3
 pokerfuse.com 2
 policy-designer.com 2
@@ -379,7 +371,6 @@ rocdacier.com 1
 roxannesnopek.ca 1
 rozandoeldelirio.blogspot.com 16
 runcoachkai.com 64
-rundum-gesund24.de 1
 saludablelatina.com 3
 salzbrunn.info 2
 saundramitchell.com 24
@@ -390,7 +381,6 @@ sdoster.com 8
 seakayakermag.com 3
 select-fit.com 3
 selfpropelledsports.com 3
-seniortailwaggers.com 1
 seofreelancer.hu 64
 shakespeare-online.com 3
 sheckley.com 3
@@ -403,7 +393,6 @@ siliconafrica.org 32
 silviax.com 32
 simpleminimal-life.com 1
 skippedhistory.substack.com 8
-sleepinghub.com 1
 smashingmagazine.com 24
 snakedx.com 1
 sociologyreport.com 1
@@ -416,11 +405,10 @@ stayhappilymarried.com 2
 steaktogether.com 3
 stereoupgrade.com 99
 stmparadise.org 3
-stradivarius.org 1
 strategicthinkingnow.com 4
 studentzondercent.nl 128
 subcorpus.net 2
-suburbanwifecitylife.com 97
+suburbanwifecitylife.com 96
 sunshineandplay.com 3
 supersabotentime.com 3
 susanhollowayscott.com 24
@@ -471,7 +459,6 @@ unravelandunwind.co.uk 3
 untanglethetangle.com 2
 upstagebylili.com 1
 usaaudiences.com 1
-vegetarianized.com 1
 veggieradio.de 3
 veja.abril.com.br 3
 velomotion.cloud 2
@@ -502,7 +489,6 @@ wordpresstema.nu 32
 wordswithalyssa.com 32
 worldrecipesbook.com 3
 xiaopandapreschool.com 3
-xn--bllebad-test-gcb.de 1
 xn--l8j1bc5qzj4b2az6t7a1489k.net 3
 xn--u8jxc3a5g.com 3
 yakitan.info 3

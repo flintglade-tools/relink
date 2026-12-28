@@ -3,21 +3,21 @@
 a2lconseil.fr 3
 aarifabraham.com 528
 abracapocus.org 1
-acadiamoon.org 3
+acadiamoon.org 2
 acidwatcher.com 8
 acroacia.com 128
 adhdhomestead.net 11
 adventure-cambodia.com 3
 adventure.finance 8
 aidazea.com 32
-airbrushnewart.de 3
+airbrushnewart.de 2
 ajammc.com 16
 alan-clarke.xyz 16
 alessandropolce.it 2
 alexhitz.com 8
 aliceforrest.com 16
 alimascota.es 1
-alittlecraftinyourday.com 99
+alittlecraftinyourday.com 98
 allguiderecipes.info 3
 allopinionsarenotequal.com 3
 alltheletters.com 16
@@ -37,7 +37,7 @@ associazioneliberitutti.it 1
 astonishinglegends.com 3
 atlantica-ld.info 3
 autointell.de 256
-awesomage.com 33
+awesomage.com 32
 aya-blog0717.com 1
 ayu-kaikin.net 2
 backporchsomm.com 2
@@ -74,7 +74,6 @@ capoeirauniverse.com 3
 caroldiehl.com 2
 carolynmolnar.com 1
 catherinemcmanus.com 3
-cellularbackdoor.com 1
 cercleo.net 2
 charityandbiscuits.com 2
 charlottethefilm.com 1
@@ -113,7 +112,6 @@ doi-tsu.de 3
 doya2-dairy.seesaa.net 1
 drewthegeek.net 1
 dribin.org 3
-dronebrands.org 1
 dubrovnic-grill-berlin.xregional.de 2
 echristianresources.com 32
 ecreamery.com 32
@@ -187,7 +185,6 @@ hot69-videos.com 2
 housingenergyadvisor.com 2
 howfelonscangetjobs.com 1
 howtospotapsychopath.com 2
-hundesofa-experte.de 1
 hym.jp 1
 ichigolabo.com 1
 iconotropia.blogspot.com 1
@@ -204,7 +201,6 @@ ishouldbeinthekitchen.com 2
 it.callie.com 32
 it.paperblog.com 2
 italy-wine-food-pairing.com 21
-iwantmyexback.net 1
 jacitamati.blogspot.com 24
 jamescole.com.au 32
 janitorialassociation.org 3
@@ -235,7 +231,6 @@ kellylynnramsey.com 8
 kenud.com 16
 kikankou-spiral.com 1
 kiryumasato.com 3
-kitcarlinks.com 1
 kitguru.net 1
 kittyandbuck.blogspot.com 64
 klekfm.org 11
@@ -244,7 +239,6 @@ krisjolls.com 96
 kunstderunvernunft.de 3
 kurenaikenjiro.com 1
 lafilosofiadeldiamante.it 3
-lanecreatore.com 1
 laorencha.blogspot.com 16
 laragazzapreferita.it 1
 largomusica.com 3
@@ -280,7 +274,7 @@ marketingboss.app 32
 marucomama.com 3
 maruzatu.com 1
 masud.co.uk 1
-mathsways.com 3
+mathsways.com 2
 maynard.ferguson.net 1
 mayormccaskill.com 3
 medi-comms.com 3
@@ -304,7 +298,7 @@ montessori-writer.com 3
 montreal.palat.ee 16
 motto-party.org 3
 movieguys.org 3
-mr-yann.org 33
+mr-yann.org 32
 mrkick.livedoor.biz 3
 mrkirkland.com 2
 mrspollifax.com 3
@@ -325,7 +319,7 @@ myweightgoal.com 3
 nabe-mensbeautycare.com 1
 nagatuduki-eikaiwa.com 3
 nagista.net 1
-naturalcures.com 33
+naturalcures.com 32
 naturesgenerator.com 32
 nccitaliani.it 1
 neilirwin.com 8
@@ -345,7 +339,6 @@ oasisvegas.com 34
 odetopaper.blogspot.com 96
 odiodi.jp 3
 oeko-hippie-rabenmuetter.de 3
-oekostrom.net 1
 of-the-hillbillies.de 2
 officebenefit.com 2
 ohlovelydaymag.com 3
@@ -354,7 +347,6 @@ olbrecht.net 3
 openmonogamy.com 8
 oreabonsai.com 1
 ourdecor.net 65
-packliste.rocks 1
 palais-de-la-voiture.com 3
 palmersgreenn13.com 3
 pandagila.com 64
@@ -365,7 +357,6 @@ petroshine.com 3
 pieintheskymadisonva.com 107
 pitch.ninja 4
 placeon.jp 3
-plutocracynews.com 1
 pokeratthepub.co.uk 3
 pokermindcoach.com 3
 pomyslynazakupy.pl 128
@@ -423,7 +414,7 @@ solar-zeirishi.com 3
 sonjagracespirittraveler.com 8
 soramama.net 1
 soshe.pl 128
-spyliving.com 3
+spyliving.com 2
 srinda.com 1
 staging.suburbansurvivalblog.com 5
 standoutpublishing.com 2
@@ -433,7 +424,6 @@ summerwaters.com 35
 sunlightenment.com 3
 svgcutsblog.com 96
 t8mono.net 3
-taddybook.com 1
 taktrack.net 3
 tale.natubunko.net 1
 talknerdytome.com 2
@@ -455,7 +445,7 @@ thedailyheadache.com 3
 thedigitalapothecary.com 1
 thehuntswoman.com 99
 theinsatiableones.co.uk 512
-theinspirationgrid.com 65
+theinspirationgrid.com 64
 thekingoflimbspart2.com 7
 theme-party-queen.com 35
 thenewsleader.net 1
@@ -464,13 +454,12 @@ thepubliceyeblog.blogspot.com 1
 theregular.com 32
 thesame.com.au 16
 thescratchingshed.com 2
-thesommchef.com 33
+thesommchef.com 32
 thesuburbanlife.com 2
 thethirdrace.com 1
 thewhitedsepulchre.blogspot.com 16
 thinkingaboutclothdiapers.com 99
 thinninghair.com 33
-thisishowitbeginsnovel.com 1
 timeforremembrance.com 4
 tinacustom.com 32
 tomocchi-22-hap.com 3
@@ -485,7 +474,6 @@ tv.ksagi.work 3
 tvj.hikaku.tabigeinin.com 1
 twonerdyhistorygirls.blogspot.com 26
 uepo.de 2
-ufoweekly.com 1
 umawo.com 3
 understandinggraphics.com 2
 upleaf.com 3
@@ -499,11 +487,10 @@ verhandlungsworkshops.de 1
 vesl.org 3
 viaggiothailandia.it 1
 vincoding.com 32
-vintagekitty.com 33
+vintagekitty.com 32
 vmoermann.com 16
 vokeme.com 3
 waidmanns-dank.de 3
-wanderlounge.net 1
 waterloovillecounselling.co.uk 1
 wdo.org 16
 wholeistichealingco.com 16
@@ -516,7 +503,6 @@ worthyoftheprize.blogspot.com 256
 wrenchesandrides.com 3
 writingball.blogspot.com 8
 wuppertal.atzencrew.de 129
-ww3w.dwarfhamsterhome.com 1
 xn--eckybzepdta4g.net 1
 xn--hllrigl-90a.at 3
 xs986663.xsrv.jp 3

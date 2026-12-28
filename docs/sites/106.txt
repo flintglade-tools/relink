@@ -14,8 +14,8 @@ abraebner.blogspot.com 1
 adcreview.com 3
 aescripts.com 2
 affi-net.com 3
-affiliatereviewfornewbie.blogspot.com 35
-airbrushgeek.com 3
+affiliatereviewfornewbie.blogspot.com 34
+airbrushgeek.com 2
 ajpaquette.com 8
 akanuma.red 3
 alabamatailgate.com 4
@@ -49,7 +49,6 @@ beepumpkin.com 32
 benjamindodds.com 16
 bevegantastic.com 3
 bhn.ippin.kusakage.com 1
-bhssjewelrystainedglass.com 1
 bilingual-erziehen.de 3
 blelorraine.fr 1
 blog.brownecompany.com 32
@@ -65,9 +64,7 @@ brionac-yu-yake.net 3
 buchi-blog.com 3
 cannhadep.net 32
 catherinecavendish.com 528
-catholichomebody.com 1
-catioworld.com 3
-chapplechandler.com 1
+catioworld.com 2
 charlottehappening.com 2
 chiaracavenago.it 1
 chicaandsunsets.com 3
@@ -108,7 +105,6 @@ dermnetnz.org 6
 desparentsautop.com 3
 deusexisteumdesafio.com 16
 doitbetterish.com 8
-domburg.com 1
 dorneydogwalk.com 1
 dsx.kasous.shinobiashi.com 1
 dupageblog.com 258
@@ -124,7 +120,7 @@ enjoy-korea.net 1
 eshima.info 1
 eword.hisierra.net 2
 fafooestforum.no 16
-familyaroundthetable.com 97
+familyaroundthetable.com 96
 favoriteslibrary-townwalk.com 1
 feastonthecheap.net 3
 feelfoxy.com 32
@@ -154,15 +150,12 @@ gethealthyshape.com 1
 gettherightdiagnosis.com 1
 global-gallivanting.com 34
 globalintelhub.com 35
-globyte.ir 1
 goodfoodlab.it 3
-goodspirits.jp 1
 goreybooks.com 1
-grammar.tips 3
+grammar.tips 2
 greatdanecare.com 32
 guilfordsepto.org 8
 gundelfingen-donau-regional.de 2
-gunselfdefense.blogspot.com 1
 hamattari.tokyo 3
 hamptonstohollywood.com 32
 hapitore.com 1
@@ -188,10 +181,8 @@ ichigetu-sansyu.com 1
 ictsharing.com 32
 illuminatiwatcher.com 3
 improve444.com 1
-improving-your-english.com 1
 inakamon-miler.com 3
 indonesien-tourismus.de 128
-ineotechusa.com 1
 inoblo-anznigaoe.com 1
 investingforretirement.ca 1
 invitocards.com 1
@@ -208,7 +199,6 @@ journal.lnipeassam.edu.in 32
 judocoach.com 4
 junkawa-hanako.com 3
 justizzy.com 8
-justwebworld.com 1
 kaffeebohnentest.com 3
 kartenlesegeraet-personalausweis.de 2
 katelphotography.com 66
@@ -264,11 +254,10 @@ monthofsundays-book.com 8
 mosavitra.com 3
 motherswithattitude.com 1
 motleyman.com 3
-mr-mintz.com 65
+mr-mintz.com 64
 murderby4.blogspot.com 11
 musicofsound.co.nz 1
 musiker-flohmarkt.eu 2
-mydigibrand.com 1
 mygolf.livedoor.biz 1
 myhouserabbit.com 3
 mykreativepursuits.blogspot.com 32
@@ -297,7 +286,6 @@ onlinegardeningexpert.com 3
 openedutalk.com 19
 orchestratingtransformation.com 8
 ourdailymarketplace.com 32
-outlookappins.com 1
 oyawaza.com 3
 painepublishing.com 16
 pamelahaddix.com 4
@@ -370,7 +358,6 @@ spiterrace.com 1
 sprouting-vitality.com 67
 sputnikguitarschool.com 3
 srtapalo.com 2
-stampingwithannieb.blogspot.com 1
 stand-by-u.com 1
 station-ev-information.tokyo 3
 stephaniekuehn.com 8
@@ -384,7 +371,6 @@ taichi-saito.jp 3
 tainted-poet.blogspot.com 16
 takemeanywhere.com 33
 taktakblog.com 3
-techhubgadgets.com 1
 technik-power.de 1
 techstart.it 1
 thealtworld.com 1
@@ -404,7 +390,7 @@ therubyglow.com 64
 thewaterhobby.com 3
 thewellcenter.com 32
 thisisservicedesigndoing.com 8
-thoughtfulparent.com 35
+thoughtfulparent.com 34
 ticcoblog.com 1
 timothyadamdesigns.blogspot.com 4
 timpeter.com 35
@@ -419,7 +405,6 @@ tozanchannel.blog.jp 3
 trainingsoutheast.blogspot.com 2
 traveletics.de 1
 travisstephens.me 3
-travnu.com 1
 trekking007.com 2
 trocool.com 3
 trulybooked.com 99
@@ -428,9 +413,8 @@ untibebe.com 3
 valfrania.com 32
 valigiaacolori.it 1
 value-shares.de 259
-verbostratis.com 1
 verveavenue.com 3
-veterinaryplace.com 35
+veterinaryplace.com 34
 viajarpelaeuropa.eu 128
 vinmag.de 128
 voxnovus.com 1
@@ -438,12 +422,11 @@ voyage.yalata.fr 128
 walleriana.com 3
 wallstickersinfo.com 1
 wdwpapertour.com 3
-wellness-and-workouts.com 65
+wellness-and-workouts.com 64
 wiener-online.at 3
 wilkiecollinssociety.org 16
 winnipegjets.info 1
 wirhauenab.de 1
-wittystore.com 1
 womensbusinessworkshop.com 3
 work-life.hachiyon.org 3
 wou.iqyeohan.mitarashidango.com 1

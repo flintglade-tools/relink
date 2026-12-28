@@ -1,4 +1,3 @@
-1051theblock.com 1
 10weekbible.com 3
 13horrorstreet.com 2
 21-civilization.com 1
@@ -37,7 +36,6 @@ banasuika.xyz 3
 beambound.com 96
 beyourownbossbyblogging.com 3
 bi-p.co.jp 3
-billigerhandyvertrag.de 1
 birthmattersnyc.com 32
 bittertreats.com 1
 blog-fluxkompensator.de 1
@@ -58,7 +56,6 @@ bridgewaygym.com 1
 bucketball.com 3
 bvisecurityservices.com 32
 caitlinlambertbooks.com 16
-cakedecorist.com 1
 camiinlondon.com 3
 captainfi.com 2
 carlottawerner.de 512
@@ -78,7 +75,7 @@ chrisfinan.com 8
 chrisreining.com 2
 christianpfanner.at 1
 christineelder.com 35
-cinemablender.com 3
+cinemablender.com 2
 citate.club 32
 classroomdiy.com 3
 cocktail-hero.com 1
@@ -94,7 +91,6 @@ cozycapers.com 8
 crow404.com 3
 cuisines-mediterranean.blogspot.com 2
 curvaceouslybee.com 100
-daikonbu.com 1
 daradarakannsou.com 1
 datamc.org 1
 datesandmates.lpages.co 1
@@ -102,7 +98,6 @@ delange.org 33
 delawarelitigation.com 4
 denisehopkinsfineart.com 1
 dennis-stolze.de 3
-designhomedesign.com 1
 dfstudiosltd.com 32
 digiprizm.com 1
 diyinsanity.blogspot.com 1
@@ -133,7 +128,7 @@ exquisitexchange.com 3
 familyreunionideas.org 2
 featheredquill.com 1
 ferme-vacances.fr 32
-filmora.wondershare.fr 33
+filmora.wondershare.fr 32
 findingeasylife.com 2
 fitfuerjournalismus.de 3
 flow.is 16
@@ -153,7 +148,6 @@ g-keiei.com 1
 gabitos.com 3
 gearbrain.com 99
 genealogymatters2me.blogspot.com 16
-generatorstop.com 1
 giulio-cesare.it 1
 gobuyro.com 3
 godsgospel.com 5
@@ -198,7 +192,7 @@ iyfmd.com 3
 j138i.com 3
 janisnebel.com 2
 janreycantos.com 1
-java67.com 99
+java67.com 98
 jbpa.biz 3
 jessbaker.co.uk 16
 jjmcavoy.com 8
@@ -221,7 +215,6 @@ kjrh.com 3
 kloud9boxers.com 2
 kobutahome.fun 3
 kooookiblog.com 1
-kotykatz.com 1
 kouglof-cafe.com 3
 kusuri-company.com 1
 kyoani.de 1
@@ -236,12 +229,10 @@ lhommetendance.fr 1
 life-unfettered.com 32
 lilysbest.blogspot.com 272
 links.tanic.design 32
-liveimpactonline.com 1
 livingastoutlife.com 3
 livingrichonless.com 1
 livingthefuture.de 3
 livingwallmurals.com 16
-lovethepits.com 1
 luisafanzani.com 67
 m2comms.jp 1
 madamewriterofwrongs.com 16
@@ -319,11 +310,9 @@ philipcarterbooks.com 8
 philosophyblog.com 3
 picturestoryteller.com 3
 pifmagazine.com 2
-pixeluma.blogspot.com 1
 poetry.visheshunni.com 2
 pomcangoo.com 3
 poolcost.com 3
-portals7.gomembers.com 1
 pr-evaluation.de 1
 profitsavvypanda.com 32
 ps3kanriki.seesaa.net 1
@@ -380,7 +369,6 @@ sophiasociety.org 8
 spiritualcrossroads.org 2
 srepublishing.com 8
 stampmesomelove.com 97
-staubsauger-kaufen24.com 1
 stevenage.org 3
 storiedgifts.com 32
 strmof.com 3
@@ -408,8 +396,6 @@ thejosephcompany.biz 16
 thenonconsumeradvocate.com 8
 thenursepage.com 3
 therapeuten.de 2
-thesogcrew.com 1
-theveganspantry.com 1
 this-is-rpg.com 2
 thiscasita.com 32
 thumbsticks.com 32
@@ -424,7 +410,6 @@ trancecoding.com 1
 transemission.com 3
 travellerselixir.com 3
 trendlife.work 3
-trendsandideas.com 1
 tricycleday.com 96
 triring.net 1
 triviafarm.com 1
@@ -447,21 +432,20 @@ waiwai-pet.jp 1
 wasser-filter.org 2
 web-kiwami.com 3
 webcamlocator.com 288
-webjess.com 33
+webjess.com 32
 welloiledk9.com 32
 whatscookingamerica.net 7
 whatsfordinnerfran.blogspot.com 1
 wholeandhealthykitchen.com 3
 wichitsandwich.com 1
 wirtschaftswurm.net 3
-wisefinish.com 3
+wisefinish.com 2
 worldofleveldesign.com 2
 wp-search.org 32
 wp-valley.com 96
 wpd-rc.com 16
 www2.batt.co.jp 3
 xn--bckbh1eye3b2a5ezjbbc0819ho5ub2r6m.net 3
-xn--kappsge-testportal-ptb.de 1
 xn--o9j0bk7qoi1fn42z6lo.net 3
 xn--ock8a3lv13n8ek.net 1
 yakkun-fashion.jp 3

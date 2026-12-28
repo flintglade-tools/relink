@@ -24,7 +24,6 @@ archive.feedblitz.com 2
 arcj.org 3
 artieknapp.com 8
 ashleacrafts.com 3
-astrocohors-nexus.blogspot.com 1
 atims.info 1
 atrapandoeltiempo.com 1
 atsuo-t.com 1
@@ -77,7 +76,6 @@ canadiandailydeals.com 288
 cartoonpitchpro.com 1
 catherinedenton.com 4
 catholicwomenpreach.org 8
-catsanddiabetes.com 1
 chadandclaire.com 32
 cheesynode.com 64
 chefatticus.com 3
@@ -143,7 +141,7 @@ fictionalfood.net 258
 fitwithheart.com 1
 fmmusic.vn 32
 foodfamilyfun.net 1
-foodgasmrecipes.com 3
+foodgasmrecipes.com 2
 foreffssake.com 1
 forloveofcountrybook.com 8
 forums.glowhost.com 32
@@ -159,7 +157,7 @@ geoviva.de 2
 germanglobe.com 1
 geschenkideen-whisky.de 3
 geshi-blog.com 1
-getgamesgo.com 3
+getgamesgo.com 2
 gifted-adults.com 5
 girlcooksworld.com 1
 girlinthegarage.net 59
@@ -197,7 +195,6 @@ imenudibenedetta.blogspot.com 1
 info.phonetechhelp.com 3
 inspiredfreelance.com 2
 inspiredhomemaker.com 3
-interpretrain.com 1
 inthecut.org 3
 intojapanwaraku.com 1
 investeerimisklubi.ee 16
@@ -244,7 +241,6 @@ lifeasadare.com 34
 liftvault.com 99
 links4africa.com 2
 linneyville.com 35
-liveforthemetal.com 1
 liyanasilver.com 8
 loestrategico.com 16
 lostheroes2.koryaku-memo.com 1
@@ -252,7 +248,6 @@ lowimpact.org 16
 lucy-diary.com 3
 lukeallnutt.com 8
 m-zpice.com 3
-machinecafe.fr 1
 mairuru.blogspot.com 1
 majorbirthdays.com 64
 makingsenseofmenopause.com 8
@@ -281,7 +276,7 @@ modern-manners-and-etiquette.com 2
 mog-mag.com 3
 monlog.jp 1
 morocosi.com 1
-mostlyamelie.com 33
+mostlyamelie.com 32
 musbic.net 3
 mushitoriami.com 2
 musicheals.ca 4
@@ -329,7 +324,6 @@ rabatteemsland.de 1
 rabbithuntinginfo.com 1
 rationallythinkingoutloud.com 2
 reballingcatania.it 2
-rechaudgaz.fr 1
 report5.blogspot.com 256
 resurrectedrecipes.com 2
 reviewandprices.com 1
@@ -340,7 +334,6 @@ robinhoodcookware.com 33
 robinlovesreading.com 24
 rogeriodasilva.com 32
 rooftopsquad.com 3
-rupissed.com 1
 rvcampersforsale.com 32
 saffroninteractive.com 512
 saikoro-nageta.net 3
@@ -383,11 +376,9 @@ stephaniegallman.com 1
 stepupbuzz.club 2
 stevenlitton.com 32
 storyfusion.de 2
-studenthandouts.com 1
 study-english.so-good.jp 3
 subjectoflife.com 35
 sunbeambooks.com 16
-suzannecollins.org 1
 sweetyboocats.fr 32
 syouwa-idol.xyz 3
 tabo.txt-nifty.com 1
@@ -442,7 +433,6 @@ viklit.blogspot.com 16
 vminnovations.com 32
 voyage-indonesie.fr 128
 waggle.com 1
-wan-party.com 1
 watershoereviews.com 3
 webanhalter.de 2
 websitetrafficschool.org 32

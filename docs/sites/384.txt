@@ -33,7 +33,6 @@ atouchofyum.com 2
 autonotizen.de 1
 b-chan.jp 1
 backcountrybowhunting.com 1
-backofen-kaufen.de 1
 backpainclinic.co.uk 3
 bakasoor.blogspot.com 1
 bantonframeworks.co.uk 65
@@ -68,11 +67,10 @@ campeena.com 3
 camping.info-vergleiche.de 1
 candacecrawgoldman.com 2
 captainaltcoin.com 2
-category5.tv 35
+category5.tv 34
 cestas.fr 1
 cffatboy.com 2
 cgn.pops.obunko.com 1
-chicagolandchronicle.com 1
 chickencoopsdirect.com 2
 chinese4kids.net 35
 chocomagi.com 1
@@ -87,7 +85,6 @@ computerkirumi.com 1
 consciouscoolchic.com 1
 consultant-webdesigner.fr 7
 contrarymagazine.com 4
-cookinginbliss.com 1
 craigwiener.com 24
 crochetwithdee.blogspot.com 3
 cryslen.com 35
@@ -100,7 +97,6 @@ daniel-fast.com 3
 davidould.net 7
 deadpretty.com.au 16
 decorateyourchristmas.com 3
-decos-noel.fr 1
 deep-web.org 3
 dellasposa.com 3
 depilce.com 1
@@ -133,7 +129,6 @@ epictablegames.com 3
 eshop.cristofori.asia 16
 etsueblog.com 1
 everysolve.com 96
-exploringupstate.com 1
 f-t.hatenablog.com 1
 fantasy-news.com 1
 feb19.jp 3
@@ -142,7 +137,6 @@ firstmotherforum.com 3
 fitzpatrickauthor.com 8
 fluidacrylicspouring.com 1
 forexetrading.it 160
-frag-den-heimwerker.com 1
 fragments.blog 3
 freefowls-blog.com 3
 fructohelp.com 3
@@ -163,7 +157,6 @@ graceincolor.com 3
 gravitemedia.com 64
 greatsociety.org 2
 grinningplanet.com 7
-gui-mining.com 1
 guidetovegan.com 3
 guldmyr.com 16
 haircolor.asia 7
@@ -195,11 +188,9 @@ iheartbookstores.com 8
 iinemuu.com 3
 indoor-jinji.com 1
 info-torisetu.com 1
-insanityautomation.com 1
 intothegrayzone.com 8
 inumaru-ninja.com 1
 iphoneac-blog.com 2
-irisboo.es 1
 irohagraphics.xyz 1
 irtvi.com 2
 isaokubota.net 1
@@ -217,7 +208,6 @@ jimpinto.com 2
 jmmcdermott.blogspot.com 11
 johnlingan.com 8
 jonkerstetter.com 1
-jordanandjacob.com 1
 josenrique.es 2
 joshgarrettdavis.com 8
 jozmahal.com 32
@@ -233,9 +223,8 @@ kawasaki-lunch.jp 2
 keasberry.com 1
 keigen-zei.com 3
 kelly-turner.com 8
-kellysthoughtsonthings.com 107
+kellysthoughtsonthings.com 106
 keruru.net 1
-kikuchimemo.com 1
 kimino-school.com 1
 kinofilme.com 1
 kit-kot-zakky.com 3
@@ -258,7 +247,7 @@ lashiku-blog.com 1
 latenightluna.com 3
 lawncrack.com 3
 leafly.ca 48
-letslearntosew.com 99
+letslearntosew.com 98
 lfa.white.shimazu-yoshihiro.net 1
 lightlifetechnology.com 2
 lisacarnochan.com 98
@@ -281,7 +270,6 @@ mamascritics.com 7
 mandoisland.com 3
 manenough.com 24
 mantelligence.com 96
-manxwildflowers.com 1
 map-freak.com 1
 marhicks.com 8
 marketingpro76.com 32
@@ -290,7 +278,6 @@ martinclark.com 8
 maru-tabi.com 3
 mascompartir.com 3
 matome.morelents.com 1
-matouring.com 1
 matthewbey.com 259
 mattshannon.ca 64
 matworks.net 1
@@ -370,13 +357,11 @@ quelaspirateurchoisir.com 2
 radiowest.kuer.org 9
 raincountryhomestead.blogspot.com 1
 raising-independent-kids.com 99
-rashtravaadi.com 1
 razojrfarm.blogspot.com 1
 readytobeoffered.com 3
-realfoodenthusiast.com 1
 rebas.se 2
 recyclemartpenang.com 1
-redheadedpatti.com 3
+redheadedpatti.com 2
 reikigalore.com 3
 renmamaren.com 2
 retrohip.co 64
@@ -417,7 +402,6 @@ spikoko.net 1
 sportschump.net 4
 sq.wikipedia.org 24
 sqlservercurry.com 2
-standardslaboratorysupply.com 1
 startupwithchristine.com 1
 stellarhousepublishing.com 2
 stelmosfire.org 6
@@ -428,7 +412,7 @@ sulbooks.com 8
 suronin.com 3
 survivaltips.net 2
 survive-m.com 2
-sweetmoneybee.com 99
+sweetmoneybee.com 98
 t-vpro.com 1
 tablettt.net 3
 takunoko.com 3
@@ -437,22 +421,18 @@ teachingwithnesli.com 3
 teapotcollectibles.com 3
 techtheroad.fr 1
 tekito-ru.com 1
-templatetrove.com 1
 tennis-advantage7.com 1
 terribleminds.com 24
 textex-study.com 1
-thebengalconnection.com 1
 thedarkhours.com 4
 thefairyandthefrog.blogspot.com 1
 thefreemasterkey.com 1
-thefreshcooky.com 33
+thefreshcooky.com 32
 thefrugalgirl.com 359
 thegrandcanyon.fr 32
 thehungrybee.com 3
-thejohncampeashow.com 1
 theklutzycook.com 3
 themeparkcenter.com 3
-thesr71blackbird.com 1
 thestartupfield.com 3
 thewiserme.org 64
 thriftynwdad.blogspot.com 2
@@ -479,8 +459,6 @@ vosvado.com 1
 walk.tokyo.jp 3
 wattlife.de 32
 webbloggertips.com 32
-wholesomerecipebox.com 1
-wifinigel.blogspot.com 1
 wiseselecting.ir 1
 with-sensitivity.com 16
 wittmantailwind.com 2
@@ -488,11 +466,10 @@ wooloo.ca 1
 words-design.com 32
 wyfmagazine.com 1
 xn--eckxb0a5a0h7a6h5c.com 1
-xn--sitzsack-gnstig-8vb.com 129
+xn--sitzsack-gnstig-8vb.com 128
 yamamomichimo.com 3
 yhypnosis.com 1
 yinyoga.com 3
 yonezo.biz 3
 yosoy.vazenterprises.com 4
-youminox.com 1
 yourdementiatherapist.com 32

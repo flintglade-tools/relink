@@ -22,7 +22,7 @@ antinatalistadvocacy.org 512
 apocalypseguys.com 2
 aratana-coffee.com 3
 arcanes-akashiques.com 3
-archive.nerdist.com 3
+archive.nerdist.com 2
 around-shufu.com 3
 artfulkitchens.net 3
 artoflove.jp 3
@@ -44,7 +44,6 @@ believeyourbeliefs.com 32
 belizario.de 3
 bergen-auf-ruegen-regional.de 1
 bestmotherboardzone.com 3
-bewangu.com 1
 bienestarpilates.com 1
 bienheureusement.fr 1
 bigfootbooksnc.com 8
@@ -64,7 +63,7 @@ blog.typewheel.xyz 32
 bookbangersblog2.blogspot.com 5
 borntoworkout.com 1
 boule-a-facette.fr 1
-bradgibala.com 33
+bradgibala.com 32
 bread.tea-life.com 1
 brenda-cooper.com 3
 brmyers.ca 8
@@ -119,8 +118,6 @@ elartedeamasar.com 4
 elbmargarita.de 3
 emperor-norton.com 1
 encounters-with-jesus.org 4
-enidbuzz.com 1
-ergonomicsfix.com 1
 et-mag.com 8
 everythingyouneedtogrowyourown.com 32
 explorerlink.com 35
@@ -159,16 +156,15 @@ gorgeouslifeblog.com 2
 graciex.com 8
 greatertampabayrealestate.com 32
 guidedesport.com 3
-guideforbuying.com 35
+guideforbuying.com 34
 gurudepa.net 3
 halloweenspecials.blogspot.com 1
 hanamarukorea.com 3
 happinessme.net 3
-harald-frank.com 129
+harald-frank.com 128
 hashimoto-marine.com 3
 haveigotaproblem.com 4
 hdgyan.com 32
-heartmindkids.com 1
 hecklerkane.com 3
 helenaswebpage.com 16
 hinoharananae.com 3
@@ -214,7 +210,7 @@ jcim.net 4
 jechoisislareussite.fr 1
 jenniferniven.com 8
 jennstroudrossmann.com 8
-jenuinehome.com 35
+jenuinehome.com 34
 jeremybrett.client.jp 2
 jewelry-coordinate.com 3
 jorgelopeznoval.com 1
@@ -233,7 +229,6 @@ kayturnbaugh.com 8
 kazusai.jp 3
 kazuyaimagawa.jp 3
 keibayosousyoubu.blog.jp 3
-kenfrostendowment.blogspot.com 1
 kenism.net 3
 kidsedu.ir 3
 kimama-tabi.com 1
@@ -259,9 +254,7 @@ linchpin.com 32
 link.noe.west.at 1
 liuanhuska.com 8
 liverpoolmuslims.co.uk 2
-living.beautyandlace.net 1
 lonely-traveller.net 1
-lovetoeatitalian.com 1
 lucyarnold.com 8
 macburo.com 3
 mahayan-room.way-nifty.com 1
@@ -364,7 +357,6 @@ randomjournals.com 1
 rbs.ta36.com 3
 readysleek.com 96
 rebeccadoughty.com 8
-recasas.org 1
 rentalrecon.com 35
 resobscura.blogspot.com 3
 rgm79sf.site 3
@@ -374,7 +366,7 @@ risd.edu 8
 rocketmommy.com 3
 rocketo.newsblur.com 8
 rodolfozengariniofficial.com 128
-roxannesrealm.blogspot.com 9
+roxannesrealm.blogspot.com 8
 runningforwine.com 3
 runtrimag.com 32
 sabajanee233.dokkoisho.com 3
@@ -391,7 +383,6 @@ selfguide-academy.com 3
 seniorstrideacademy.com 32
 seramuseum.weebly.com 1
 setmefreee.com 2
-shantasworkshop.com 1
 sharondcarmack.com 8
 shawn-ellis-sells.com 1
 sheldonpress.co.uk 512
@@ -401,7 +392,7 @@ shortcutketo.com 67
 shuukyakuwritinglapis.com 1
 sicurezzaelavoro.org 1
 sincerelymainou.com 96
-skidawaytimes.com 33
+skidawaytimes.com 32
 slickmom.com 2
 slidescope.com 32
 slot-turniere.de 4
@@ -415,7 +406,6 @@ soulpersuit.blogspot.com 1
 soundofsweetlullabies.com 256
 space-merchandise.jp 3
 spadelarose.com 32
-spadyville.com 1
 spellboundnails.blogspot.com 32
 sponsorenkongress.de 3
 stealthchip.ghostie.bplaced.net 3
@@ -500,7 +490,6 @@ xn--u9j241ospt.com 3
 y-room.seesaa.net 1
 yamana.ch 1
 yasm-blog.com 3
-yourai.pro 1
 yourschoolmarketing.com 1
 yourvoiceofencouragement.com 2
 youwinblog.it 65

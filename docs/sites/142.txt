@@ -9,7 +9,6 @@
 2a.consulting 8
 365atlantatraveler.com 34
 4college.co.uk 2
-60minuteswith.co.uk 1
 8s3g7dzs6zn3.de 512
 absorbhealth.org 512
 academy.signingtime.com 32
@@ -30,8 +29,7 @@ annacrowleyredding.com 8
 annaeppphotography.blogspot.com 2
 annuaire-des-seniors.com 3
 aqualetty.com 3
-archedmanor.com 97
-archipelagofiles.com 1
+archedmanor.com 96
 architecturesideas.com 3
 archivesofadventure.com 35
 ariaswild.blogspot.com 1
@@ -48,7 +46,6 @@ backofthemenu.com 32
 bad-zwischenahn-regional.de 1
 baltimoregreencurrency.org 8
 bankwatch.org 16
-banzaiwaterslides.net 1
 bardon-music.com 2
 barefootaccounting.co.uk 3
 barkysupplies.com 96
@@ -57,7 +54,6 @@ benicassimparaiso.es 1
 beverlyspeaks.com 1
 bewusstseinsbildung-net.webnode.at 1
 bgreviewer.com 32
-billytackett.com 1
 bjshomeschool.com 1
 blancosilva.github.io 3
 blog.bragboy.com 3
@@ -104,7 +100,7 @@ colab-yobikou.com 1
 collectool.com 1
 conseil-parent-bebe.fr 1
 cookprimalgourmet.com 40
-costumerocket.com 3
+costumerocket.com 2
 courtneystephen.com 3
 craft.getthefunout.com 1
 craniorehab.com 1
@@ -114,7 +110,6 @@ culturapocket.com.br 1
 dadhab.com 3
 daichi-kukuru.com 3
 daily-pia.de 3
-dealermarketingstrategy.com 1
 designoneweb.com 32
 dessousinsider.com 1
 df7.club 2
@@ -146,7 +141,7 @@ es.makemuchcents.com 1
 ethanturer.com 8
 evangregor.com 3
 everyday-taichi.com 3
-exsulto.com 3
+exsulto.com 2
 fancy.co.jp 3
 fashionmall.online 32
 fengshui-designsolutions.com 3
@@ -161,7 +156,6 @@ gagazine.com 2
 galardians.com 128
 garyrafferty.com 16
 garyslaughter.com 8
-gateoperatorsdirectusa.com 1
 gatorwashcoinlaundry.com 33
 geliebte-haustiere.de 3
 getsyme.com 32
@@ -177,7 +171,6 @@ growasafamily.com 1
 guitariq.com 16
 gutschein.rabatthimmel.de 128
 happvector.com 1
-happyshoukai.com 1
 haremgamelitbooks.com 1
 hausliebe.de 3
 haxxxovtothez.com 1
@@ -206,7 +199,6 @@ internet-magaziny.com 32
 inthekitchenwithdana.com 3
 italien.miniatur-wunderland.de 1
 ivebecomemymother.blogspot.com 1
-jamescoyle.net 1
 jensocial.com 4
 jernejkitchen.com 24
 jinmashin.bluenova.info 1
@@ -217,9 +209,7 @@ jonathanbourrat.net 1
 justdogswithsherri.com 7
 jwjonline.net 1
 k8a.de 2
-kahlo.org 1
 kaikei-hataraki-sui.com 3
-kanineklub.com 1
 karenlien.co 32
 kathrynrosewrites.com 24
 kenkokarate.com 3
@@ -229,8 +219,6 @@ kinderschreibtisch-vergleich.de 3
 kleinkredit-vergleich.com 128
 kokusainews.com 1
 kottita.com 1
-kristidosh.com 1
-kryptomonedas.net 1
 kuschel-tv.de 3
 kyoto-hirota.com 1
 kyrackramer.com 1
@@ -255,11 +243,9 @@ lydchandbags.com 3
 macmem.com 3
 madinde.com 33
 mahb.stanford.edu 8
-mailund.dk 1
-makeadlib.com 35
+makeadlib.com 34
 makeminemystery.blogspot.com 11
 maniac-pink.com 3
-marblemounthomestead.blogspot.com 1
 marcbolan.eu 1
 marianatalita.com.br 1
 marklevanderproductions.com 3
@@ -278,7 +264,6 @@ misoko.net 3
 mjsailing.com 34
 mklog.de 1
 mku-jp.blogspot.com 1
-molbhavkaro.com 1
 montaventura.com 1
 multilizer.jp 3
 multiverse.trekcollective.com 33
@@ -325,12 +310,10 @@ patriciagoldstone.com 8
 pcgamerbarato.com 1
 pcoswarriors.com 64
 peninsulabooks.org 8
-perennialtarot.com 1
 petermeech.com 8
 picturebooklessons.blogspot.com 1
 pixel-art-dot.com 1
 pkellyinc.org 1
-plasmacutterexperts.com 1
 plusxpres.com 3
 poccle.com 3
 pockethistory.com 1
@@ -380,7 +363,6 @@ simplyorganized.me 35
 skitarnik.com 32
 skjold-andersen.dk 2
 skulladay.blogspot.com 26
-skylinestudy.com 1
 slickminis.com 3
 smalltownsimplicity.blogspot.com 4
 smartcouples.net 35
@@ -408,7 +390,6 @@ sweetnile.com 32
 taikan-enta.info 3
 tangledupinart.blogspot.com 1
 tanishacford.com 8
-tansyforrest.com 1
 tanyasouthey.com 16
 tapintoteenminds.com 1
 tattingchic.blogspot.com 1
@@ -445,7 +426,6 @@ uebungen.ws 3
 ukogorter.com 16
 unmoralische.de 2
 unteconjaneausten.com 16
-upataaldia.com 1
 usagisaigon.blogspot.com 3
 uspure.net 1
 v71s013.seesaa.space 1

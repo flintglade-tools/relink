@@ -4,11 +4,9 @@ abitoverthetop.com 32
 aboutblackboston.org 3
 aboutjazz.de 1
 abudhabitiming.com 32
-accountantskills.com 1
 acronote.info 2
 adventuresinlinux.com 32
 aforeverhome.org 1
-airlesspaintsprayerpro.com 1
 allinabook.blogspot.com 8
 allinonegutters.com 2
 allthingscomics.com 32
@@ -32,7 +30,6 @@ asobo-kids.net 3
 associazioneitalia.blogspot.com 1
 aurianedesombre.com 8
 austin.culturemap.com 8
-ausziehleiter-vergleich.de 1
 authormagazine.org 8
 ayurvedalife.jp 1
 back2nature.blogspot.com 3
@@ -58,7 +55,7 @@ bonusretirable.freebiker.net 7
 bookgrrltoo.blogspot.com 9
 books.ascii.jp 1
 books.j-cast.com 3
-bookscrolling.com 17
+bookscrolling.com 16
 bournestringing.com 1
 breadmantalking.blogspot.com 3
 bubblelush.com 39
@@ -74,7 +71,7 @@ carablackbooks.com 8
 carlysbestlife.com 1
 carnetcroque.com 3
 carylphillips.com 8
-casedge.com 33
+casedge.com 32
 catchmove.net 3
 cbreier.com 2
 charltonpettus.com 8
@@ -104,7 +101,6 @@ cristalline.blogspot.com 131
 cristinarayneautho.wixsite.com 16
 crueltyfree.hu 2
 ctrainer31.com 1
-curealia.com 1
 cyclepals.com 64
 d-tips.jp 3
 daniellezeigler.com 35
@@ -177,7 +173,7 @@ gohonoring.com 1
 good-job-info.net 3
 gosparkpress.com 8
 greatermensch.com 1
-greghickeywrites.com 9
+greghickeywrites.com 8
 gritfx.com 32
 groovygreenliving.com 35
 guide-reunion.fr 129
@@ -186,10 +182,8 @@ hamid-baroudi.com 1
 happylittlehive.blogspot.com 3
 hatsu-tabi.com 1
 hazamamika.com 3
-hdata.seesaa.net 1
 heathernewton.net 8
 helderricardopinto.com 33
-hisensitives.com 1
 hitomonolab.com 1
 hmoceanmemories.com 1
 hokuonow.kokoronomori.se 3
@@ -211,7 +205,6 @@ irishclub.fr 128
 iyasaka-table.com 1
 jakarta.scaffolding123.com 32
 jessandmess.com 1
-jet.chu.jp 1
 jewish-mystery.com 1
 jiyukenkyusha.com 1
 jkstyle.com 99
@@ -244,7 +237,6 @@ laughinggastronome.com 2
 leavingalegacyblog.net 32
 lebois-racing.fr 3
 life.drone-k.com 1
-liferingdublin.com 1
 litromagazine.com 18
 littlebluebackpack.com 3
 livsmedelssverige.se 128
@@ -279,7 +271,6 @@ mortgagefraudblog.com 1
 motorweb.ws 1
 mrspspecialties.com 3
 msfinancialsavvy.com 1
-mu-te-ki.cocolog-nifty.com 1
 multicultigirl.com 3
 munchieslab.com.mx 2
 muncieteambuilding.com 1
@@ -303,7 +294,6 @@ nourishmedicine.com 32
 npobloom.com 3
 nttsmarttrade.co.jp 1
 nvd.ryohn.zouri.jp 1
-o-log-y.blogspot.com 1
 oakcitycoatings.com 3
 ocinside.de 2
 ohdaisey.com 96
@@ -343,7 +333,6 @@ quiltblox.com 96
 quiltingsisters.blogspot.com 1
 quimama.info 1
 radartcontest.com 33
-ramenregretrater.com 1
 ramseyhanhan.org 8
 rankman.net 2
 rchomedesign.com 64
@@ -352,7 +341,6 @@ realchatbotai.co.uk 1
 realplatinumlife.com 3
 recetasdesbieta.com 1
 recipesmaniac.com 3
-ref.ms 1
 reise-cuba.de 129
 restoredwarriors.org 1
 rocksolidbodybuilding.com 97
@@ -365,11 +353,10 @@ sap-isu.net 4
 saradovale.com 4
 sardinienintim.com 1
 satonao.info 3
-savingslifestyle.com 33
+savingslifestyle.com 32
 sayaplus.com 24
 scholarsvoice.org 1
 scontomaggio.com 128
-searchitlocal.com 1
 sedori-fugetsu.com 3
 sextoysnz.nz 32
 shinkichi99.com 3
@@ -381,7 +368,6 @@ sixsongs.blogspot.com 6
 skitourentirol.at 3
 skullbasher.com 2
 sliplinknetwork.com 3
-slonovschi.com 1
 smartphone-case.net 3
 soaringrc.com 32
 sohp.com 8
@@ -391,7 +377,7 @@ steenjepsen.dk 3
 stephen-diamond.com 4
 stephengrahamjones.com 8
 stnectaire.com 129
-studentguide.me 33
+studentguide.me 32
 succulentthrive.com 1
 sundayscribblings.blogspot.com 4
 sunflower15.cocolog-nifty.com 1
@@ -414,14 +400,13 @@ thebookofvoices.com 8
 thefitdish.com 2
 thegraphicfoodie.co.uk 1
 theguitarjunky.com 32
-thehealthsciencejournal.com 33
+thehealthsciencejournal.com 32
 thehealthyapron.com 3
 thejasonporter.com 8
 thelifestorycoach.com 3
 thenation.com 522
 thenextgenerationsradio.com 16
 theoatmeal.com 10
-thequickdish.com 1
 thescreencast.com 3
 thespreadsheetguru.com 1
 thesweetcamera.com 3

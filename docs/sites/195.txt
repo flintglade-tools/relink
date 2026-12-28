@@ -43,7 +43,6 @@ babadoodle.com 70
 bamichat.com 1
 beatdownproductions.org 1
 beatles-daigaku.com 1
-beautyfacialcare.com 1
 beingtheroberts.com 99
 bestbaseballreviews.com 3
 biiver.com 3
@@ -71,7 +70,6 @@ calliesbiscuits.com 32
 capitalogix.com 2
 celiacsunited.com 3
 chalica.blogspot.com 2
-charismakills.com 1
 charityparkerson.com 1
 charlotteangeles.com 3
 chiwa-wa.work 3
@@ -91,7 +89,6 @@ covertactionmagazine.com 520
 crowdworknews.com 32
 cultivatingcriticalreaders.com 1
 cupurera.net 2
-curiousandunusualtartans.com 1
 danafredsti.com 9
 dananussio.com 8
 dance-kobe.com 2
@@ -103,7 +100,6 @@ deborahtutnauer.com 6
 deborahwiles.com 8
 delhiphotodairy.blogspot.com 1
 desyrel.eu 35
-detroitmetrokids.com 1
 digitalconsulting.es 1
 donmcgoverns.blogspot.com 1
 dorktower.com 8
@@ -145,11 +141,10 @@ fuefuki.yokohama 1
 fuko-mamawork.com 3
 fuzzyflix.com 64
 galaxyfaraway.com 1
-games.nmsworks.net 1
 garygoldsteinla.com 8
 gazettelabo.fr 1
 genbaroo.com 3
-gentlevine.com 33
+gentlevine.com 32
 geraldinasplace.blogspot.com 1
 gf2008.interfree.it 128
 ginamay.co.uk 1
@@ -159,12 +154,11 @@ glam-rock.de 1
 glittersicilia.it 1
 glueckskompetenz.at 2
 glueschool.com 2
-gohikealps.com 3
+gohikealps.com 2
 golfwell.co 3
 greenm3.com 1
 greenpost.way-nifty.com 5
 hackmyhomestead.com 1
-halloweenlove.com 1
 harzer-fotoecke.de 2
 hashimashi.com 64
 haztudron.com 2
@@ -178,8 +172,6 @@ hiroron.com 1
 historyrhymes.info 4
 hk-slowlife.com 3
 homelesscatholic.com 16
-homequirer.com 1
-hometipsworld.com 1
 honestadvent.com 72
 hopfen-craft.de 1
 howguide.info 1
@@ -204,15 +196,13 @@ internetgeography.net 3
 internetoptiker.de 128
 internetwealthconcepts.com 32
 islamicselfhelp.com 1
-italofile.com 1
 jakesfreehypnosis.com 1
 james-motorcycles.com 16
 janetsumnerjohnson.blogspot.com 24
 jayknightlife.com 2
-jennifervido.com 1
 jimny4life.com 1
 jogonsalves.com 1
-joyoftech.com 3
+joyoftech.com 2
 julieawallace.com 3
 juliehalpern.com 8
 junquito55.com 1
@@ -235,7 +225,6 @@ ko.sleepradio.co.nz 32
 konkursversteigerung.de 1
 krjpr.com 2
 kurashi-channnel.com 1
-kurslife.com 1
 l7world.com 3
 lactionsuittespensees.fr 1
 ladypinkcreative.com 144
@@ -243,7 +232,6 @@ lainglesita.blogspot.com 1
 lastnightsgame.com 1
 lemondenumeriquedemelanie.com 2
 lesefee.blogspot.com 7
-letthewildflowersgrow.com 1
 libertarianswhomakeart.com 8
 liedersoundarchive.org 7
 life.tamago.style 1
@@ -271,7 +259,6 @@ max-japan.com 1
 mediaforma.com 3
 meeplesherald.com 3
 melankolia.net 3
-mencompressionpantyhose.com 1
 mentholreal.com 1
 mercurystuff.com 2
 michaelschwartzmanphd.com 8
@@ -329,7 +316,6 @@ pattrx.com 3
 pauliswaber.com 8
 peanutbuttercoast.com 32
 pekologue.com 1
-pemberleyink.com 1
 penzberg-regional.de 3
 petitchapeau.de 2
 petsium.com 1
@@ -344,7 +330,6 @@ potential2success.com 5
 prayinjesusname.org 2
 prettyorganicgirl.com 64
 projectcomputers.com 3
-pryalromance.com 1
 purplelakestamps.com 96
 quackometer.net 6
 rachelsaves.com 34
@@ -382,7 +367,6 @@ senioren-page.de 128
 seniorsliveitup.com 32
 senzabarcode.it 128
 seouleats.com 1
-servisaberlo.com 1
 sfist.com 10
 sftravel.com 8
 shakushaku-kosodate.com 1
@@ -392,7 +376,6 @@ shibatamai.com 1
 shockle.net 3
 shoeiq.com 3
 shopfruitbaskets.com 3
-shopping-villages.co.uk 1
 shopsheds.com 3
 shortarmguy.com 1
 silentstanzas.blogspot.com 1
@@ -436,7 +419,7 @@ thatsjournal.com 32
 thebookhaven.org 10
 thedenkibran.com 3
 thegoutsite.com 1
-thelatinanextdoor.com 97
+thelatinanextdoor.com 96
 themainsdomain.blogspot.com 2
 theperfectspotsf.com 8
 theperpetualvisitor.com 8
@@ -476,7 +459,6 @@ w-ishing-star.com 1
 wbsm.com 5
 webhostingdorks.com 32
 weightlosshealthproducts.com 2
-well-beingsecrets.com 1
 wheresbabymiller.com 3
 whitneyhess.com 3
 wild-rye.com 8

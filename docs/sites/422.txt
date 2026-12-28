@@ -28,9 +28,7 @@ aonami-akaushi.net 1
 aprilandmay.com 128
 arduinolearning.com 34
 artpoker.net 2
-asafetida.com 1
 askchavi.com 3
-astrocohors-one.blogspot.com 1
 atividadescriativas.com.br 3
 attheu.utah.edu 8
 augen-auf-beim-welpenkauf.de 3
@@ -43,7 +41,7 @@ balashon.com 3
 balidispatch.com 16
 bangkok.jp 3
 banmiko.hatenablog.com 1
-basketall.org 3
+basketall.org 2
 bayernsoccer.com 1
 bazinihopp.com 2
 bedazzledbybooks.blogspot.com 24
@@ -102,7 +100,6 @@ core3.m5k.co 96
 cornerstoneforum.org 2
 cotoricotori.com 1
 creationsnz.blogspot.com 64
-cremationinsurance.com 1
 curemoon.com 1
 danistevens.com 16
 davekirbymusic.com 1
@@ -119,7 +116,7 @@ diabetesdailygrind.com 32
 digifacts.de 1
 disneyorama.com 32
 dogkneeinjury.com 32
-drugstoredivas.net 97
+drugstoredivas.net 96
 eagleannual.info 1
 easyagua.com 1
 effectornote.com 2
@@ -127,7 +124,6 @@ eikbauersachs.de 3
 electronic-circuit.com 2
 elizawydrych.pl 384
 elpasotravelfamily.com 32
-encuentos.com 1
 erfolgreich-sparen.com 131
 erickascott.com 8
 estoybailando.com 131
@@ -166,7 +162,6 @@ golfingjourney.com 32
 goseecalifornia.info 1
 gourmet.com.s3-website-us-east-1.amazonaws.com 4
 gppictures.com 3
-grafficgiraffe.com 1
 gramslearning.com.sg 16
 greatlakesicefishing.com 288
 greenstate.com 96
@@ -231,7 +226,6 @@ kintominami.com 3
 kobe373.com 3
 kochbuecher.huettenhilfe.de 1
 kodawari-camp.com 1
-koreapedia.info 1
 kosodatebaby.com 3
 kraftykoncessions.com 32
 krakencoffeeco.com 32
@@ -242,7 +236,6 @@ lalanoeveryday.com 3
 landandlivestockinternational.com 5
 laurenrabadi.com 1
 lawresolution.com 32
-learnnew.com 1
 lecture1.kitakama-france.com 2
 leiturasdearuom.com.br 1
 lesbian.com 3
@@ -280,10 +273,10 @@ meowsnpaws.com 128
 merry-ave.com 3
 metalguitargear.com 1
 mewsicmoves.com 33
-mindfullyhealthyliving.com 65
+mindfullyhealthyliving.com 64
 miyukiblog.com 3
 montagnabiellese.com 1
-morimuraseiichi.com 3
+morimuraseiichi.com 2
 moripapa.info 3
 moritzfinedesigns.com 35
 morningcall.center 3
@@ -292,7 +285,6 @@ mouseflow-jp.com 32
 movie.digle.tokyo 3
 muster-folien.de 2
 myouraku.verybestcbp.com 3
-myspirit.tv 1
 nagisagardenblog.blogspot.com 3
 nakahara.jimotomo.info 1
 nanami-k.net 3
@@ -300,7 +292,6 @@ narcity.com 32
 nationwideleads.io 32
 nelsonboschman.com 8
 nenza.net 3
-networthboss.com 1
 neubukow-regional.de 3
 newbrew.com 1
 nikolemarie.com 32
@@ -321,13 +312,11 @@ outdoorlover.hateblo.jp 1
 outlifeexpert.com 3
 overthere.it 1
 p.eurekster.com 568
-parmaks.club 1
 passivewp.com 32
 pdca-accounting.com 3
 perfectideainfo.com 32
 persuasionmaven.com 32
 peta-annwood.au 16
-piccoloperfection.com 1
 pinchmysalt.com 2
 pinfuas.com 1
 pinkgemchallengeblog.blogspot.com 96
@@ -341,7 +330,6 @@ powercouplehabits.com 3
 powerseductionandwar.com 12
 pranarmonia.com 3
 pre.hikaku.tabigeinin.com 1
-pressurewashersmaster.com 1
 prettyismyprofession.com 96
 productanonymous.com 3
 productmommy.blogspot.com 32
@@ -364,7 +352,6 @@ rireki.engawa.jp 3
 rj-robbins.com 2
 robinemmerich.com 32
 ru.krymr.com 16
-runderdog.blogspot.com 1
 runningonhappy.com 3
 ruralsuburbanliving.worstellfarms.com 8
 salsyl.com 96
@@ -394,7 +381,7 @@ sporked.com 32
 sprinkleofcocoa.com 2
 staceypotterauthor.com 8
 starfeet.com 3
-steuer-info-blog.de 3
+steuer-info-blog.de 2
 stockhausen.ch 2
 strangerwithfriction.blogspot.com 1
 sukows.com 3
@@ -409,12 +396,10 @@ tapnet.no 24
 tatsumono.com 3
 teammovies.com 3
 tech-en.andhandworks.com 1
-techalley1.blogspot.com 1
 techcrackblog.com 2
 techhuman.org 512
 techietoys.eu 2
 techticker.net 32
-tentekoday.com 1
 terrablog.com 1
 textileandfashion.com 32
 the-rhapsody.com 4
@@ -434,7 +419,6 @@ thetechworldguru.com 32
 thetourguy.com 1
 thisamericanbite.com 263
 thissimplebalance.com 98
-thriftymommaramblings.com 1
 thrillseekersanonymous.com 3
 thunderdata.com 2
 tkarena.it 1

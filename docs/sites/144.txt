@@ -10,7 +10,7 @@ adibajaigirdar.com 24
 admirableadmin.de 1
 admireyourwatch.com 2
 aichi-date.info 2
-alcoveshome.com 3
+alcoveshome.com 2
 allaboutlabradors.blogspot.com 3
 alumniassociation.mayo.edu 16
 amazingliteracy.net 1
@@ -26,7 +26,7 @@ apollobook.com 8
 apprhythm.co.jp 1
 archbishoplefebvre.com 35
 armelleblog.com 96
-aroundthebeadingtable.com 67
+aroundthebeadingtable.com 66
 art.graceeight.com 3
 artfullyooglebloops.blogspot.com 1
 atafirst.com 32
@@ -80,7 +80,6 @@ ceceliabedelia.com 24
 cellocentral.com 2
 charettetranslations.com 8
 charity21.co.uk 16
-cheapflights.in 1
 cherryblossommindset.com 1
 choosepossibility.com 24
 christenbakken.com 32
@@ -88,11 +87,9 @@ christytuckerlearning.com 3
 cienciaarcana.com 1
 cjbox.net 8
 coachfootballpro.com 3
-coderkids.com 1
 collectpostmarks.com 1
 comicbox.com 7
 comprasporinternet.uy 3
-construcosto.do 1
 cookingislove.lu 1
 creationpeak.com 32
 crockerparkohio.com 1
@@ -100,7 +97,6 @@ crowdfunding-website-reviews.com 33
 crucible4points.com 2
 crystalspower.com 32
 currentaffairs.org 8
-cx-5.noteta.net 1
 dadwhats4dinner.com 35
 damoses.blogspot.com 96
 davieteambuilding.com 1
@@ -129,7 +125,6 @@ escuelasenred.com.mx 16
 eurasiavision.net 1
 everyonediesthebook.com 8
 evinistalon.com 1
-exfreundinzurueckgewinnen.com 1
 expresvu.com 1
 fanser.me 3
 fantasy-hive.co.uk 24
@@ -159,7 +154,6 @@ gold.life-tips.info 3
 gonzalofernosmaldonado.com 2
 graziamagazine.com 16
 greeneyes-fem.com 3
-greensmithnepal.com.np 1
 grtallmadge.com 8
 grtx.jp 2
 gsdtips.com 1
@@ -238,10 +232,8 @@ kojinkaihatu.com 1
 kpcw.org 8
 krph.jp 1
 kurayota.com 1
-kwazadilla.com 1
 lamsonproducts.com 32
 laregionleonesa.com 1
-laurenryanphotography.com 1
 leavethemaptravel.com 3
 lensreview.xyz 3
 letolog.com 3
@@ -261,7 +253,6 @@ lynnhightower.com 8
 m1school.com 3
 machuken.com 1
 macopet.pecori.jp 1
-magicdevices.de 1
 makeeverybodyhappy.org 2
 mariascrivan.com 8
 marvinbyrd.com 3
@@ -292,7 +283,6 @@ motorhomeeurope.com 32
 movingpastdivorce.com 8
 mrbead.co.uk 1
 msbrosoffice.com 3
-muy.info 1
 myguideamsterdam.com 4
 mysterynovellab.com 1
 myucoroom.com 3
@@ -300,7 +290,7 @@ nanj-keiba.com 3
 nasga-stopguardianabuse.blogspot.com 4
 naturaldoping.de 19
 netmassimo.com 3
-netpatient.dk 3
+netpatient.dk 2
 nilkibenitez.blogspot.com 8
 noako-style.com 3
 nodietsallowed.com 33
@@ -352,7 +342,6 @@ reviews.lcdtvbuyingguide.com 3
 rideemtb.com 3
 rikkusora.club 1
 robertgardnerwellness.com 3
-romantimes.org 1
 rotator-cuff-therapy-exercises.com 1
 rottie.jp 3
 ruby.lickert.net 1
@@ -420,7 +409,6 @@ tenmaruco.xsrv.jp 1
 tennis-x.com 2
 teraborg.com 4
 test-comparatif.fr 3
-thailandsnakes.com 1
 thayn.com 32
 theballeronabudget.com 115
 thebestnotes.com 1
@@ -433,7 +421,7 @@ theparentgameblog.co.uk 1
 thepleasantdream.com 3
 therecommends.com 32
 thesaltandsweet.com 3
-thesmarthomesecrets.com 65
+thesmarthomesecrets.com 64
 thespabasin.com 1
 thesurfatlas.com 3
 thetinybook.com 1
@@ -446,7 +434,6 @@ tiendacatolica.org 1
 timashov.fotolandscape.com 16
 tkago.net 3
 to-to-to.me 3
-todaysukiukinews.blog.jp 1
 tomatesasesinos.com 1
 tomlaforce.com 2
 tomssl-proxy.azurewebsites.net 2
@@ -468,7 +455,7 @@ uekenweb.com 1
 ukdiveboy.com 2
 ukemenouter.com 3
 ultimate-hiphop-gear.com 262
-unfairmom.com 97
+unfairmom.com 96
 useful-time.com 3
 valemmich.com 8
 valeriedeasart.com 8

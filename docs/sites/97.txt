@@ -1,13 +1,10 @@
 14blog.net 2
 41music.info 1
-5ml.org 1
 abestguide.com 1
 abovehouse.com 3
 actualitesjeuxvideo.fr 3
 adrianaherranmua.com 1
 adriano.ws 2
-aedelmetaller.dk 1
-affaridanerd.it 1
 agreeable.jp 5
 ahmedalkiremli.com 1
 aiba.livedoor.biz 1
@@ -28,15 +25,13 @@ annax1303.blogspot.com 2
 annewondra.com 4
 antonmansson.com 33
 anwass.de 1
-appliancerepair.us 1
 aprireazienda.com 129
-aquaristclub.co.uk 1
 art-of-the-day.info 130
 asidorodos.blogspot.com 32
 ataru-takarakuji.com 1
 atelier-riri.com 1
 athleisuremag.com 32
-autoexpro.com 3
+autoexpro.com 2
 aw2.alzheimersweekly.com 7
 aynoz.com 1
 ayurmedguide.com 1
@@ -47,7 +42,6 @@ banpei.net 130
 barbarakingsolver.com 8
 baseops.net 3
 basicbooks.uk 512
-be-a-trainer.com 1
 beantobarstool.com 8
 benedikt-geyer.de 2
 bestbook.livedoor.biz 1
@@ -79,7 +73,6 @@ bradfordacademy.org 2
 brainsciencepodcast.libsyn.com 4
 brewence.com 3
 budgetsmadeeasy.com 35
-buenosdiasd.com 1
 busi-base.com 3
 busybeespeech.com 3
 buywine.com 32
@@ -108,7 +101,6 @@ corporette.com 43
 creativecache.biz 8
 creciendoconmontessori.com 3
 crystalhealingforwomen.com 32
-curiousmotor.com 1
 cybergoethe.com 1
 cynthiakremsner.com 16
 daddylawngames.com 3
@@ -118,7 +110,7 @@ damimi.work 1
 daromainviaggio.it 128
 dasbethviajera.com 3
 dayhawk.net 2
-deerhuntingguide.net 67
+deerhuntingguide.net 66
 denki0learn.com 1
 designkoneko.com 1
 deus-ex-machina-ism.com 1
@@ -129,7 +121,6 @@ djchie.com 1
 doingmaths.co.uk 1
 dpm-pcp.com 3
 dreambear.biz 3
-eco-globe.com 1
 econaseikatsu.com 3
 ehon-world.blogspot.com 3
 elblasco.blogspot.com 1
@@ -187,7 +178,6 @@ hanagakibugaku.com 1
 hanatane.info 3
 hangrywoman.com 33
 happy-fx.com 3
-hashtagmomfail.com 1
 hasti.de 1
 hatke.com 1
 hauptstadtgarten.de 131
@@ -197,7 +187,6 @@ homemadeandhappy.com 3
 homesweethomebirth.com 32
 horrorlasagna.com 3
 hosoblog.com 3
-howtofinda.com 1
 huisummit.com 2
 hydroponie.de 2
 i-learner.edu.hk 16
@@ -240,7 +229,6 @@ kitamura-shikaiin.com 3
 kitchendeets.com 1
 kjvonline.org 1
 kkarenism.com 35
-kobatone.com 1
 konozama.jp 1
 kristenradtke.com 8
 kudolacieko.net 1
@@ -287,7 +275,7 @@ medienmilch.de 128
 medievalknighthelmet.com 32
 medrot.com 1
 melos.media 3
-merinowoolrocks.com 33
+merinowoolrocks.com 32
 metaphysicssecrets.com 1
 mhreport.com 3
 michaellewiswrites.com 8
@@ -312,12 +300,10 @@ naughtscrossstitches.com 16
 navgenmedia.cl 32
 navicon.jp 7
 nerdscoop.com 1
-nicholekay.com 1
 ninkatu.tokyo 3
 nolala.com 1
 notre-maison2018.com 3
 novo-media.ch 32
-nudenailpolish.com 1
 nuviewtalmud.blogspot.com 1
 nwchess.com 32
 o-tannentraum.de 1
@@ -339,7 +325,6 @@ parentingadhdandautism.com 32
 paris-plomberie.com 3
 parklifedc.com 3
 peachtree-online.com 8
-pelotesetcompagnie.fr 1
 petit-abricot.com 1
 petsandfins.com 1
 philipkennicott.com 8
@@ -355,7 +340,6 @@ practical-mom.com 3
 productivyou.com 3
 quizx.net 1
 rafemartin.com 8
-raspberryvodka.com 1
 ravikiran.com 2
 rebeccahogue.com 1
 redlighttherapytanningbedreviews.com 3
@@ -364,7 +348,7 @@ rishisavera.com 32
 robertloerzel.com 8
 ronworld.net 2
 rtcrafty.com 1
-rushprnews.com 257
+rushprnews.com 256
 ryota2020.com 1
 sabreen.squarespace.com 16
 safiyecan.de 2
@@ -375,7 +359,6 @@ salentointasca.it 128
 salon.com 47
 samanthaschuerman.blogspot.com 99
 samuraippc.com 16
-sanganakauthority.com 1
 sarahtalbert.com 3
 saramayer.com 32
 sbcvoices.com 3
@@ -393,7 +376,6 @@ shinosedori.com 3
 shootinguy.com 64
 shop.diypartymom.com 32
 simpleexcel.com 1
-simplelivingmama.com 1
 simplelove.co 3
 simplyoishii.com 1
 skygirlnovel.com 1
@@ -411,11 +393,8 @@ spotlist.fr 64
 stacieflinner.com 32
 stadler-markus.de 2
 stanleybtrice.com 8
-start-seite.at 1
-startreviewshere.com 1
 stephaniekallos.com 8
 stephenlong.net 8
-stevenmeehan.com 1
 strengthessence.com 3
 suigin.com 3
 suzannepickettmartinson.com 3
@@ -430,14 +409,14 @@ teaandfog.com 8
 tekstannonce.dk 128
 teleradioe.eu 1
 teu-sado.d2.r-cms.jp 1
-thedallasgarden.com 35
+thedallasgarden.com 34
 thedisciplemakingparent.com 7
 thehandycamper.com 3
 themommyisland.blogspot.com 1
 thermostat7.fr 3
 theshadesofu.com 2
 theuglymoments.blogspot.com 256
-thirtyhandmadedays.com 107
+thirtyhandmadedays.com 106
 thisisleslyn.com 3
 thomasdoyle.net 8
 thresholdsarchive.org.uk 528
@@ -463,8 +442,6 @@ tudienviet.com 1
 ukpoints.com 35
 uncomplicate.blog 1
 uptone.blogspot.com 1
-urbancowgirllife.com 1
-valigia365.com 1
 vehiclecheck.ca 3
 vernonews.com 32
 victorianoe.com 10

@@ -1,7 +1,6 @@
 100jamesbond.com 1
 143diecastmodels.co.uk 1
 1joneslane.com 64
-365768.us19.myftpupload.com 1
 aapeducation.com.au 2
 africanholisticseattle.org 4
 agriturismosantopietro.it 160
@@ -58,7 +57,6 @@ breakingfootball.com 32
 brendanduffybooks.com 8
 bridgnorthfestival.org.uk 1
 bsugarmama.com 33
-bumpnbounce.com 1
 bytesize.me 96
 cafeyarepas.com 1
 camelliaviolet-blog.com 1
@@ -100,7 +98,6 @@ cultgate.hatenablog.com 1
 curagoapp.com 1
 cursodeinstalador.com 1
 cyber-tech.com 1
-cyberfastcrypto.com 1
 dalecorvino.com 8
 darkcoding.net 3
 debbiesdigest.blogspot.com 2
@@ -174,7 +171,7 @@ hack.lenotta.com 1
 hajimete-taiwan.com 3
 hakodatezin.com 2
 halfbakedmedia.com 32
-halfpricesoft.com 3
+halfpricesoft.com 2
 halohaloblog.com 3
 hamradioinsights.com 3
 handgatheredhome.com 3
@@ -203,17 +200,15 @@ impactoseo.com 32
 indianconstructionindustry.com 2
 innovationsautointeriors.com 3
 insidepractice.co.uk 32
-intech.am 1
 investormint.com 35
 it.touchstone.jp 1
 italkaboutmoney.com 3
 itimbiri-sika.blogspot.com 1
-itsallyouboo.com 1
 itsusamade.com 32
 jakobswegkuestenweg.eu 3
 jamesward.com 1
-jamieo.co 3
-janiebolitho.websandblogsforwriters.com 3
+jamieo.co 2
+janiebolitho.websandblogsforwriters.com 2
 jaredmccormack.com 8
 jasonselk.com 8
 jasonwatmore.com 2
@@ -225,7 +220,7 @@ johnbmarch.com 2
 johnfdoherty.com 2
 jolynnraymond.com 1
 jordialonso.com 1
-juliusk9harness.com 3
+juliusk9harness.com 2
 justcallmedee.com 96
 justthetrip.com 2
 kamino.blog 2
@@ -235,17 +230,13 @@ karsta-synnatzschke.de 1
 karsten-kettermann.com 2
 katielazo.com 8
 kazumimiyamae.net 3
-keibakeibakeibakeiba.seesaa.net 1
 keiichi08.net 2
 keiraandrews.com 1
 kelifowler.com 1
 kitpasart.jp 1
-kittykrafty.com 1
-knifeden.com 1
 knowledge-warehouse-clear.com 1
 kobanzamesyumibakuhatu.com 3
 kokusaigakkai.cocolog-nifty.com 1
-kuronekozizinikki.seesaa.net 1
 lama-ai.com 1
 lamotoclassic.com 1
 lascheratlarge.com 8
@@ -293,7 +284,6 @@ michis-seiten.de 1
 mihomidwife.com 3
 mikelwisler.com 24
 millhornfarmstead.com 39
-minimalistguy.net 1
 minuteconso.com 1
 mitikusazukan.com 1
 mizokei.xsrv.jp 1
@@ -303,12 +293,11 @@ moneycold.com 2
 moriguchishota.com 1
 moriyamakenichi.com 1
 motorrad-headset-test.de 3
-motorvehiclehq.com 3
+motorvehiclehq.com 2
 mr-dish.com 1
 mspopo.com 1
 mtg-story.com 3
 mumadesign.net 3
-murston.com 1
 mycampaigncoach.com 2
 myfrankblog.com 3
 mypennywiselife.com 3
@@ -322,7 +311,7 @@ neta8.com 2
 new-asian-writing.com 1
 newdognewtricks.com 3
 newsite.susanjoyfultable.com 18
-nextbigideaclub.com 11
+nextbigideaclub.com 10
 nextcoffee-life.com 2
 nezumiworld.blogspot.com 37
 no-tice.me 32
@@ -377,7 +366,6 @@ s-lifeproject-kuma.biz 3
 sahajbooks.org 512
 saint-amand.fr 1
 saioblog.com 1
-sakurathanks.com 1
 samenspender-info.de 1
 sandripple.com 2
 santuariolunar.com.br 3
@@ -388,7 +376,7 @@ sazano123.com 2
 scoopy.org 2
 scribblebubble.net 1
 seaver.com 1
-seevanessacraft.com 99
+seevanessacraft.com 98
 selfproclaimedfoodie.com 96
 shannahswan.com 8
 shipsandviolins.com 32
@@ -431,7 +419,6 @@ teen-diabetes.com 1
 temoicka.over-blog.com 3
 terada-family-clinic.jp 1
 terrasbookshelf.com 1
-terwilligerproductions.com 1
 thearmedape.com 2
 theblacklist.net 3
 theboldphd.com 3
@@ -447,7 +434,6 @@ theoryandpractice.org.uk 16
 theprimverse.com 3
 therishabhjain.com 32
 thesedogdays.com 3
-theusbport.com 1
 thewritelife.com 34
 thinkglobal321funding.com 32
 thoughtfulminds.org 2
@@ -481,7 +467,6 @@ waechtersbach-regional.de 1
 waffleflower.com 64
 wakeupandeat.com 32
 wakumon.com 3
-walesgold.com 1
 wandagisela.com 35
 warotan.com 1
 weallbe.blogspot.com 3

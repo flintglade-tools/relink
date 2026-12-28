@@ -25,15 +25,12 @@ anaispince.fr 1
 angel.abrilruiz.es 2
 angelaanimates.com 8
 aplusfirsties.blogspot.com 1
-appliquetime.blogspot.com 1
 aquaturtlium.com 2
 arkmemo.blogspot.com 1
 associazionenuovagenerazione.it 1
 australia-life-travel.com 1
 authormag.com 3
 avni-touch.com 19
-balconettebra.com 1
-bandschleifer-kaufen.eu 1
 bar-times.com 1
 baristakyoro.com 3
 basecamp.com 8
@@ -77,7 +74,6 @@ chameleonblog.de 1
 chasetwilliams.com 2
 cheatcodeslab.com 32
 cheezepie.com 1
-chefparttime.com 1
 chibi-kuma.com 1
 chinookupdate.blogspot.com 8
 cindygerard.com 8
@@ -95,14 +91,13 @@ creekdontrise.com 2
 ctb.dev01.myzone.tech 1
 cucinaregionaleitaliana.it 3
 culturekids.fr 1
-cupofjo.com 367
+cupofjo.com 366
 dailyartmagazine.com 8
 david.burke.nyc 1
 davidholmes.net 5
 dawnbrazil.blogspot.com 8
 de.nexvoo.com 32
 deichselbox24.de 3
-design-peak.com 1
 detoxingwithdani.com 33
 diced.jp 1
 dietoneday.com 3
@@ -136,13 +131,11 @@ estherdonkor.de 2
 everyday-daikichi.com 1
 expedicoesemfamilia.com.br 3
 explorehr.org 2
-fahimta.ng 1
 familypets.net 1
 fanappticos.com 1
 fantaghiro23.blogspot.com 16
 fantasy.cynorpg.com 2
 farmernick.com 24
-fatcityturntables.com 1
 fatlipcollective.com.au 64
 fisherwan.jp 3
 floliving.com 20
@@ -151,7 +144,6 @@ foolsmag.com 8
 forumspark.net 32
 fourwhitepaws.net 3
 francescobussi.com 128
-franzitegrips.com 1
 frenchiejourney.com 99
 ftcollinsmartialarts.com 4
 fumitakablog.com 3
@@ -167,7 +159,6 @@ glasshalffull-kim.blogspot.com 96
 globalanimal.org 3
 globalhealingexchange.com 1
 gosign.jp 1
-grallim.com 1
 grammarphobia.com 2
 greenlightpt.co.uk 3
 grillbots.com 34
@@ -187,7 +178,6 @@ holiday60.com 1
 holoborodko.com 2
 holosrc.com 1
 home-styling.blogspot.com 3
-homedesigningguide.info 1
 i-marineapps.blogspot.com 4
 ibrokethecomputer.com 2
 idislikeyourfavoriteteam.com 1
@@ -262,7 +252,6 @@ matthewmosher.com 4
 mattmcalister.com 2
 matze-man.de 2
 media.caracal.jp 1
-medrevcomplete.com 1
 melodylaneinspired.com 64
 mikatani.com 3
 mikedauplaise.com 1
@@ -295,7 +284,6 @@ neko.dg-works.jp 1
 nekogohan.net 1
 netflixbestshows.com 1
 neurospicynonsense.com 32
-newsntipsbyme.com 1
 nextlevel.coach 3
 nicheinabox.com 32
 niconicohappy.com 1
@@ -322,7 +310,6 @@ pandamensional.com 24
 papamama-soccer.net 3
 parcours-performance.com 2
 pashtriku.org 32
-paso.iroiro.jp 1
 pastorandrews.org 3
 patriciabracewell.com 8
 pea-nut.net 1
@@ -330,11 +317,9 @@ penguin-style.net 1
 pensierospensierato.net 1
 physicaltherapy101.net 1
 planetnaturopath.com 32
-plantproteins.co 1
 playhalloweengames.com 32
 positive-hiking.com 3
 positiveleepeilin.com 16
-potty.app 1
 prof-nine.com 3
 prophetischemedizin.de 3
 quentintarantino.de 2
@@ -354,7 +339,7 @@ russia.yuru-lilas.com 2
 sahrishery.com 32
 saitouhitori.net 3
 salala.de 3
-samsplaces.com 35
+samsplaces.com 34
 sante-en-main.fr 2
 sas-and-r.blogspot.com 2
 sayuri-lily.com 1
@@ -402,10 +387,9 @@ tentoonstellingen-duitsland.nl 2
 thaisafrank.com 8
 thatsmovietalk.com 3
 theangryteddy.com 3
-thebeginnersreef.com 1
 theblogmetrics.com 32
 thecozyknot.com 96
-thehandymansdaughter.com 67
+thehandymansdaughter.com 66
 thelittlestfunk.blogspot.com 1
 therasoirecipes.com 1
 thesimpleclassroom.com 3
@@ -424,7 +408,6 @@ topdogblog1.blogspot.com 32
 totonote.com 3
 toyobi.com 1
 travelherstory.com 32
-travelmusketeers.com 1
 trybysell.net 32
 tryitaly.com 128
 tsumitsumi.com 3
@@ -447,7 +430,6 @@ vitacorio.com 2
 voidcoders.com 32
 vsf.credittuuhan.yukihotaru.com 1
 vwt3.net 2
-washcochronicle.com 1
 washingtonlawfirm.blogspot.com 1
 wavyhaircarer.com 64
 waynekoestenbaum.com 8
@@ -460,7 +442,7 @@ whatallsay.com 32
 whatwillittake.com 8
 whisky5.com 3
 willowtreepottery.us 8
-windbridgeinstitute.com 5
+windbridgeinstitute.com 4
 womensmillionaire.com 3
 wrenchguru.com 1
 writeordiearchive.com 24

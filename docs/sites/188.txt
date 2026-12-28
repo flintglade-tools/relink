@@ -9,7 +9,6 @@ alarm-magazine.com 2
 alexisjae.com 32
 alisontreat.com 3
 alltag-und-krieg.de.tl 132
-allthingsrabbits.squarespace.com 1
 alysserenee.com 1
 amandaspoos.com 32
 ame-plus.net 96
@@ -32,7 +31,6 @@ aznpopculture.com 1
 b-i-zen.com 3
 backyardpests.com 3
 baluverxa.com 1
-baptistdeception.com 1
 beagle-contrabass-ega8.squarespace.com 32
 beaute-vanite.blogspot.com 128
 becausefictionpodcast.com 2
@@ -40,14 +38,12 @@ bedasso.libsyn.com 32
 belove.co.jp 1
 bendorf-regional.de 1
 benmattlin.blogspot.com 3
-bestbookbuys.com 1
 beyondbasicsphoto.com 3
 biggreenhq.com 32
 blog.andreamatranga.net 1
-blog.ilantee.com 3
+blog.ilantee.com 2
 blog.sulky.com 35
 bluemountainsinsider.com 2
-bomquilts.com 1
 book.japan-b-i.com 3
 boom-boomer.net 1
 bovinasrl.it 160
@@ -83,10 +79,9 @@ cnas.org 515
 cocktaildilibri.globewanderin.com 1
 cocktailitalia.it 2
 coffeetime.freeflarum.com 1
-collagen.fish 1
 collectiq.de 3
 coloradowolfreintroduction.com 8
-comeonovershow.com 33
+comeonovershow.com 32
 condom-osusume.com 1
 confectionalism.com 35
 coolwisdombooks.com 3
@@ -105,7 +100,7 @@ dawnboweribclc.com 32
 ddpyoga.com 536
 decorarhogar.es 131
 deguapas.com 128
-designbump.com 129
+designbump.com 128
 dglm.blogspot.com 8
 dialna.fr 2
 digxdug.com 3
@@ -127,13 +122,11 @@ elizabethotten.blogspot.com 2
 ellibellescorner.com 99
 embodypleasure.org 33
 emilyzisman.com 8
-energystarroof.com 1
 entanow.com 1
 eriklarsonbooks.com 8
 eslgold.net 1
 everyhometech.com 99
 evidence-basedmommy.com 99
-evidentpress.com 1
 fashion.xn--u9j791gy04bekaj9viuip1e.com 1
 fashionstudiomagazine.com 3
 fcracer.com 3
@@ -142,9 +135,8 @@ fisioterapiarubiera.com 2
 floridaliquorcoop.com 1
 flyfishingwisconsin.com 1
 fondelabo.com 3
-foxandhazel.com 99
+foxandhazel.com 98
 friteusesanshuile.info 1
-fucknsa.eu 1
 funandeducationaltoysforkids.com 1
 funeralhelper.org 7
 funwithkidsinla.com 33
@@ -172,17 +164,15 @@ hannari-sedori.com 1
 happypotfarmer.com 3
 healmyshame.com 8
 healthandwellnesstimes.com 2
-healthclot.com 1
 hearthealthyrecipes.com 3
 heatherfarris.com 32
 hecken-pflanzen-kaufen.com 3
 heroine.cz 8
 highandliftedup.com 3
 hippieonholiday.com 32
-hookandcord.com 1
 hoshi-tarot.com 3
 housegears.net 3
-household-decoration.com 5
+household-decoration.com 4
 how-to-wordpress.de 2
 howtoremoveblackmold.com 32
 hundefunde.de 3
@@ -237,7 +227,6 @@ literaturfreunde-costa-blanca.com 3
 little-hands.fr 1
 livethrivetravel.com 32
 logisticsworld.org 5
-longboardenvy.com 1
 losproductosnaturales.com 1
 lovefromlizi.com 64
 lovemypizza.com 3
@@ -320,7 +309,6 @@ quotes.jp 1
 qwa.hikaku.tabigeinin.com 1
 qzemi.com 3
 radicle.site 2
-randomrob.net 1
 rbdblog.com 96
 realmadrid-futbol.com 1
 reddotblog.com 7
@@ -333,7 +321,6 @@ restlessbooks.org 8
 review.net-meme.com 3
 rinaarts.com 16
 ritikagulati.com 1
-road-trip-usa.com 1
 rodeni-blog.com 1
 rosannanafziger.com 8
 royalbaconsociety.com 2
@@ -343,7 +330,7 @@ sapkowskibooks.com 8
 saptswargyan.in 3
 sarahperryauthor.net 8
 saramaneblog.com 1
-saycampuslife.com 3
+saycampuslife.com 2
 scbwieasternny.org 8
 scontofelice.it 3
 scrappapercircus.com 32
@@ -361,7 +348,6 @@ shop.nadovim.com 2
 silly-fanpage.de 129
 simonplumbe.co.uk 1
 simplehealthytasty.com 39
-singularbold.com 1
 skatesetups.com 1
 smartbusinessrevolution.com 258
 sparklebox.co.uk 3
@@ -396,8 +382,6 @@ thefoundrytheatre.org 8
 theheandsheshow.com 3
 themillennial.it 3
 thepcap.org 3
-theskullandsword.com 1
-thesurrealist.co.uk 1
 tilitnyc.com 32
 tim-worischek.de 1
 tire-navigator.com 2
@@ -431,7 +415,6 @@ wafflemama.uk 3
 wan.or.jp 2
 waterservermax.com 2
 wearewhitefox.com 16
-wefitindia.com 1
 welches-hdmi-kabel.de 3
 westmenlights.com 32
 whatwedidinmutual.blogspot.com 3
@@ -439,8 +422,7 @@ whitewitchgrimoire.com 1
 whitewolfpack.com 3
 wicwas.com 2
 wifi-gyungyun.com 3
-wikitechgo.com 1
-workanywherenow.com 33
+workanywherenow.com 32
 workingstiffs.blogspot.com 8
 www4.airnet.ne.jp 1
 xn--z9j505mskeww6bsgg.com 3

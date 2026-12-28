@@ -22,11 +22,10 @@ alice2010.blogspot.com 2
 alitaliyanews.com 1
 allesgelingt.de 2
 allisonschrager.com 8
-alliumsativum.com 1
 alpaca76.com 1
 amandalynnpetrin.com 32
 amazing-k.net 1
-amazonjp.ldblog.jp 3
+amazonjp.ldblog.jp 2
 analyzify.com 32
 andiethegreenqueen.weebly.com 96
 angelamcconnell.com 2
@@ -98,7 +97,6 @@ csamuel.org 2
 customer3d.com 2
 cyber-reviews.com 32
 dac-japan.com 1
-daichinoudon.com 1
 dambolenagroup.com.ar 16
 danhaesler.com 16
 danielemurgia.com 1
@@ -113,7 +111,7 @@ dianechamberlain.com 8
 dietogades.blogspot.com 1
 dmvlife.com 1
 dreamhost.com 32
-drjohnhutchisonhall.com 25
+drjohnhutchisonhall.com 24
 e-karbe.com 3
 eaiferias.com 130
 eandtheks.com 3
@@ -130,7 +128,6 @@ emile-henryusa.shop 32
 enuzufactory.com 1
 ericaferencik.com 8
 es.laxgoalierat.com 3
-es.packetlosstest.com 1
 essense-of-life.com 1
 essexthinker.com 3
 evelester.com 16
@@ -152,7 +149,6 @@ francelecture.net 3
 franciscocardoso.com 2
 fun-kids-toys.com 3
 funology.com 3
-gadgetnutz.com 1
 gamewota.com 2
 gayleforman.com 8
 gentlechristianmothers.org 3
@@ -183,8 +179,6 @@ homelization.com 3
 hopscotchinteractive.com 1
 hori-tec.net 2
 houseupdate.my.id 3
-howtobeachildrensbookillustrator.com 1
-howtoremoveit.info 1
 howtostopgrinding.com 1
 hudsonfarmhouse.com 35
 huehnerauge-entfernen.de 3
@@ -201,7 +195,6 @@ inspiredlifepublications.com 1
 investorsfriend.com 1
 iran.org 2
 irishseashipping.co.uk 1
-islandflyer.com 1
 islandgirlblog.com 2
 italiacaritas.it 16
 iwasadaiki.com 3
@@ -263,7 +256,6 @@ marimocafe.blog.jp 3
 mark7-molting77.com 3
 markpeterhughes.com 8
 maronyan1115.com 3
-matoky.co.il 1
 megane88blog.com 1
 melledubndidu.over-blog.com 128
 memoryskills.blogspot.com 1
@@ -282,33 +274,25 @@ musicholic.jp 1
 naberium.com 1
 naughtylifestyleguide.com 7
 neje.shop 32
-news.yuu-design.com 1
-nightshademedia.com 1
 norikoe.net 3
 nottedisanrocco.it 32
 nrblog.fr 3
 nsolceo.com 3
 nw-style.com 1
-obxstuff.com 1
 occlecco.com 128
 odariko.com 3
 oggidoveandiamo.com 1
-organiccrumbs.com 1
 otdmc.com 1
 otfcgroup.com.au 16
-ourfamilyrecipebox.net 1
 ourhouseonthecorner.blogspot.com 3
 paleoyoda.grum.com 2
-paperbirdtek.com 1
 paradise-found-in-maui.com 1
 passportsymphony.com 65
 pcskatingfan.com 3
-peche-sans-killer.blogspot.com 1
 perimenopause.help 96
 pilgrimwr.unitingchurch.org.au 16
 pinkfluffyhearts.blogspot.com 20
 pixelnerds.es 129
-plantarfasciitisrunner.com 1
 planyourband.com 3
 plcseigyo.com 1
 poolcleanerlab.com 1
@@ -324,7 +308,6 @@ produktchef.de 1
 project-ml.de 2
 proudlyserving.com 2
 quemeanswhat.com 3
-raisedtowalk.org 1
 rampssmallbusinessmarketingplan.com 3
 randoennord.fr 1
 reading-glasses.work 3
@@ -349,7 +332,6 @@ shuya.jp 3
 simonstephenson.com 8
 simple-car-answers.com 7
 simplyandnaturally.com 3
-siouxlandfamilies.com 1
 sixfiguresunder.com 35
 skume.net 1
 slimmecentenvoorstudenten.nl 128
@@ -357,7 +339,6 @@ smartyardguide.com 3
 smokyhillslabradors.com 32
 snowmobiles.org 32
 softwarecraftsperson.com 1
-solenval.fr 1
 sora3psuke3.com 3
 southernfellow.com 35
 sp.ch.nicovideo.jp 3
@@ -390,7 +371,6 @@ tarcoon.me 3
 tatai.mom 3
 techarea.in 35
 telesinstore.com 2
-terrymcfly.com 1
 test.naturalcomfortkitchen.com 3
 test.sdgslocal.jp 1
 test002.test-jp.work 1
@@ -425,7 +405,6 @@ unasicilianaincucina.com 2
 uprisingreview.com 3
 urushikurihara.com 1
 vacationvinyl.com 3
-verdampfer-test.de 1
 victoriaalexander.com 8
 virginiasolesmith.com 8
 vivaveltoro.com 35
@@ -440,7 +419,6 @@ wellaggio.com 128
 wendythesuperlibrarian.blogspot.com 1
 whittakerchambers.org 4
 windowsreinstall.com 36
-wineryplacez.com 1
 woodwerks-usa.com 1
 wordpro.net 32
 words.omuch.net 1

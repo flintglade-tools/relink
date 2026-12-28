@@ -45,7 +45,6 @@ atherbeg.com 3
 audio.nfjapan.com 1
 audiostream.com.br 32
 autismrunners.com 8
-awesomeplaces.org 1
 ba-muroru.com 1
 balletclip.com 3
 basilist.jp 6
@@ -78,7 +77,6 @@ bookbangs.com 19
 bookbloggerparadise.blogspot.com 24
 bookworm1858.blogspot.com 24
 bpbaby.com 2
-bugzoo.com 1
 burtonsmediagroup.com 3
 business.reddit.com 32
 buttonsandbling.blogspot.com 96
@@ -106,7 +104,6 @@ clara-clinic.com 1
 claybonnymanevans.com 8
 clearwaterproject.info 1
 clintflickerlettering.blogspot.com 3
-clipsit.net 1
 coco-cala.com 1
 coder-memo.com 3
 cohpodcast.com 4
@@ -114,7 +111,6 @@ coilyqueensrock.com 5
 colorgeekchic.com 2
 commonsenseliving.com 3
 communication-profonde.com 2
-computerlaunch.com 1
 conceptblogger.com 32
 cookingwithcarlee.com 96
 creativesleep.com 32
@@ -134,7 +130,6 @@ desertculinary.blogspot.com 2
 desktop-documentaries.com 3
 diary.teawithdress.com 1
 digitalmarketingextreme.com 32
-discountheatpumps.com 1
 diskant.net 4
 dkurashima-photo.com 1
 doctor-dr.com 3
@@ -145,7 +140,6 @@ douglasgerber.com 8
 dr-silva.com 1
 dstress.com 1
 e-radiotv.org 2
-ebtravels.com 1
 edwardkelseymoore.com 8
 effectivearticulation.com 32
 elektroauto-zoe.de 3
@@ -153,7 +147,6 @@ ellenmatis.com 3
 englishengish.com 3
 enneagrammaine.com 2
 equestriadaily.com 96
-ernieball.de 1
 excelmadeeasy.com 3
 exploringdatablog.blogspot.com 4
 extramoneyblog.com 32
@@ -161,7 +154,6 @@ f1.lv 1
 fab4free4all.com 1
 faithfulfriends.online 1
 familyontour.es 1
-fashionjewelries.com 1
 fastinglane.com 3
 feelingnifty.com 3
 feelshuman.com 8
@@ -215,7 +207,7 @@ independent-studying.com 1
 indoor-gardener.com 259
 infopinione.it 1
 infovacay.com 32
-inspirelivelove.com 3
+inspirelivelove.com 2
 interiorista.es 1
 intuition-physician.com 104
 iontb.com 1
@@ -256,13 +248,10 @@ kotobagake.com 3
 koukasnote.com 3
 kristenweaverblog.com 32
 kydream-wellife.com 1
-lasaucykitchen.com 1
-lastgreatroadtrip.com 1
 latroussedesmaitresses.com 3
 laughingkidslearn.com 3
 le-japon.net 1
 leaningtowardwisdom.com 35
-lesdelivres.com 1
 letrasdeencuentro.es 2
 lfmomc.com 1
 libertylancer.com 3
@@ -306,7 +295,6 @@ mollywoodframes.com 3
 motherspride-jackie.blogspot.com 16
 mouseandsparrow.com 32
 movieoutline.com 2
-mrcastiron.com 1
 multicoloreddiary.blogspot.com 16
 muscle-hypertrophy.com 3
 musicstrong.com 7
@@ -344,7 +332,6 @@ parentportfolio.com 35
 passingdownthelove.com 99
 peekingbetweenthepages.com 24
 petdisputes.blogspot.com 7
-petfriendlyraleigh-durham.com 1
 petpedia.net 2
 petpuja.org 3
 pizzaelievitati.com 33
@@ -367,10 +354,8 @@ r-usachan.com 3
 rachaeldenhollander.com 8
 racheldoesstuff.com 8
 rakchaang.com 3
-ravenhawkendeavors.com 1
 rebeccagrabill.com 9
 redberrydeals.com 3
-reginadenisethomas.com 1
 reimaginingcapitalism.org 8
 reviewsfromabookworm.blogspot.com 19
 ro.insidebrussels.be 1
@@ -413,7 +398,6 @@ stagesoflifemedicalinstitute.com 1
 staging.talknsave.net 2
 starwarsbookclub.com 50
 steveriggins.net 1
-stlwithkids.com 1
 storybookcastle.com 1
 strugglecare.com 8
 sub.art.br 3
@@ -430,7 +414,7 @@ templeasylum.com 1
 theamericanhomemaker.blogspot.com 1
 thefinnchronicles.com 8
 thekasaantimes.news 32
-thekitchenismyplayground.com 3
+thekitchenismyplayground.com 2
 themomsidehustle.com 32
 themundanemoments.com 32
 thenazareneway.com 1
@@ -443,18 +427,15 @@ tinybabies.com.sg 16
 tinyshinyhouseonwheels.com 3
 tklandphoto.com 3
 tomkenemore.com 1
-tor-e-tokka.com 1
 tornaderousse.com 64
 trockenlegung.team 1
 trpg-yaruo.com 3
 trump47.ca 1
 trustablegold.de 128
 tsukumorik.com 3
-tsuribito.club 1
 tsw.it 16
 tt-01.com 3
 ukulele.jp 3
-ultimatehomeworkoutplan.com 1
 ultimatesidehustlebook.com 3
 unleashedminds.com 32
 uscubapolitics.com 4

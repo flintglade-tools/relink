@@ -2,7 +2,7 @@ a-hack.com 1
 a-wass.org 3
 a2zstores.com 1
 abeastinajungle.com 2
-aboutmeditation.com 33
+aboutmeditation.com 32
 ace.top.momijioroshi.com 1
 achieve.stalinkay.com 3
 aculturalmess.com 1
@@ -67,7 +67,6 @@ canadianmilitaryhistory.ca 3
 cankatsu.jp 1
 capitalqventures.com 3
 casamstudio.com 3
-caseydurango.com 1
 cateberry.com 8
 certificazionece.it 1
 chadd.org 4
@@ -97,7 +96,6 @@ designer-base.com 3
 deskgurus.com 3
 devsdaily.com 1
 df.eu 32
-dianarambles.com 1
 diaverge.com 4
 discountsun.de 4
 diy-audiospeaker.sub.jp 1
@@ -157,7 +155,7 @@ hayleymorton.com 16
 hcg-stoffwechselkur21.de 3
 hellomay.com.au 16
 hentaikid.com 1
-heyitscarlyrae.com 9
+heyitscarlyrae.com 8
 hiddenmickey.jp 3
 hideki1997.stars.ne.jp 1
 hippocrenebooks.com 8
@@ -165,9 +163,8 @@ hiwtsi.uk 64
 holoholog.com 3
 homeschoolson.com 3
 honey-pi.de 1
-horizonsflutestore.com 1
 housingchronicles.com 5
-houstonlawngames.com 97
+houstonlawngames.com 96
 howtodoitfrugally.com 1
 humanflight.de 1
 iamharry.net 2
@@ -179,10 +176,8 @@ incrementalmente.com 16
 independentauthornetwork.blogspot.com 9
 indi.ca 16
 indiespark.org 1
-inflatablesguide.com 1
 instagifts.co 1
 intuitivetransformations.net 4
-inventionaday.com 1
 ishtamercurio.com 8
 isitedirectory.com 32
 jameslovegrove.com 24
@@ -196,11 +191,10 @@ jflr.ut.ac.ir 16
 joemeisel.com 8
 jonjolly.com 7
 jpnanimenews.com 1
-jr0gfm.rogumi.net 1
-judykwalker.com 9
+judykwalker.com 8
 juliehallonline.com 32
 justfurlaughs.com 1
-justmevibing.com 97
+justmevibing.com 96
 justwilliamsluck.blogspot.com 19
 kainyc.com 8
 kaippally.com 7
@@ -216,7 +210,6 @@ kazenoto.com 3
 kezu.com.au 16
 kihsoti.com 1
 kijunhou.com 1
-kilroywashereshop.com 1
 kinotake.blog 3
 kjj.yousi.suki-ari.net 1
 knittingforprofitreview.com 35
@@ -229,7 +222,6 @@ laurajoylloyd.com 8
 laurenshockey.com 8
 lavoroeamore.cocolog-nifty.com 3
 learningprogramming.net 1
-leech.com 1
 lifeinfirstgrade1.blogspot.com 3
 lifeplan-nenkin.com 1
 lighttheworldnow.com 3
@@ -247,11 +239,10 @@ lpsnyder.com 528
 lrundich.de 32
 luislorenzo.me 2
 luxegather.com 3
-m.tingtingchen.com 1
 madresdesterradas.es 1
 magnetdirectory.com 32
 majormusthaves.com 3
-makesauerkraut.com 9
+makesauerkraut.com 8
 makeyourownrabbithole.com 16
 marimancusi.com 8
 maryannelim.com 5
@@ -268,7 +259,6 @@ mikesalsbury.com 3
 misakiharada.com 3
 missfunkynatty.com 16
 mizukusasuisou.com 3
-mobymotionblog.com 1
 moja-base.com 1
 mommyofmayhem.com 3
 motorcitymuckraker.com 4
@@ -281,7 +271,7 @@ myapplegadgets.com 1
 mycreativelyrandomlife.blogspot.com 48
 mygiveonthings.com 1
 myjoyfulmoments-kaym.blogspot.com 96
-mylivecamshows.com 3
+mylivecamshows.com 2
 mynameiskalam.com 32
 mysistersays.co 8
 mywptips.com 32
@@ -305,7 +295,7 @@ oxy.sale.suichu-ka.com 1
 ozakit.o.oo7.jp 1
 packapop.com 32
 pahalgam.com 1
-painawaydevices.com 33
+painawaydevices.com 32
 palmbooksjournal.blogspot.com 16
 papertraildiary.com 16
 pattitemplerocks.com 8
@@ -316,7 +306,6 @@ pharmacyjoe.com 35
 pierre-philippe.blogspot.com 1
 pinnacle7.com 32
 plannerandpaper.com 2
-portcityauction.com 1
 pressblog.uchicago.edu 8
 preventionaus.com.au 16
 pridefightingchampionshipstribute.com 3
@@ -336,7 +325,6 @@ rookiemoms.com 103
 rovsun.com 32
 rowenacherry.com 8
 roychristopher.com 8
-rustysramblings.com 1
 rydersisters.recipes 4
 s-navi.info 3
 sarahbundy.com 160
@@ -362,7 +350,6 @@ sougaku.com 5
 soundproofadvice.com 3
 spirit-online.de 2
 spirituelles-magazin.de 3
-splashnewsonline.com 1
 sportathlete.de 2
 sportscamonline.com 3
 sribuana.blogspot.com 1
@@ -395,7 +382,7 @@ theblissfulmind.com 33
 theglutenfreeguides.com 1
 thegoodhuman.com 67
 thehomecocktail.club 2
-thenumberonemattress.com 35
+thenumberonemattress.com 34
 theoldie.co.uk 512
 thephototourist.com 1
 thepinkiebean.blogspot.com 32
@@ -416,7 +403,6 @@ trebuchet-magazine.com 3
 triptotheplanet.de 3
 truegoodandbeautiful.net 3
 tufride.com 3
-twoohsix.com 1
 twopinkpeonies.com 1
 ultimateupland.com 3
 universocristiano.com 3

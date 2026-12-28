@@ -44,7 +44,6 @@ bergneustadt-regional.de 3
 berlinspiriert.de 3
 bestrecipepicks.com 3
 bhpublishinggroup.com 8
-bikingbee.com 1
 birdswatcher.com 32
 blackngoldhockey.com 33
 blog.iliumsoft.com 2
@@ -61,7 +60,6 @@ booksnyc.blogspot.com 26
 breakdance-lernen.org 3
 britisch-kurzhaar-info.de 1
 bryanloar.com 16
-budgetequestrian.com 1
 buffalowalkingwoman.com 1
 buildapreneur.com 56
 burubio.com 3
@@ -98,7 +96,6 @@ cyumemaru.com 1
 daigoroudays.blog.jp 3
 daisiesandpie.co.uk 1
 dakahermon.com 8
-datingground.com 1
 davehakkens.nl 16
 davidwood.org.uk 3
 de.processorientation.com 3
@@ -110,7 +107,6 @@ df42.de 1
 diary.sweetberry.jp 3
 dinkumtribe.com 3
 direct-d.com 3
-discountmarinebatteries.com 1
 dna-type.com 1
 doctorwhobrasil.com.br 18
 dolcesalatoinforno.it 1
@@ -157,7 +153,7 @@ frontier9.net 3
 fuchslegal.com 2
 fujiitoshiki.com 3
 fundwisdom.com 32
-furrytips.com 3
+furrytips.com 2
 gazzettadelrugbista.it 1
 getretti.com 32
 gicarmel.com 1
@@ -215,7 +211,6 @@ kidstomo.com 3
 kissandtellmagazine.com 64
 klarbooks.com 3
 koga-koukoujuken.com 1
-koraba.cz 1
 koremitenews.jp.tl 3
 kuni92.net 1
 kuraran2.com 1
@@ -239,7 +234,6 @@ loudnwireless.com 1
 luebeckhaus.com 5
 lunch.publishersmarketplace.com 8
 luxwisp.com 1
-lynnbrownphotography.com 1
 lynnschroeder.com 3
 majestic.psend.com 4
 makingahouseahome.net 5
@@ -307,7 +301,7 @@ pamelaprickett.com 8
 pamsbackyardchickens.com 1
 papercraftyscreations.blogspot.com 96
 partnersinfire.com 32
-passionategardeners.com 35
+passionategardeners.com 34
 paulatreickdeboard.com 8
 pediatricsleepteacher.com 32
 perfectionpending.net 107
@@ -316,7 +310,7 @@ petfun.it 1
 phylsblog.com 1
 piablog.site 1
 pienthesky.blogspot.com 32
-planetorganics.com 97
+planetorganics.com 96
 poliszdesign.pl 128
 polkadotoverload.com 9
 popsdemilk.com 96
@@ -324,7 +318,7 @@ preciousmetalsinvestmentguide.org 32
 prepaid-vergleicher.de 128
 prestonics.com 2
 prettyandsmartco.com 3
-probookclub.com 3
+probookclub.com 2
 pumpkin.care 32
 punkloid.com 1
 qtp.credittuuhan.yukihotaru.com 1
@@ -332,7 +326,6 @@ quicklyquietlycarefully.blogspot.com 1
 rabbit-meister.com 3
 rachelagreco.com 1
 rachelgriffin.com 8
-rangfei.com 1
 rankwatcher.de 2
 rawon10.com 11
 reallifecomics.com 2
@@ -364,16 +357,13 @@ seyjoh.com 1
 sharonspano.com 1
 shinfujiyama.com 3
 shingekikyojin.net 3
-sicilianfamilytree.com 1
 simoneazzurri.com 1
 skah.com.ng 3
 smart-phone.783783783.com 3
 smartandtic.com 1
-sofreecreations.com 1
 sona-ure.com 1
 sontokutantei.com 1
 souldapp.com 32
-spanspan.com 1
 specstalk.com 3
 spokanepublicradio.org 8
 sportslockr.com 3
@@ -393,12 +383,9 @@ takeda-sekisan.jp 3
 takeuchiyoshihiro.com 1
 tamarahillmurphy.com 11
 tanyabiank.com 8
-tatianapollard.com 1
 taylorwynn.co 64
 teleaadsen.com 8
-testbewertungen.com 1
 theanchoredhippie.com 96
-thebeautyandthegeek.fr 1
 thecostguys.com 35
 thedesignerstoolbox.com 2
 thefoodpharmacy.com 35
@@ -423,7 +410,7 @@ tkwo.jp 1
 topdeportugal.com 128
 toutpourdevenirmaman.fr 1
 toysdesk.com 1
-travelingink.com 3
+travelingink.com 2
 tsukilife.com 3
 tunesonthetube.tv 3
 urumap.com 2
@@ -453,7 +440,6 @@ wmbridges.com 8
 wonderful-myhome.com 3
 wondersofsicily.com 1
 worktoolsmith.com 35
-xanhlo.com 1
 xn--1-19t205kpxao3y8re6uu3x0f.xyz 2
 xn--bwwya24g76r.com 3
 yamismakeup.blogspot.com 1

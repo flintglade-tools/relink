@@ -28,7 +28,6 @@ architectwisdom.com 3
 arms-jp.com 1
 artmellows.com 99
 asayoru.net 3
-askmeboxing.com 1
 associatemoney.com 1
 atastyread.blogspot.com 11
 aureliablogmode.com 128
@@ -38,7 +37,6 @@ avsab.org 2
 bambooneedlesinkstains.blogspot.com 16
 barbecuechef.co.uk 2
 baxojayz.blogspot.com 34
-beginnerukuleles.com 1
 benriya-machida.com 2
 bewusstelebensweisen.de 3
 beyondbuckthorns.com 64
@@ -48,13 +46,11 @@ blast-processing.com 2
 blaubeerzimt.de 3
 blenderspro.com 3
 blog.ed.ted.com 8
-blog.timeforslovakia.com 1
 blog.vilabors.com 1
 blograffo.net 1
 body-xtreme.de 2
 bollykings.com 3
 booksloveme.com 1
-bossgist.com 1
 brainygirlu.com 32
 brandoncopelandpt.com 1
 brinisfashionbook.com 2
@@ -76,7 +72,7 @@ coghillfarm.com 96
 collectiveself.com 8
 corporate-fufu.com 1
 cosimoblog.blogspot.com 1
-costumediyguide.com 97
+costumediyguide.com 96
 craftaholique.com 35
 creactiv-epanouies.fr 1
 creativeinmykitchen.com 24
@@ -95,7 +91,6 @@ depiliacija.eu 1
 depressions-sprechstunde.de 3
 divedapper.com 8
 doctorannehill.com 4
-doggiesite.com 1
 doihavetochooseone.blogspot.com 32
 doitinspain.com 1
 domi.co.uk 1
@@ -165,14 +160,12 @@ ilsalottoturco.com 2
 impactparents.pages.ontraport.net 8
 infointeract.com 32
 innergoddessforum.com 28
-inspiredbride.net 1
 interiorhousedesign.net 2
 intimateartscenter.com 2
 introvertedvisionary.com 2
 iphonesoundnovel.com 1
 ipraiseyou.com 1
-ironingzone.com 1
-jacksonholetraveler.com 3
+jacksonholetraveler.com 2
 jamesddiamond.com 8
 janicenimura.com 8
 jenniferegan.com 8
@@ -180,7 +173,6 @@ jeremytunnell.com 2
 jessedonaldson.com 8
 jessewashington.com 8
 jessicafearnley.com 1
-jinanbanna.com 1
 jjrlawfirm.com 2
 jnrera.minim.ne.jp 1
 joboneforhumanity.org 8
@@ -190,7 +182,6 @@ judithsmakes.blogspot.com 2
 karenlesliewriter.com 3
 kathelnah.com 32
 katholon.de 2
-kathybrakhage.blogspot.com 1
 katrinamonroe.com 8
 kazukoji.com 1
 kei-cambly.com 1
@@ -211,7 +202,6 @@ lepalaisdupeton.com 1
 lepaysdesmerveilles.com 1
 leslecturesdemylene.com 16
 lewisrichmond.com 8
-licels.com 1
 lifewithrumie.com 32
 link.cover.gerhard.at 1
 link.cover.josef.at 1
@@ -240,7 +230,6 @@ migiken.com 3
 mikebernhardt.net 8
 mile-de-kazokuryokou.com 1
 minneapolis.org 8
-miracleshopper.com 1
 mitsurusakairi.kill.jp 1
 mj.impossible-dictionnaire.com 3
 moniquenicolecaston.com 1
@@ -299,7 +288,6 @@ pourovercoffeeworld.com 3
 powerandbulk.com 96
 productreviewmom.com 35
 projectkou.com 2
-projectupcycle.blogspot.com 1
 proximosingle.com 1
 ps3blog.net 6
 psico.it 1
@@ -327,7 +315,6 @@ rnzcuc.org.nz 16
 roadsend-papillons-phalenes.com 33
 robotdejuguete.com 1
 rotometals.com 1
-rrkttoken.com 1
 russia.co.jp 1
 sabaten.com 3
 sagamigawablog.com 3
@@ -359,7 +346,6 @@ societas.blog.jp 3
 something2offer.com 3
 sophiashalmiyev.com 8
 sound.cab 3
-sportsnewshistory.com 1
 staciesimpsonconsulting.com 3
 stevenparlato.com 8
 stockach-regional.de 1
@@ -375,14 +361,11 @@ tabeeze.com 32
 tai-maru.com 3
 takakikobayashi.com 1
 tamappe.com 1
-tarboxhollowpoultry.com 1
 target-medizin.de 3
 tasuki-inc.com 3
 teachcreatemotivate.com 1
 teachingwithamountainview.com 3
 techmediaz.de 129
-technoqia.com 1
-teckfront.com 1
 thaizeit.de 1
 theawesomeprogrammer.com 1
 thecoffeefiles.com 96
@@ -390,7 +373,7 @@ thecompasspress.blogspot.com 1
 thedigitaltraveler.com 1
 thefinancebuff.com 17
 thehappyhallmarker.com 3
-thehealingblossom.com 3
+thehealingblossom.com 2
 theinfo.me 128
 theluminosityproject.nz 16
 themissing32percent.squarespace.com 8
@@ -432,7 +415,6 @@ viphome.com.tr 32
 vosgesparis.com 32
 vpan.nl 128
 wakatoyokko.com 1
-wandern-e1.de 1
 wanisys.net 5
 webhosting-vergleich.biz 128
 weblivetv.it 1

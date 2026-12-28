@@ -1,4 +1,3 @@
-360grad.photos 1
 37signals.com 8
 abbottsathome.com 2
 aboveandbeyondshop.com 32
@@ -13,7 +12,6 @@ adiamondinthestuff.com 32
 adriennegear.com 3
 aeriaa.com 1
 akeptlife.blogspot.com 96
-albanygeorgia.biz 1
 alexawebermorales.com 3
 alexhungry.com 3
 alexwright.com 2
@@ -29,16 +27,13 @@ aroniaberrynews.com 3
 artspirit7.com 3
 asholdfield.com 17
 askmark.io 3
-askthegooddoctor.org 1
 astrogasm.com 1
 atcampus.jp 3
-athlete.performars-act.com 1
 avaglass.uk 520
 awarenews24.com 1
 aworldadventurebybook.com 32
 azu.hp77.yaekumo.com 1
 baby-kids.jp 2
-babybabytobe.co.uk 1
 bandup.blog 3
 bassbottle.de 1
 baumperlenfrau.de 2
@@ -49,7 +44,7 @@ beergeeks.co.il 16
 beinghindu.com 1
 benjaminmyerspoetry.com 8
 bernicezieba.com 3
-berriesinthesnow.com 131
+berriesinthesnow.com 130
 bestdaily.com 32
 better-cross-stitch-patterns.com 3
 bishieholic.com 2
@@ -67,7 +62,7 @@ bodymindstrength.com 3
 booksbeansandbotany.com 8
 bostonsurvivalguide.net 3
 brianstaveley.com 24
-brokenpaintbrush.com 3
+brokenpaintbrush.com 2
 bromptonninestreets.com 1
 bttp.info 3
 buecher-test.de 1
@@ -85,7 +80,6 @@ catherineoconnell.net 8
 cathyliggett.com 8
 cathyscuppa.com 1
 cats-dogs.at 1
-catsupandmustard.com 1
 cblsreviews.blogspot.com 1
 cc-chapman.com 42
 chamberofcommerce.org 32
@@ -141,12 +135,10 @@ dvdjournal.com 3
 dwightclough.com 3
 ebiznes.co.uk 2
 echobooks.com.au 512
-einkochen.eu 1
 electricgardeningtools.com 3
 elena-eden-autorin.de 3
 escoladinheiro.com 32
 estejp.com 1
-exceloffthegrid.com 1
 experte.com 32
 experto.de 2
 exploradora.it 2
@@ -168,13 +160,11 @@ gardentogriddle.com 1
 geekmusician.com 3
 gesundundfit-tipps.de 1
 getsom.com 1
-ghoofie.com 1
 giardiniblog.it 96
 giftvant.com 3
 ginafava.com 8
 girlsnightin.co 96
 glowing.com 32
-gothai.asia 1
 gourmantissimes.fr 2
 grandfinalechatt.com 1
 gratis-browserspiele.de 1
@@ -213,7 +203,6 @@ isarleben.de 3
 ishiiasuka.com 1
 ismartnetwork.co.uk 2
 italianeography.com 98
-itfairsg.bootstrike.com 1
 itsukorosato.com 3
 janerosenbergprojects.com 8
 janestreetquilts.com 32
@@ -260,7 +249,6 @@ marclesser.net 8
 mariloujaen.com 2
 markcoleman.org 8
 marketingdr.co 32
-marketingtodaypodcast.com 1
 martinscafe.de 1
 matchupmenu.com 3
 maternityshirt.com 32
@@ -284,10 +272,8 @@ monoblog.net 3
 montblanctreks.com.au 512
 motherbluehues.poeticallymused.org 1
 mri-idea.co.jp 3
-mrmackenzieauthor.com 1
 msmoney.100webspace.net 4
 mumo-on-the-road.de 1
-mycrystals.com 1
 myhappyspace.org 3
 myopenwallet.net 11
 namasteayurveda.info 1
@@ -302,9 +288,7 @@ normandraper.com 8
 nossairmandade.com 64
 notablestylesandmore.com 32
 nuh.audiobookzap.com 1
-nybeautyreview.com 1
 ohitorisamafreelance.com 2
-oi21.com 1
 okozukaichamichami.com 3
 olein.net 3
 ollieandthecaptain.com 3
@@ -316,7 +300,6 @@ oppenheim-regional.de 3
 orfilavalentini.com 16
 organicpalacequeen.com 35
 orientacionandujar.es 1
-outsideourbubble.com 1
 overcomeyourvaginismus.com 2
 paintedbynancy.com 1
 papahacks.jp 3
@@ -401,7 +384,7 @@ souvenirfinder.com 3
 spicy-fantasies.blogspot.com 4
 springbd.net 1
 startthailand.com 1
-stitchcoach.blogspot.com 21
+stitchcoach.blogspot.com 20
 stitchesnscraps.com 35
 store.payloadz.com 7
 storyneta.com 3
@@ -413,7 +396,6 @@ supernaturalunderground.blogspot.com 24
 suvratkotia.com 1
 syachikuai.com 17
 syumidai.com 1
-tahalkaheadlines.com 1
 tea-magazine.net 3
 teachmoment.blogspot.com 16
 techepic.com 2
@@ -436,7 +418,7 @@ theiveyleague.com 2
 themichelewang.com 64
 theoildrum.com 6
 theskinthusiastblog.com 32
-thesoundapprentice.com 33
+thesoundapprentice.com 32
 thesportscoffice.com 16
 thethrivingsmallbusiness.com 2
 thetoolsverse.com 32
@@ -452,7 +434,6 @@ tournantpdx.com 96
 toystatues.com 2
 travel-and-fashion.com 1
 travelguide2thailand.com 2
-travelmaster.tokyo 1
 trendogue.com 1
 trentgoodbaudy.com 1
 trpg.net 1
@@ -469,7 +450,7 @@ vinatiastrology.com 2
 vincereonline.it 131
 violetsleepbabysleep.com 4
 vo2gogo.com 35
-volunteertherealuganda.com 33
+volunteertherealuganda.com 32
 voorpretbeauty.com 32
 vwta.kir.jp 1
 w73t.com 1
@@ -487,7 +468,6 @@ wpbuffs.com 96
 wrcdv.org 8
 writingandwanderlust.me 32
 ww.gnu-darwin.org 4
-xn--jra-le4b8gxdpuo300cut3a0l5a.com 1
 xxbxxqxx.com 2
 xyl.bishoku.oteage.net 1
 yabuinunngogo.com 1

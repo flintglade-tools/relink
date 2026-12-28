@@ -14,7 +14,6 @@ adventurecommunity.co 2
 advister.it 1
 afectoanimal.com 1
 ag4tech.com 1
-aidinit.com 1
 aidz.net 128
 aixo.fr 1
 akatoki-an.blogspot.com 1
@@ -63,7 +62,7 @@ blog.youkoba.page 3
 bmmagazine.co.uk 16
 bolstr.xyz 32
 bonjovi-friendship.com 3
-booksofliberty.com 3
+booksofliberty.com 2
 booksshelf.com 24
 bookswevereadandloved.blogspot.com 16
 bresciabimbi.it 3
@@ -81,7 +80,6 @@ carolynallardphd.com 8
 casaflores.co.uk 5
 cathybeveridge.com 2
 ccbreview.blogspot.com 3
-cellularinsider.com 1
 chefmarcmurphy.com 32
 chestnutherbs.com 8
 chloeferres.com.au 512
@@ -118,7 +116,7 @@ die-heimwerkerseite.de 1
 digitalsignagehub.org 32
 directorsforum.com 2
 ditchdocem.com 3
-divinecocktailer.com 3
+divinecocktailer.com 2
 diyprojectplanning.com 1
 dnasantastico.com.br 1
 dorama-sityouritu.com 3
@@ -164,7 +162,6 @@ geckofootsteps.de 2
 genuinevalue-c.com 1
 giftweblog.com 32
 gluten-frei.net 135
-goodthingstoshare.com 1
 gorillascandance.com 8
 greatdrams.com 2
 grist.org 14
@@ -265,7 +262,6 @@ magic-trick.club 1
 magistrates.blogspot.com 1
 maidoworks.com 1
 mamamo.it 1
-marczynski.myapple.pl 1
 marriage-tm.com 1
 martasucks.com 1
 massagefitnessmag.com 3
@@ -306,7 +302,6 @@ objectif-tune.fr 3
 oestringen-regional.de 1
 old.flatlandkc.org 8
 oliveoilchic.blogspot.com 4
-onebagger.com 1
 ookawa.com 1
 otodoke.fr 2
 ourduty.group 1
@@ -314,7 +309,6 @@ outhousetour.com 3
 pacificfirstmontessori.com 256
 pammiejammie.blogspot.com 1
 parentingroundabout.libsyn.com 3
-parodyproject.com 1
 patrickrhone.net 8
 peaofsweetness.com 35
 peleah.me 3
@@ -322,7 +316,6 @@ peninkcillin.blogspot.com 1
 penrhos.wa.edu.au 16
 peonylanedesigns.com 32
 peylisting.com 3
-placesinwales.co.uk 1
 platie4you.ru 2
 player4you.com 1
 plus-time.net 3
@@ -362,9 +355,8 @@ runsheisbeautiful.com 8
 ruraldevelopment.org 1
 ryanjackson.org 1
 sageandstagerentals.com 32
-scatteredsquirrel.com 33
+scatteredsquirrel.com 32
 schroederpage.blogspot.com 1
-schwarztinte.de 1
 scw-services.com 3
 sectionalist.com 3
 seducidaporletras.blogspot.com 16
@@ -386,7 +378,6 @@ smartineer.com 1
 socalrescue.org 1
 social-change-agency.com 1
 sodatekata-labo.com 3
-solaranlage24.org 1
 sophia97.livedoor.biz 1
 soufeel.co.uk 32
 soulpreaching.com 7
@@ -424,11 +415,11 @@ thebookninja.com 17
 themagnoliamamas.com 35
 themetaindex.com 3
 thenext-phase.com 32
-theperfectloaf.com 33
+theperfectloaf.com 32
 theplaystationshow.com 4
 thewhiterose.uk 16
 thisbritslife.com 2
-thrivepersonalfitness.com 35
+thrivepersonalfitness.com 34
 tingandthings.com 33
 tishasveggieeats.com 3
 tokai-ski-snowboard.com 1

@@ -6,7 +6,7 @@ aborderlinemom.com 3
 act.magoosh.com 32
 adders.org 3
 adebtfreestressfreelife.com 35
-adriennelee.com 3
+adriennelee.com 2
 afrobiz.fr 32
 aglobalstroll.com 35
 akikomaegawa.com 3
@@ -45,8 +45,6 @@ belgi.jp 3
 belgischedatingsite.be 128
 bereact.com 1
 bigorganicgarden.com 1
-blackkeystourdates.com 1
-blaues-band.de 1
 blog.glutenfreeontario.ca 35
 blog.ippinkan.com 1
 blog.matthewplusjames.com 2
@@ -95,7 +93,7 @@ comprarsuccionadorclitoris.es 1
 consciousnessofsheep.co.uk 2
 conseil-config.com 128
 contactskin.es 512
-cookbookmaniac.com 17
+cookbookmaniac.com 16
 cotedor2000.com 1
 coutureallure.blogspot.com 4
 craigsilvey.com 8
@@ -134,7 +132,6 @@ eoluniversity.com 8
 epism.com 2
 estadosemunicipios.com.br 32
 eurostore24.weebly.com 32
-everythingeveryday.com 1
 evimveailem.com 16
 evrmag.com 64
 examhub.pdakoo.com 1
@@ -148,17 +145,16 @@ filmdaddy.com 1
 fizz.tv 2
 fourree.com 97
 fr.absolutviajes.com 128
-frederickrealestateonline.com 3
+frederickrealestateonline.com 2
 freecraftpattern.com 3
 frugalful.com 35
-garageage.com 1
 geekybrummie.com 512
 getridofcellulitefast.org 3
 gma.cateandchloe.com 96
 gonpixy.com 1
 greatoakcircle.com 1
 gregsdiesel.com 32
-greyhux.com 3
+greyhux.com 2
 gruen-wald.de 129
 gundam-fan.net 2
 halleehirsh.csdprojects.co.uk 1
@@ -168,7 +164,6 @@ help.totterandtumble.eu 32
 heppokonomuelier.com 1
 hextecnews.com.br 64
 hijikata.co 3
-hirefelons.org 1
 hirschhorn-regional.de 2
 hochbeet.alirpons.de 3
 holalanzarote.com 128
@@ -192,7 +187,6 @@ irukatei.ame-zaiku.com 1
 itbts.com 1
 itkj-music.com 1
 itsme.biz 16
-itsrustic.com 1
 izumodekurasu.com 1
 jabes-drive.com 1
 jammerbucht-urlaub.de 131
@@ -204,7 +198,6 @@ jeuxvideo.jrux.com 1
 johnbiehler.com 3
 johnschoenherr.blogspot.com 8
 juanfinn.es 1
-juicingwizard.com 1
 justteachy.com 1
 kafuka-blog.com 3
 kanae-style.com 2
@@ -239,7 +232,7 @@ leonarddhilleyii.com 3
 lernsnacks.net 1
 library.minghua.edu.hk 16
 lifelongtrail.com 3
-lilaloa.com 33
+lilaloa.com 32
 limitedresources.us 1
 lindsaygee.ca 3
 littlepieceofwonder.com 512
@@ -285,13 +278,12 @@ moneysave.info 3
 mori-firm.com 1
 motherstories.ch 16
 mregent.com 3
-mschumacher.com 1
 munsterkoach.com 2
 murderousmusings.blogspot.com 16
 musubi-sekkotsuin.com 1
 mvsvoice.com 3
 mybreastcancerjourney.co.uk 1
-mypoppet.com.au 243
+mypoppet.com.au 242
 nakajima-bonesetter.com 1
 nakarokuph.com 2
 nano-nano.tokyo 3
@@ -311,7 +303,7 @@ okigourmet.com 3
 oldsfbooks.com 259
 olgagarciaecheverria.com 16
 onedaydeals.co.nz 128
-onlinelessonreviews.com 33
+onlinelessonreviews.com 32
 onmarkproductions.com 3
 opplehouse.com 1
 organicgardeninfo.com 7
@@ -376,7 +368,6 @@ shoptimate.lu 512
 sirokane.com 1
 skalettarockclub.it 2
 skillscouter.com 96
-skinnycomfort.com 1
 slowchange.jp 3
 smarthuhn.de 2
 soccology.com 16
@@ -393,11 +384,9 @@ starrplans.com 64
 starrweavings.blogspot.com 3
 startofhappiness.com 34
 statisticsdonewrong.com 24
-steelravenfarms.com 1
 stephaniepernas.com 3
 story-is-king.com 3
 streetgangmovie.com 24
-streetglide.com 1
 stringsavvy.com 7
 stuartsalon.com 64
 stubbornella.org 2
@@ -435,7 +424,6 @@ touch-the-banner.com 3
 tracykrauss.com 24
 trading-attitude.com 3
 transformible.com 1
-traveldeel.com 1
 travissenzaki.com 2
 treehouseguide.net 2
 trip-syacyu.com 1
@@ -444,7 +432,6 @@ twspost.in 3
 umgang-mit-narzissten.de 2
 universaldirection.com 1
 utage.com 3
-utvjunky.com 1
 valipala.blogspot.com 16
 vanna.de 16
 vijaykumar.org 3
@@ -456,8 +443,8 @@ weddingwonderland.it 128
 wendiland.com 3
 westonrhyn-online.co.uk 1
 whatkimate.co.nz 2
-whatmomslove.com 97
-wholefedhomestead.com 41
+whatmomslove.com 96
+wholefedhomestead.com 40
 wisehouse-publishing.com 24
 wistheventmedia.se 4
 wittenberge-regional.de 1

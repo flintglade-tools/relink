@@ -1,7 +1,5 @@
 11041kurashi.com 3
 30-english.com 1
-3d-drucker-fan.de 1
-3dcustom.xyz 1
 4b26.com 35
 aaatable.canalblog.com 2
 aatyaik.com 1
@@ -38,18 +36,16 @@ automobilesauctions.com 2
 aventuredeco.fr 128
 ayukyochi.com 1
 backyardgardenlover.com 98
-banjobuyingguide.com 1
 baranogakkou.co.jp 3
 barbarasbeat.blogspot.com 35
 baze-podataka.net 1
 beauty1.jp 1
 bedste-casino-uden-rofus.co.com 2
 ben-johnston.co.uk 32
-benheck.com 3
+benheck.com 2
 berczuk.com 3
 best-old-tv-shows.com 1
 best-scooters-for-kids.co.uk 3
-besthotwaterrecirculators.com 1
 bigotor.com 3
 biomass.tamba.tv 2
 blabbeando.blogspot.com 3
@@ -61,7 +57,6 @@ blog.konboi.com 1
 blog.kunzelnick.de 3
 blog.lei.at 4
 blog.mvergel.com 1
-blogger-hints-and-tips.blogspot.com 1
 blogomite.com 1
 book-search.com 1
 boriswatch.com 2
@@ -85,15 +80,12 @@ carmenwongfisch.com 3
 carta.info 7
 casacostantino.com 1
 cddiscounters.com 4
-cdltraining.org 1
 changewise.assessleadershipagility.com 1
 channelcinema.com 3
-chatbible.com 1
 chosenfurniture.com 64
 chrissykolaya.com 8
 christian-kirsch.de 1
 christownsendoutdoors.com 2
-coinforce.com 1
 colorado-mountain-adventure.com 1
 community.thriveglobal.com 123
 contenart.com 1
@@ -162,7 +154,6 @@ glowinthedarkbook.com 512
 go-telaviv.com 33
 grafenwoehr-regional.de 2
 gunpla-ekkun.com 1
-gwenhernandez.com 1
 habbel.de 1
 hassanblog.com 3
 healthanddiets.com 3
@@ -173,7 +164,6 @@ helsinki-info.de 2
 heute-mittag.com 1
 hikariprof.jp 1
 hime-academy.com 3
-hokusya.com 1
 holidaytrails.co.uk 1
 hq.humanities.uci.edu 16
 humanity-health.com 1
@@ -183,7 +173,6 @@ iedp.com 3
 ikehouse.co.jp 3
 immobilien-go.de 128
 imwa.de 2
-indexbible.com 1
 infoismoney.com 32
 ipisresearch.be 16
 ironbeads-mania.com 3
@@ -204,7 +193,7 @@ kelleyranaudo.com 3
 kellymdawson.com 8
 kemono-friends-shop.net 3
 kenzoid.com 6
-kidtransit.co.uk 3
+kidtransit.co.uk 2
 kitchen.aliko.com 4
 klaus-lewohn.de 3
 konocafe.net 1
@@ -213,12 +202,10 @@ kristinarustphotography.com 34
 kuh-projekt.de 3
 kurtipps.de 130
 lacofilms.com 1
-ladyantebellumtourhq.com 1
 ladyoscar.com 16
 laelaryn.com 3
-leahwithlove.com 3
+leahwithlove.com 2
 learnontheinternet.co.uk 4
-learnshaolinkungfuinchina.com 1
 learnwithleah.com 256
 leederslaw.com 258
 leetgamerz.net 1
@@ -233,7 +220,6 @@ loft-rooms.com 2
 logics-of-blue.com 3
 lolipan.info 3
 lolosan.livedoor.biz 1
-lossecretosdedorian.com 1
 luckycompass.net 3
 lucyburdette.com 24
 lunasalt.com 7
@@ -272,7 +258,6 @@ mycdaclass-unit7.com 3
 mycreativeflavors.com 2
 mylifestyle40s.com 3
 mythreadbearlife.blogspot.com 16
-nanisnotebook.com 1
 national-mannschaft.de 3
 ndpmhca.org 16
 nekodonblog.com 2
@@ -281,12 +266,10 @@ newyorkadulttoys.com 32
 nicolelabarge.com 3
 ninpuukan.harisen.jp 1
 nogettingoffthistrain.com 65
-nomadtravelgear.com 1
 novaontheroad.com 1
 npcf.us 1
 nursebuff.com 3
 nutzundsinnlos.de 3
-ocwebsystems.com 1
 olympicmuscle.com 3
 onebag.com 32
 oneilevents.com 32
@@ -299,7 +282,6 @@ orphicmusic.com 2
 osakacastle.info 1
 ossan-kazi.com 3
 otoji-motors.com 3
-overthehilladventures.life 1
 ow.ly 36
 oxsaudio.com 32
 pasticcidicucina.blogspot.com 1
@@ -317,7 +299,6 @@ piro02.com 3
 pmd-media.com 1
 poitoucharentes.fr 1
 poplifeart.com 259
-powertoolcombos.com 1
 powertoolsofpersuasion.com 2
 premeditatedleftovers.com 59
 preschoolponderings.com 2
@@ -417,7 +398,6 @@ vault2.sympatic.com 32
 ver-1-0.net 3
 vereinbarkeitsblog.de 3
 veteranmentalhealth.com 3
-viralhattrix.com 1
 watereverysunday.com 2
 webschale.de 2
 welcome-aboard.de 128
@@ -425,7 +405,7 @@ wellwornbooks.com 8
 westradeholding.com 128
 whatsbestnext.com 3
 whiterocklifestyles.com 2
-withlovefromkat.com 65
+withlovefromkat.com 64
 wordpress-1492429-5694601.cloudwaysapps.com 3
 wordsplusinternet.com 8
 worlddogfinder.com 1

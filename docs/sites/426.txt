@@ -8,7 +8,6 @@ adisham.org 4
 aestasbookblog.com 27
 airbrushpistole.biz 2
 akuouji.com 1
-allergyawesomeness.com 1
 allisondubois.com 1
 alltomo.com 2
 americannationals.org 4
@@ -41,7 +40,6 @@ bhartiyanaukri.com 1
 bibliodyssey.blogspot.com 6
 bienen-nutzgarten.de 1
 birthessence.co.uk 3
-bitcoingeeks.org 1
 bldorama.com 3
 blog.abura-ya.com 1
 blog.logicky.com 3
@@ -90,7 +88,6 @@ convertpro.net 32
 cooles-geschenk.de 3
 corinnaluyken.com 8
 crazyukti.in 1
-creativeresultsmanagement.com 1
 crew.org.nz 16
 cross-rennrad-blog.de 2
 culinahealth.com 64
@@ -125,7 +122,6 @@ embroidery-essentials.com 64
 emilyreaganpr.com 32
 emptyhouse.jp 1
 emscherwasser.de 2
-epoxygaragefloorpaint.com 1
 erinsmithart.com.au 96
 eslgold.com 3
 esoterikpartner.de 1
@@ -149,7 +145,7 @@ flutterbyechronicles.com 2
 focusonthekingdom.org 3
 folklorethursday.com 3
 formciberseg.com 2
-fouraroundtheworld.com 97
+fouraroundtheworld.com 96
 fragolemature.blogspot.com 1
 freeadvertisingzone.com 32
 freeathlete-sebastian.de 3
@@ -174,7 +170,6 @@ greenhomegnome.com 3
 grengren.com 2
 gtr.comon.zashiki.com 1
 hageaga.com 3
-haloevolved.co 1
 hanatokaze.net 3
 hanatoushi.com 1
 hangingnoodles.com 1
@@ -184,13 +179,13 @@ heartfailuresolutions.com 7
 hellmaggot.com 1
 hello-iroha.com 1
 hellohongkong.com.hk 16
-helpilookterrible.com 65
+helpilookterrible.com 64
 hertwocents.com 32
 herwholesomekitchen.com 3
 heworkssoitravel.com 98
 hiloker.net 3
 hitori-cluster.com 3
-homegrown-peppers.com 3
+homegrown-peppers.com 2
 honokaworld.com 3
 houmon-mamans.com 1
 icecreamsite.com 1
@@ -202,7 +197,6 @@ inbigo.com 3
 informacion-menopausia.com 1
 infoveni.blogspot.com 2
 ingrainedliving.com 3
-insolesandinserts.com 1
 interest-library.com 1
 investisseurcafeine.ca 3
 invisiblepublishing.com 8
@@ -235,7 +229,6 @@ karenheenan.com 8
 karinleser.blogspot.com 16
 karishasolomon.com 1
 karl-reist.de 131
-kasuya.net 1
 katedecorates.co 96
 katenarita.com 8
 katerinagasset.com 32
@@ -251,7 +244,7 @@ kreativemommy.com 1
 kuenstlerbedarf-blog.de 2
 kyohikyohi.site 1
 lacocinadeenloqui.com 1
-lacquerorleaveher.blogspot.com 3
+lacquerorleaveher.blogspot.com 2
 ladolcevitapitigliano.com 160
 larisa-tais.com 16
 latinoswhophotograph.com 1
@@ -293,7 +286,7 @@ mc.server-memo.net 3
 mdupka.blogspot.com 16
 meikepeters.com 8
 meinhausmeinurlaub.de 128
-melbtravel.com 3
+melbtravel.com 2
 mellrichstadt-regional.de 3
 melodicamusicstore.com 16
 menwhobullet.com 64
@@ -314,7 +307,6 @@ msecchi.com 3
 msmorganthorne.com 1
 mybanto.de 3
 mychairspins.com 1
-mylilyofthevalley.org 1
 mymommyflies.com 7
 naamasimanim.co.il 16
 natale25.com 128
@@ -328,7 +320,6 @@ nokillmag.com 48
 nomad-ninja.com 32
 nomadstitches.com 113
 nomageddon.com 2
-norbertcala.myapple.pl 1
 norikuma.com 1
 nowinthemovie.com 3
 offgridtools.com 2
@@ -344,7 +335,6 @@ onlyparentchronicles.com 3
 opensourcepack.blogspot.com 1
 oskarmijangos.com 2
 outdoor.shizen-kanjite.com 3
-outdoorgulfcoast.com 1
 paintthemoon.net 32
 pakistantoursguide.pk 2
 paperkraft.blogspot.com 3
@@ -355,7 +345,6 @@ pattyblount.com 24
 pattymackz.com 8
 pawesomewisdom.com 8
 pdxjumpers.com 1
-physics-pdf.com 1
 pivoblog.com 3
 planetrenewed.com 1
 pmascience.com 16
@@ -400,7 +389,7 @@ rockonrr.com 32
 rootedinnature.blog 35
 rosaliadecastroexams.com 1
 ruthhartley.com 512
-sailingsoulianis.com 33
+sailingsoulianis.com 32
 sajeetharan.dev 1
 sake-mac.m78.com 2
 salmonwarsbook.com 8
@@ -409,7 +398,6 @@ sarahchesworth.com 33
 saturnbooksellers.com 3
 sciencecalculators.org 2
 seikatsunomemo.com 3
-sellorbuyhomefast.com 1
 seniortravelexpert.com 18
 sepiamutiny.com 4
 shiritaina.net 2
@@ -445,13 +433,10 @@ tarbou.ty-plan.com 5
 targelo.com 32
 teachyourchildrenwell.co 8
 tebbyclinic.com 1
-techget.net 1
-technologyinbox.com 1
 telodoioildungeon.it 1
 textmagic.com 32
 the18.com 3
 theartistblock.ink 1
-theartisthaven.com 1
 thebettermom.com 35
 thecmo.com 32
 thecountrycellar.blogspot.com 1
@@ -486,7 +471,6 @@ turtlefly-tys.com 3
 twosistersflowerfarm.com 64
 typentest.de 3
 umebetta.jp 1
-untrash.blog 1
 usakomartin.com 1
 utopia.mydesignblog.de 131
 vegananj.com 32

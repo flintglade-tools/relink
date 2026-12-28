@@ -1,5 +1,4 @@
 087087.net 1
-10trumps.com 1
 16massa.com 3
 1tetsu-10day.com 3
 3dprintingunleashed.artbot.co.uk 1
@@ -31,12 +30,9 @@ androidportal.sk 64
 architekturzeitung.com 3
 arte-literario.com 2
 artroomblog.blogspot.com 1
-astronomyconnect.com 1
 astuteblogger.blogspot.com 2
 au.tabstreet.com 32
 audrey-laure.com 3
-banguntapanpool.biz.id 1
-beautifulmusicstation.blogspot.com 1
 beinginspired-blog.blogspot.com 3
 bentonbetter.com 1
 betawriting.blogspot.com 1
@@ -53,15 +49,12 @@ blogistan.co.uk 1
 bodytrainer.tv 3
 boktok73.blogspot.com 16
 bookishelf.com 2
-bookpup.com 1
 boxe-anglaise.org 1
 brbeerscene.com 257
 britishperioddramas.com 1
-brochures.sgpcfair.com 1
-browngirlcollective.com 1
 businesscreators.jp 3
 busybloomingjoy.com 3
-buyvaluablestuff.com 99
+buyvaluablestuff.com 98
 bylauracarney.com 8
 byleahjohnson.com 24
 calitravelchic.com 3
@@ -86,7 +79,6 @@ coffeewithdoc.com 32
 colonias.elitista.info 3
 comicstalkblog.com 96
 coniferworld.com 2
-constructionsafetyprof.com 1
 construire-sa-retraite.com 3
 coolasvegan.com 1
 cop-1.net 1
@@ -119,7 +111,6 @@ doroid.org 3
 downtownpetsupply.com 32
 drifterjourney.com 35
 du-palais-d-hiver.de 2
-duikenegypte.be 1
 eams.mcmsnj.net 2
 eccolecco.it 129
 ecoframekit.com 1
@@ -131,7 +122,6 @@ elearning.co.jp 1
 elieaxelroth.com 32
 entertainmentlounge.net 1
 epomedicine.com 1
-erfolgsprinzipien.com 1
 ernestodiezmartinez.com 3
 escapeinabook.blogspot.com 16
 ev-real.com 1
@@ -139,9 +129,8 @@ experientialgardener.com 1
 fatcampus.com 33
 festivale.info 3
 fisaludintegral.com 1
-fitmitmsm.de 1
 fitnessista.libsyn.com 32
-floridatraveler.com 3
+floridatraveler.com 2
 fotoamore.it 1
 fpofficemorita.com 3
 fridayfinally.blogspot.com 96
@@ -161,10 +150,8 @@ giyuki.net 3
 global-net-concept.com 6
 globaleconomicreport.com 32
 gogeek.it 1
-golfforbeginnersguide.com 1
 goshenfilm.com 3
 granolafunkmama.com 3
-greatnorthwoodsregion.com 1
 greattoysforboys.blogspot.com 6
 green-behavior.com 2
 gregorycoutinho.com 32
@@ -202,7 +189,6 @@ interest-in.com 3
 jacquelynmiddleton.com 16
 jadebultitude.com 1
 janettedavis.net 2
-jazzmans.com 1
 jennibrennan.com 35
 jessicalberrett.com 32
 jgbennett.org 3
@@ -268,7 +254,6 @@ melindaalanya.com 16
 melonparks.com 3
 menwhoblog.com 32
 metrodevalencia.org 1
-metropolitan.fi 1
 michaelmhughes.com 2
 min.wikipedia.org 20
 misformake.blogspot.com 5
@@ -304,7 +289,6 @@ onedayippo.net 1
 oomonoyoutubersokuhou.blogo.jp 3
 open-education.org 128
 oplock.com 128
-optimisticmommy.com 1
 ostsee-hunde.de 2
 otcwebdesign.com 32
 ottsworld.com 98
@@ -346,7 +330,6 @@ reconstruyete.ovh 1
 regalinatalizi.it 1
 reisendernerd.de 128
 renfys.co.uk 32
-resources.bliley.com 1
 restauranger.info 128
 rhondasermon.com 24
 riorganize.com 32
@@ -360,10 +343,10 @@ salesengineerguy.com 3
 scarlettohlala.fr 2
 serif.jp 1
 severint.net 131
-sewdiy.squarespace.com 33
+sewdiy.squarespace.com 32
 sexchatsexchat.com 32
 shalunyaboyet.blogspot.com 6
-sharktanktalks.com 97
+sharktanktalks.com 96
 shayarinet.in 3
 shinanoyu.com 3
 shiryuukai.com 1
@@ -414,7 +397,6 @@ taprofessional.de 1
 taraellisauthor.blogspot.com 1
 tashiebhuiyan.com 24
 tatsuya-koyama.com 3
-taylordickson.com 1
 teachingideasforthosewholoveteaching.com 3
 technithusiast.com 96
 techpout.com 33
@@ -432,7 +414,6 @@ thomasumstattd.com 2
 timharford.com 10
 tipsfromchip.blogspot.com 1
 tjbook-list.blogspot.com 23
-tnt.e-wilkin.com 1
 tontonworld.com 2
 tragedyandcomedyinnewengland.blogspot.com 1
 trautmannshofen.info 1
@@ -446,7 +427,6 @@ twofishartistry.com 32
 typicallytwitterpated.com 96
 ulrichboser.com 8
 vhdcreations.com 3
-vietwedding.net 1
 visit-croatia.co.uk 1
 walkinglion.org 3
 wankata.cocolog-nifty.com 1
@@ -455,12 +435,10 @@ water-energy-food.org 8
 web-ornitho.com 1
 weddingagain.com 99
 weldingquery.com 3
-windowslivegadgets.com 1
 works2late.com 6
 wwsushiww.com 2
 xataka.com 182
 xbuild.site 1
 xn--ostseekstenradweg-82b.info 1
-yurimanga-osusume.blog.jp 1
 zakki-ni.com 1
 zakootas.com 3

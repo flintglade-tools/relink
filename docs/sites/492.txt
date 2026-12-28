@@ -1,7 +1,5 @@
-221b-j.net 1
 2pawsupinc.com 2
 4quatresaisons4.com 1
-9rivers.com.au 1
 abegoblog.com 2
 abeyuka.com 3
 acncounseling.org 4
@@ -22,22 +20,19 @@ andreas-reitberger.de 1
 anfield-online.co.uk 4
 angeldry.com 1
 annhood.us 8
-appsol-one.com 1
 apricotpolkadot.com 1
 argonautonline.com 3
 armenianpoetrytranslations.com 1
 aromascire.com 3
-artsyfartsylife.com 99
+artsyfartsylife.com 98
 ascottechnologies.com 512
 askeladdencapital.com 3
 aufrecht.de 2
 autoblogging.pro 32
 aventureworks.com 3
-awesomesvgs.com 1
 babypoint.at 16
 babysbestbeginning.com 32
-babytoddlerfamily.com 33
-backpackingmatt.com 1
+babytoddlerfamily.com 32
 bahamascandleandsoap.com 3
 bakeacrosseurope.com 32
 balon.tibotibo.net 1
@@ -65,7 +60,7 @@ bloom-australia.com 16
 bluediamondsusa.com 3
 bookdyke.com 2
 boystobooks.com 267
-brassbonanza.com 7
+brassbonanza.com 6
 brewsterladieslibrary.org 8
 briggsfreeman.com 16
 brokenheadphones.com 3
@@ -88,7 +83,6 @@ centralbrasilia.com.br 1
 cercacorso.it 1
 chari-nikki.com 3
 checkappliance.co.uk 1
-chestofbooks.com.stason.org 1
 cheznu.tv 1
 chi-dell.com 1
 chicvegan.com 101
@@ -130,12 +124,10 @@ die-besten-partneragenturen.de 128
 digital-health-beratung.de 3
 digitalcharitylab.org 16
 digitaldirk.com 2
-diinlang.phillosoph.com 1
 dogloveanigo.com 1
 domainite.com 1
 donjondo.org 3
 donnyutton.com 32
-donuts-selber-machen.de 1
 drchelseapage.com 3
 dreamalittlebigger.com 96
 easyclickwebdesign.com 32
@@ -167,7 +159,7 @@ forum.gsra.de 1
 fox2jones.com 1
 fr.ginipi.com 1
 freelancersunion.org 32
-freshoffthegrid.com 97
+freshoffthegrid.com 96
 fuel4golf.com 3
 garagebeast.com 3
 gardencenterguide.com 1
@@ -175,13 +167,11 @@ gatsbyflappergirl.com 34
 genial.guru 19
 geschenk-freundin.net 128
 getwpplugin.com 64
-gifsboom.net 1
 gisresources.com 2
 glossedandfound.com 4
 goandtell.online 16
 gohikevirginia.com 2
 gonecampingagain.com 3
-goodstonechristmas.com 1
 gottadothehappydance.blogspot.com 32
 grocerycartchallenge.blogspot.com 1
 gymcastic.com 5
@@ -209,7 +199,6 @@ hokuogohan.fukuya20cmd.com 3
 holistichairstudiomt.com 64
 holycoast.blogspot.com 33
 homeearnpedia.com 32
-homuhomuhiro.hatenablog.jp 1
 honesttravelstories.com 1
 hostingdomain.at 128
 hourglassgroup.org 1
@@ -228,7 +217,6 @@ indiaremotesensing.com 2
 indulgewithmimi.com 1
 informaticagestionale.it 1
 instructionsheets.com 3
-iowacity.librarika.com 1
 irodori-aya.com 1
 issawedding.com 32
 itravelnet.com 35
@@ -261,7 +249,7 @@ kissingfrogs.tv 1
 kiters.it 1
 kla4unterricht.de 1
 kotonawa.com 3
-kristenhewitt.me 3
+kristenhewitt.me 2
 ladywatchpod.com 4
 lalahdelia.squarespace.com 8
 lamdash-lovers.com 3
@@ -279,7 +267,6 @@ lithuanianhomecooking.com 3
 loewin.de 1
 logiclounge.com 2
 logicwholesale.com 32
-lookatkorea.com 1
 losethemap.com 32
 lovelaughquilt.blogspot.com 3
 loveyourtraffic.com 32
@@ -305,13 +292,11 @@ maxinebranagh.co.uk 2
 maya-pg.net 1
 mba.org.il 4
 mccluresmagazine.com 35
-mcraymisadventures.com 1
 mediajunkie.com 2
 mediocremama.com 1
 meilleure-innovation.com 32
 melarowe.com 19
 melissawatercolor.blogspot.com 123
-miafolio.com 1
 mikeandgabby.com 16
 mindymeisel.com 1
 minussinus.de 3
@@ -352,7 +337,6 @@ phddepression.com 6
 pilatesreddit.com 96
 pinexpert.nl 32
 playgolfallyear.com 96
-plumbjoe.com 1
 pokeracademy.jp 3
 polyglot.jamie.ly 3
 poorikhabar.com 1
@@ -378,7 +362,7 @@ rossgoodman.com 3
 royalspaniels.com 4
 russland-knigge.de 3
 salaryman.xyz 3
-salsa4life.com 3
+salsa4life.com 2
 sanjivchopra.com 8
 sansugaku.net 1
 savesantaclara.org 2
@@ -455,7 +439,6 @@ uwleningberekenen.be 128
 vacuumpick.com 3
 vagobond.com 3
 verateschow.ca 7
-verdurier.com 1
 visitcotswoldsengland.com 1
 vive360.org 1
 waitenet.co.uk 1
@@ -470,9 +453,7 @@ will-stricken.de 131
 wisconsinhistory.org 8
 withmini.info 3
 wizardofsoul.org 1
-workhomebeacon.com 1
 workonayacht.com 29
-worldcasinodirectory.com 1
 wpdingo.com 32
 writehanded.org 16
 writtenbyanna.com 8

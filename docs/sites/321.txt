@@ -44,7 +44,6 @@ bernhardrosenberg.com 2
 best-florida-beaches.org 1
 bestpetsvacuum.com 3
 bicycle-riding-for-boomers.com 32
-bikecyclingreviews.com 1
 bikesfuture.com 3
 blackthreadsinkidslit.blogspot.com 1
 blog.ariafloat.com 2
@@ -72,7 +71,6 @@ bushchannel.com 1
 butterandbaggage.com 32
 bxnxg.com 160
 c-www.net 1
-caledunews.com 1
 cantatica.org 4
 casaltop.it 1
 catherinecoulter.com 10
@@ -113,7 +111,7 @@ disney-odekake.com 3
 diversinsolite.fr 3
 diywithchristine.com 3
 dmsworkshop.com 2
-dogtrainingmag.com 5
+dogtrainingmag.com 4
 dominaturosacea.com 64
 doublingdollars.com 3
 dreamingincode.com 2
@@ -125,7 +123,7 @@ ecoturismolatino.com 1
 edelfabrik.de 1
 ehealthtraining.com.au 3
 eiyo-huhu.com 3
-el.k9mask.com 3
+el.k9mask.com 2
 elgarcia.es 1
 elizabeth-turner.com 1
 emfchannel.com 64
@@ -147,7 +145,6 @@ folgoso.com 3
 followyourdetour.com 67
 fordedgeforum.com 32
 freedombkservices.com 1
-frugalmethods.com 1
 gangofwitches.com 16
 ganpura-t.com 1
 genias.cl 16
@@ -167,7 +164,6 @@ guatemalatransportservice.com 64
 gymwear.co.uk 1
 handmadecinema.com 8
 hangingoffthewire.com 97
-hannahblarson.com 1
 happybeertime.com 3
 happycreate.tokyo 3
 harmonia-library.com 1
@@ -191,14 +187,12 @@ iliria-agentur.com 3
 ingesaez.es 2
 inktreks.com 8
 introvertingblog.com 1
-invisible-lioness.com 1
 ishmom.com 3
 israelseen.com 2
 iwolyhome.com 1
 jeanstimmell.blogspot.com 3
 jeffbercovici.com 8
 jesussmart.com 8
-jillsavage.org 1
 jimaccounting.com 1
 joandempsey.com 1
 joe-henry.com 8
@@ -207,7 +201,6 @@ joshgitalis.com 1
 josianeveiga.webnode.page 1
 journeytoesquire.com 32
 journeytomyroots.ca 1
-juliakgarza.com 1
 kaizenben.com 2
 kameomonson.com 16
 kayewilkinsonbarley.com 8
@@ -219,7 +212,6 @@ kinyujob.com 3
 kitchen-report.net 3
 kivitv.com 3
 klutterfreeme.com 1
-kn.getappsolution.com 1
 komuro-synthesizers.com 1
 kostenlose-ausmalbilder.de 2
 koukabou.blogspot.com 3
@@ -239,7 +231,7 @@ leap.quitebeyond.de 1
 leendevos.com 2
 lele-guitar.com 1
 lgk.iqyeohan.mitarashidango.com 1
-lilyvolt.com 3
+lilyvolt.com 2
 lisadeselm.com 8
 littlevictorian.com 99
 livebild.webcam 3
@@ -263,7 +255,6 @@ mealsoutsidethebox.com 3
 medictechno.com 3
 meetmeinphiladelphia.blogspot.com 2
 meilily.com 3
-melanie-hughes-6kgs.squarespace.com 1
 menuturistico.blogspot.com 1
 merblo.com 3
 mercedesmyardley.com 26
@@ -279,7 +270,6 @@ mirai-iryou.com 3
 mm-newmedia.de 2
 monaka.dev 3
 moritaro.net 1
-mousetravelmatters.com 1
 movilevolutions.com 256
 mpepperlanglinais.com 8
 muckspout.com 8
@@ -298,7 +288,6 @@ nuboworkers.com 1
 obousan358.com 2
 olgasalar.es 3
 onb.ippin.okoshi-yasu.com 1
-onlinebabyworld.com 1
 oraculos-gratis.com 1
 ourlifeonfire.com 3
 p2e-news.com 3
@@ -310,7 +299,6 @@ parisgoneby.com 3
 pc-novice.fr 1
 peers-management.com 1
 pen2paint.com 7
-perfectlydisheveled.com 1
 personalpowertraining.net 3
 peyroniesdiseasecure.com 3
 play-experience.com 2
@@ -333,7 +321,6 @@ rapidstdtesting.com 32
 reads4tweens.com 3
 reallygoodmom.com 4
 reallysimplerecipes.co.uk 3
-rebelmagic.com 1
 rechner-unterhalt.de 4
 recipeswelove.net 3
 refletsf.com 2
@@ -363,13 +350,12 @@ sancho-blog.com 1
 sandm.com 2
 sanedia.com 3
 saohpa.org 2
-savedbyadog.com 1
 savedbytyping.com 3
 sawagaku-saitama.com 1
 sawyercustomcrafts.com 3
 sb-webservice.com 133
 schweizer-fn.de 3
-sciencetechniz.com 49
+sciencetechniz.com 48
 sentoutaisei.com 1
 sewnbynikki.info 1
 sffanz.nz 16
@@ -380,7 +366,7 @@ shirokuromegane.com 1
 shop.thelifescapecoach.com 8
 siddharthajoshi.com 2
 sidsnetwork.com 3
-simplysweethome.com 35
+simplysweethome.com 34
 sincereleeblog.com 3
 skmzlog.com 3
 softwaredevelopmenttoday.com 16
@@ -399,7 +385,6 @@ stylesonata.com 96
 suelynntan.com 8
 superfangiovanni.com 5
 susandhigginbotham.blogspot.com 1
-swfbees.com 1
 sydneyfamilydaycare.com.au 16
 taiji-forum.de 2
 tec-d.com 1
@@ -436,7 +421,6 @@ tinakoenig.com 32
 tobenai-saki.com 1
 toeni.asykow.com 1
 tokkyoblog.com 1
-tomikyblog.com 1
 tonycecala.com 34
 tore-log.com 1
 toutpourlevoyageur.com 3
@@ -457,13 +441,12 @@ unfumus.com 1
 uniquethink.com 32
 universe4x4.com 3
 unserbaublog.de 2
-untamedanimals.com 49
+untamedanimals.com 48
 usa-tourist.eu 1
 vahy.co 32
 vallevigezzo.eu 2
 vertebralarterydissection.com 2
 vibewire.com.au 1
-vlogginghero.com 1
 voehringen-regional.de 2
 voyagecg.com 32
 wakarueconomics.com 2
@@ -486,10 +469,9 @@ wood-database.com 3
 wphandleiding.nl 160
 writeclickhosting.com 32
 wtpage.info 1
-wvhv.com 1
 ww2freak.com 1
 xiii.redcrown.net 2
-xn--u9jwa791u1g0aivgk9ej22evqe.net 3
+xn--u9jwa791u1g0aivgk9ej22evqe.net 2
 yhorlife.co 96
 yorkstories.co.uk 3
 youaretheonebook.com 8

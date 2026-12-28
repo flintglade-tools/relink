@@ -36,7 +36,6 @@ babymat.fr 2
 badminton-magazine.com 3
 beauteefulliving.com 99
 berls.booklikes.com 2
-bestchoicepicks.com 1
 bestinvertergeneratorreviews.com 1
 bihadanavi.net 3
 bilantan.com 32
@@ -69,12 +68,10 @@ chinese.bruggemantung.com 2
 chowbacca.com 1
 christianfiction.blogspot.com 15
 cigma.in 1
-cityoflafayettega.com 1
 clarevanderpool.com 8
 classroom20.com 2
 climatechangeresources.org 8
 coddies.com 32
-coffeemakered.com 1
 coffeeteakingdom.com 3
 colehorton.com 3
 colproncustomfloors.com 1
@@ -111,7 +108,6 @@ diaryofspaces.com 3
 dietsupple.onamae.jp 3
 digiconasia.net 32
 digitalagogo.it 32
-divi.natureisteacher.com 1
 doctorbattisi.com 1
 doglifemag.com 32
 donnagephart.blogspot.com 8
@@ -130,7 +126,7 @@ espressoinsiders.com 3
 estatealdia.com 1
 estpolis.com 1
 eurovision-song-reviews.com 1
-evalogue.life 33
+evalogue.life 32
 excusemymoderation.com 33
 faithdriveninvestor.org 16
 farmingbase.com 3
@@ -164,11 +160,9 @@ goodtaps.com 1
 granatapfelsaft.net 3
 graydancer.libsyn.com 4
 greytopwarriors.com 32
-grouptize.com 1
 growbeyondwords.com 8
 grudge-pandemic.blog.jp 1
 halsanutrition.com 2
-handschellen.com 1
 happys365.com 3
 hashiqre.com 3
 headsetchatter.com 2
@@ -176,7 +170,6 @@ healingtheclouds.com 32
 healthyelizabeth.com 67
 heartvoice-p.com 3
 heidezimmermann.de 1
-hekimalibrary.librarika.com 1
 heyworldcreative.com 3
 hi-garden.net 1
 hidebou.blog 1
@@ -188,7 +181,6 @@ hono.chu.jp 3
 hootisland.com 2
 hotkun.shisyou.com 3
 hustlemomrepeat.com 2
-innatemoves.com 1
 inpetcare.com 3
 interaktive-geschichte.web-hamster.de 1
 intotunes.com 96
@@ -207,7 +199,6 @@ justfiredpottery.com 32
 k-diary24.com 1
 kaiganji.jp 3
 kanaemoto.com 1
-kaory.me 1
 kathi-mygarden.blogspot.com 32
 kechieco.com 3
 kei-channel.com 1
@@ -300,7 +291,6 @@ plantasquesanan.blogspot.com 1
 playgroundparkbench.com 35
 plugins.leewillis.co.uk 32
 polyphony.tokyo 3
-pompe-filtration-piscine.fr 1
 popposblog.com 2
 postcardsfromantarctica.com 3
 pregnantlog.solaniwa.net 3
@@ -323,7 +313,7 @@ revedesign.jp 1
 richardabbott.datascenesdev.com 19
 ridzimakeup.com 3
 robertjhmorrison.com 8
-robynroste.com 35
+robynroste.com 34
 room-code.net 3
 rrgbb.com 3
 ryuseki-do.sblo.jp 1
@@ -335,7 +325,6 @@ sariel.pl 16
 satoshi-ishikawa.com 3
 schaustellerbetriebe.de 1
 seabass-lure.xyz 3
-seasonsgala.com 1
 seekingthenow.com 1
 seishinmotors.com 1
 sharescafe.net 3
@@ -345,7 +334,6 @@ sicilyas.it 128
 sidehustlehq.com 3
 simplholistic.org 96
 site.loccasioneperte.com 128
-slbuddy.com 1
 smmtips.com 32
 sniffoutdoors.com 3
 snowdrop.asia 3
@@ -358,14 +346,12 @@ sourcemedicinalarts.com 2
 southernkissed.com 2
 spiritualmediablog.com 2
 ssstravel.de 128
-statusvideosguru.com 1
 steammopsreviews.co.uk 3
 stephenonsoftware.com 3
 stjohn-info.com 1
 studio-defo.com 2
 supercreator.news 8
 supersmashcache.com 104
-suppliesforemergency.com 1
 support.attribuly.com 32
 suzieboss.com 1
 swimwearinspiration.com 32
@@ -375,7 +361,6 @@ tamylife.com 1
 taylormarek.com 38
 tdtaizen.com 3
 techgyo.com 3
-technikaya.com 1
 techphotoguy.com 99
 templeemeth.org 8
 terevisione.com 1
@@ -399,7 +384,6 @@ thetravellerguru.com 1
 tierfreundespanien.de 1
 tigerblog.net 2
 tomatom.com 2
-topvalidtech.com 1
 tracidmitchell.com 2
 tranquilized-magazine.com 3
 traumreisetipps.de 2
@@ -412,11 +396,10 @@ tsutsu-ken.com 1
 tucsonbariatric.com 1
 turiage.com 2
 tyritalia.com 32
-u.m3uiptv.com 1
 unicum.de 3
-uptodateinteriors.com 99
+uptodateinteriors.com 98
 urbanpixel.io 32
-usamadetoys.net 33
+usamadetoys.net 32
 usedcar-fairladyzz32.com 2
 usedcarsit.com 2
 vellberg-regional.de 1
@@ -425,7 +408,7 @@ vickilanemysteries.blogspot.com 8
 viniprix.com 131
 vipsektor.com 128
 vivernatural.com.br 3
-vlsi-expert.com 3
+vlsi-expert.com 2
 volantes10.com 1
 vorreiordinare.it 1
 wallstuff.se 1

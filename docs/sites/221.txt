@@ -2,7 +2,6 @@
 1tak.net 3
 2525eiyou4.com 1
 2catsonthefish.com 3
-30secondstomarstourdates.com 1
 4onemore.weebly.com 1
 aconsumingpassion.com 2
 acquapendente.artecitta.it 1
@@ -70,9 +69,7 @@ career-cc.net 3
 carmenskleinewelt.de 1
 caroldunbar.com 8
 cepdivin.org 3
-chattanoogaappliancerepair.com 1
 chavikar.com 8
-chickenbreedguide.com 1
 chrisdamian.substack.com 8
 chrismorphew.com 16
 chrisradleyphotography.com 16
@@ -86,7 +83,6 @@ cmbasic.mfdweb.de 1
 coffeewithus3.com 99
 comeronocomer.es 1
 comforttrainer.net 1
-commraider.com 1
 comzo.cocolog-nifty.com 1
 concreteideas.com 1
 convoswithkaren.com 3
@@ -94,7 +90,6 @@ cookeryonline.com 5
 coralrhythm.com 1
 cotonetlavande.blogspot.com 16
 cpiub.com 2
-craftedinclay.com 1
 craftingafamily.com 96
 craftingherscents.com 3
 crosspointministry.com 1
@@ -142,7 +137,6 @@ estibri.pl 128
 evergreen.macaronikid.com 32
 evidenceministries.org 6
 extremefunnypictures.com 32
-extremehowto.com 1
 faire-part.blogspot.com 1
 familienlebenleichtgemacht.de 3
 fatco.com 32
@@ -168,7 +162,6 @@ getasquiltingstudio.com 16
 girandotoscana.com 1
 globalexcelsummit.com 32
 godsgrowinggarden.com 99
-gorgonreviews.com 1
 gracebiskie.com 32
 gracemarcus.com 8
 greatermidwestfoodways.com 8
@@ -190,9 +183,7 @@ hobbyfields.com 1
 hoffmann-software.de 128
 home-01.com 2
 home-espresso-machines.com 64
-homedecorsite.net 1
 homesandgardens.com 32
-hoppingdead.com 1
 hornoxe.com 128
 hotnviral.com 3
 ikumou-professionals.com 3
@@ -208,14 +199,13 @@ japanordic.com 2
 jayfleck.com 8
 jazzstation-oblogdearnaldodesouteiros.blogspot.com 4
 jelanews.blogspot.com 3
-jenn-smith.com 97
+jenn-smith.com 96
 jessica-patrick.com 8
 jetsonhacks.com 3
 jigyonushi-kyokasho.com 1
 jimutano.com 1
 jinenstore.com 32
 jjwargames.blogspot.com 512
-jnbsbakery.com 1
 josephscapellato.com 8
 justjen-knitsandstitches.blogspot.com 16
 kameo.site 3
@@ -278,7 +268,6 @@ menumusings.blogspot.com 256
 merceddaily.com 1
 mesrecettescookeo.fr 1
 metazoan.net 16
-miamiappliancerepair.com 1
 miamisocialholic.com 32
 michaeltritthart.com 1
 michelemorano.com 8
@@ -287,7 +276,7 @@ mindystarnsclark.blogspot.com 3
 minkis-kochschule.de 3
 mistressofthedorkness.blogspot.com 1
 mlt.wordpress.org 32
-mmafutures.com 33
+mmafutures.com 32
 mojigumi.com 3
 moralapologetics.com 16
 movie.enjoy-retirement.com 3
@@ -297,7 +286,6 @@ mumbaikaakka.com 1
 music.interpie.com 2
 mydailyspace.dk 128
 myfabfinance.com 3
-myfitnesscalculators.com 1
 myknittingnook.com 34
 mypizzacorner.com 2
 myrandrspace.blogspot.com 2
@@ -415,7 +403,7 @@ thoriumremix.com 3
 tickergrail.blogspot.com 1
 timesnooper.com 32
 tinaspicks.com 1
-tinyhousegiantjourney.com 7
+tinyhousegiantjourney.com 6
 tlipocash.com 1
 top-marketing.kasipika.com 3
 top10coupons.in 32
@@ -443,7 +431,6 @@ venisonfordinner.com 1
 verandahathletic.com 3
 virtuallyblind.com 6
 visiblemantra.blogspot.com 2
-waermekissen-kaufen.de 1
 wagstars.co.uk 2
 walkinosaka.xyz 1
 we-love-c.de 1
@@ -467,5 +454,5 @@ yoshfitness.com 1
 youandyesterday.co.uk 1
 yourchicagoguide.com 64
 yourhealthorbit.in 1
-yualexius.com 33
+yualexius.com 32
 zoids.migimaki.com 1

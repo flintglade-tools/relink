@@ -1,12 +1,10 @@
 100brucewillis.com 1
 1tokkun.jp 3
-4430.info 1
 6ft.com 8
 a2k.de 1
 abbyhanlon.com 8
 abhinavpmp.com 32
 ablackleaf.com 3
-activsupplement.com 1
 afiri-club.com 2
 afulldaylife.com 1
 airbnbspot.com 3
@@ -80,7 +78,6 @@ chi2innovations.com 3
 chinese-cliff.com 3
 chochilino.com 1
 christian-book-promotion.rcetc.com 24
-city.webindia123.com 1
 classroomhelp.com 7
 cleenland.com 8
 clobbercreations.co.uk 512
@@ -94,10 +91,7 @@ craftymomof3.com 31
 creatorcollab.club 32
 crescenteditorial.com 8
 cssfu.net 3
-cutpriceretail.com 1
 cymplified.com 16
-cynthiauntamed.com 1
-dailycaliforniapress.com 1
 dailydrama.net 1
 dalygrind.net 8
 davidharvey.org 24
@@ -118,7 +112,6 @@ dvdcheck.de 1
 eaccountable.com 32
 ecodeco.biz 2
 edithfine.com 8
-edtech101.org 1
 eirblog.com 1
 elitistbookreviews.com 16
 emilysfavorites.com 100
@@ -135,7 +128,6 @@ espacodamagica.com.br 2
 ethanhauser.com 8
 eventjubilee.com 16
 everythingcountry.ca 3
-exsplore.com 1
 fanfunwithdamianlewis.com 8
 far-far-away.de 2
 fernseh-shows.de 131
@@ -151,7 +143,7 @@ gardenmyths.com 16
 gbweddingphotographer.com 1
 geargadgetsandgizmos.com 35
 gearhungry.com 32
-gigigriffis.com 41
+gigigriffis.com 40
 glasnost.se 16
 godiva-cp.com 1
 golfclubshaftreview.com 1
@@ -275,7 +267,7 @@ moneymonarch.com 32
 motebody.siteyuh.com 1
 mtbbrasilia.com.br 128
 muvsi.in 32
-myfishtank.net 3
+myfishtank.net 2
 mykinotrailer.de 2
 mymegaportfolio.com 32
 mymmanews.com 1
@@ -294,7 +286,7 @@ nftculture.com 3
 nkmrkisk.com 1
 nomadisbeautiful.com 2
 northlandkansascity.macaronikid.com 64
-nowthatspeachy.com 33
+nowthatspeachy.com 32
 npacc.jp 3
 nyanyanyanyanko.com 1
 oddobody.com 32
@@ -316,7 +308,6 @@ pamela-logan.com 16
 patricehorvathdesign.com 32
 pattitucker.com 32
 paul.reviews 32
-paulpolitis.com 1
 pawsomebuds.com 32
 petergeye.com 8
 phred.org 2
@@ -350,7 +341,7 @@ rockstarlifelessons.com 2
 rocky-mountain-tour-guide.com 4
 roosaare.com 2
 rootsrockreview.com 1
-runnersgoal.com 3
+runnersgoal.com 2
 ruready2craft.com 2
 rvapol.com 8
 saenosuke.com 1
@@ -362,7 +353,6 @@ saxwelt.de 2
 scandalousbookblog.blogspot.com 1
 schlagermagazin.de 128
 scraps-ores.blogspot.com 1
-searchw3.com 1
 seiryuh.org 1
 senior-lifehack.com 3
 serenasabella.com 2
@@ -376,7 +366,6 @@ skincarebrandslist.com 1
 slowpoketail.com 1
 smashing-news.de 32
 snowweb.jp 3
-solartrustofamerica.com 1
 solas-cpc.org 512
 solitudesports.com 3
 sonitron.net 1
@@ -405,9 +394,7 @@ tenkoku.info 3
 tennisrage.com 32
 tentekisenseki.com 3
 the-healthy-path.org 1
-the-reviewr.com 1
 theaaronloy.com 1
-theblousebarn.com 1
 theclemsoninsider.com 32
 thecookingknitter.com 3
 thedailyaprilnava.com 2
@@ -433,7 +420,6 @@ travelufo.com 256
 tsukikase.com 2
 tumi.org 4
 tunegate.me 1
-typeb.work 1
 ucv.edu.pe 16
 ultimatesportstalk.com 3
 uniswag.com 96
@@ -445,7 +431,6 @@ viaspartners.com 96
 vidaplenaebemestar.com.br 3
 vitabellamagazine.com 3
 watanabesuguru.com 3
-wave.hatenablog.com 1
 webdisk.profoundparadigms.com 3
 wellbalancednutrition.com 3
 wholechildcounseling.com 8
@@ -455,7 +440,6 @@ winandinet.jp 34
 witch-labo.com 3
 wordpress.org 36
 wp-agency.co.uk 32
-wristelite.com 1
 wunderhaftig.net 2
 wynlv.com 32
 xeniapamfil.com 16

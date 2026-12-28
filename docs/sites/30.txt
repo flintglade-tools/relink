@@ -1,5 +1,4 @@
-1c04.com 33
-25sleeps.ca 1
+1c04.com 32
 2chan-matome.publog.jp 3
 2headed.dog 2
 2lilowls.com 64
@@ -16,7 +15,7 @@ anyssa.org 3
 apapa-f.net 1
 apoco.xsrv.jp 3
 appetoppe.com 1
-appstokids.blogspot.com 3
+appstokids.blogspot.com 2
 araboolog.net 1
 aroundphoenixville.com 10
 arttruckseki.com 1
@@ -45,7 +44,6 @@ blog.kenweiner.com 3
 blog.yoshisuke.com 1
 blue-hip.com 3
 booksandsuch.com 8
-bootratings.com 1
 bosoalternativelife.com 1
 bossthekitchen.com 3
 bostonarts.org 8
@@ -70,11 +68,9 @@ caticles.com 96
 cercatricedistorie.blogspot.com 1
 chicagosmma.com 96
 chickencoopplansmanual.com 1
-chikuchikupark.com 1
 christiefo.com 3
 cinemaetv.net 3
 circumlocution.net 24
-compassionatecuisineblog.com 1
 cookingfromheart.com 1
 copitchinc.com 1
 corgiguide.com 39
@@ -88,12 +84,10 @@ croissant28.com 3
 culturaseriefila.com 1
 curbside.tv 33
 cure-4.com 3
-d-numa.com 1
 danbeckeroutdoors.com 64
 danieldarling.com 2
 darwincatholic.blogspot.com 3
-dashcameras.net 1
-delapuravida.com 97
+delapuravida.com 96
 denkou1syu.net 3
 deporteysalud.info 1
 designtofuture.com 1
@@ -128,7 +122,6 @@ etiquette.it 128
 evidencelive.org 32
 exe.tyo.ro 1
 explorandorincones.es 1
-extractedmagazine.com 1
 facing-my-life.de 3
 factorytwofour.com 2
 fadiafaqir.com 24
@@ -152,7 +145,6 @@ gallery.faltupana.in 1
 gamerszone.jp 2
 gartenbuch-shop.de 1
 geinou-resistance.info 2
-globalchant.org 1
 gluten-free-kochokocho.shop 1
 gluterra.com 3
 gmamanoikuji.com 1
@@ -204,7 +196,6 @@ jesskleinstudio.com 96
 jillshevlindesign.com 96
 jimshooter.com 3
 jnicholeparkins.com 11
-johnmayergear.com 1
 johnrichardstephens.com 8
 julietterossant.com 4
 justtalk.com.ua 8
@@ -215,9 +206,8 @@ kaitanchronicles.com 8
 kaitlinsolimine.com 8
 katehanley.com 8
 kazimaru.net 1
-kenflannery.wixsite.com 1
 kidfriendly.fr 2
-kidsaversnetwork.com 3
+kidsaversnetwork.com 2
 kidzaurus.com 3
 kimura-ke.com 3
 kininaru-koneta.net 2
@@ -240,14 +230,13 @@ lestendancesbymarina.com 130
 letsgetbeyondtolerance.blogspot.com 17
 librosycomicsdestarwars.com 1
 lifeofloops.com 3
-lifeshehas.com 35
+lifeshehas.com 34
 lisahicksinteriors.com 32
 litechinstitute.com 1
 livingoncloudnine9.com 97
 louisegalveston.blogspot.com 8
 louisenayer.com 8
 lovableloops.com 64
-lpsmerch.com 1
 lucasmanual.com 1
 mabumom.com 16
 maitravelsite.com 2
@@ -269,13 +258,12 @@ meinhollandrad.de 2
 mekomit.co.il 16
 merrie-destefano.blogspot.com 8
 mi-libera.com 1
-mindfulmomma.com 97
+mindfulmomma.com 96
 mischa-miltenberger.de 3
 mjgalaxia.com 3
 mlblogos.homemarker.com 1
 musictheoryshop.com 3
 mybossa.com 6
-neco-desarrollo.es 1
 neeeeeee.me 3
 nerdalertbooklove.blogspot.com 17
 nerdyromanticspodcast.com 1
@@ -293,7 +281,7 @@ null-fehler.biz 3
 oddanduntold.com 3
 oilyskinguide.com 3
 oklaroots.com 99
-oldworldtaste.com 3
+oldworldtaste.com 2
 omura.com 32
 onlyodds.in 1
 ornamentsdeals.com 1
@@ -335,7 +323,6 @@ royaumebebe.com 3
 ruedauvergne.fr 1
 rugbydiary.net 3
 ruralretreat.jp 3
-s-supporter.hatenablog.jp 1
 sabordelobueno.com 3
 satton.info 1
 sd-sedori.com 2
@@ -355,7 +342,6 @@ six-pack-abs-workouts.com 256
 ski-fahren.com 2
 skill-builder.uk 1
 smallbiz-resources.com 3
-smallfarmincomeideas.com 1
 smartlife.tech 3
 smutbuttons.com 16
 snowman-information.com 3
@@ -389,14 +375,14 @@ thangavelmanickadevar.blogspot.com 1
 thebeatlezone.com 1
 thebestcoffeebeans.com 1
 thechoppingblock.com 8
-thegamegirl.club 3
+thegamegirl.club 2
 thegreentiquessolution.blogspot.com 7
 theheartofsuccessbook.com 2
 theknicknackery.com 8
 thelastoprichnik.blogspot.com 1
 themissionwithin.com 32
 thepromotes.com 96
-thereadinglists.com 3
+thereadinglists.com 2
 theupperdeck.com 1
 thule.it 1
 timpetools.de 128
@@ -420,7 +406,6 @@ utsukushigahara.info 1
 utsunukeblog.com 1
 vegerarchy.com 3
 verdesurf.com 3
-vickirossart.com 1
 vintagepens.com 1
 violetsteel.com 2
 virtualprofits.net 32

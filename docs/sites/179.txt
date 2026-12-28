@@ -2,8 +2,7 @@
 3d-printcreator.com 32
 43fitness.com 32
 a-inquiry.com 3
-acleanbake.com 33
-acorntops.weebly.com 1
+acleanbake.com 32
 adayinthelifeofraisingsixmunchkins.blogspot.com 288
 air4ple.com 3
 akashi-journal.com 3
@@ -71,7 +70,6 @@ chap-guitar.com 1
 charlotte-game.com 1
 chimptrips.com 2
 choudoii-blog.com 3
-ciao.kitchen 1
 cigbest.com 32
 closet-clothes.com 3
 codexgalactic.com 3
@@ -82,7 +80,6 @@ craftingwhileiwait.blogspot.com 96
 crazy4couponing.com 96
 creativewarrior.com.au 96
 criticalthinkeracademy.teachable.com 7
-crunchandfizz.com 1
 cs.lightcarbon.com 3
 curiousclaire.co.uk 3
 cutelittlepaper.com 64
@@ -131,7 +128,7 @@ fbjfit.com 32
 fearlesslyitaly.com 32
 feel-affinities.com 1
 findingyourbliss.com 1
-fishsupplyguide.com 97
+fishsupplyguide.com 96
 fittbodies.com 32
 foodinjars.com 10
 formercharider.net 1
@@ -153,10 +150,8 @@ garytmcdonald.com 8
 geeolives.com 32
 gekoblog.org 1
 gemiddelden.nl 128
-gemsofafricagallery.com 1
 gesundreisen.eu 128
 getpaidbootcamp.com 32
-girlwithanearring.blogspot.com 1
 girtby.net 16
 glamgranolatravel.com 35
 greengamers.earth 1
@@ -179,7 +174,6 @@ hotlemon-tea.com 1
 hour25.net 2
 howtoteachanovel.blogspot.com 1
 hshampoo.com 2
-huntingnote.com 1
 ideasbabyroom.com 39
 ilrimorchiatore.com 128
 iltuo.it 128
@@ -209,16 +203,13 @@ juliefeelsgood.de 2
 justthewoods.com 103
 jwgi.de 1
 kamandula.es 2
-kanritsuriba.com 1
 kapstadt-tour.com 130
 karafuru-style.com 3
 katieduckworth.com 512
 katzenelnbogen-regional.de 3
 kellymcclymerbooks.com 1
 kevingoetz360.com 8
-kinderautositz-test.com 1
 klday.com 8
-kodiufc.com 1
 kohkira.com 1
 kojintekina.net 3
 kommunikationforlivet.dk 16
@@ -272,7 +263,6 @@ minivelovely.com 1
 mixitv.de 1
 miyawakiatsushi.net 1
 mizosho.com 1
-mmalife.com 1
 mmaratings.com 32
 mommaeverafter.com 3
 mommanagingchaos.com 35
@@ -305,7 +295,6 @@ ogrzewanie.drewnozamiastbenzyny.pl 2
 oh-sheet.com 2
 omventure.com 32
 opticsforhire.com 64
-optimizedheath.com 1
 osasaf.com 3
 osikkosakuhin.com 3
 outdoorsgap.com 3
@@ -341,7 +330,6 @@ rainha.com 3
 rakthai.tokyo 3
 randomlygeeky.com 1
 raon-terastorys.com 3
-rappersinthestu.com 1
 ras-de-cou.fr 3
 ratgeberbox.de 131
 ratters.com 2
@@ -362,7 +350,6 @@ rogreviews.com 3
 ronmartblog.com 295
 rr117.com 33
 ru-pi-q.seesaa.net 1
-rydoze.com 1
 samanthawebberphotography.com 2
 sameshima-masashi.com 3
 samp02.keter.tokyo 1
@@ -370,13 +357,11 @@ science-tanka.info 1
 seatnerds.com 32
 sentimental-sunset.com 3
 seriouslynatural.org 35
-sgl.squarespace.com 1
 shadowrealminc.com 1
 shany.com 32
 sheldonbrown.com 1
 shiawase-kigaku-k9.net 1
 shorinji-netbusiness.jp 3
-shoutincolor.com 1
 simply.lorasbeauty.com 3
 skihelm-mit-visier.de 3
 slawische-heilweisen.de 1
@@ -408,7 +393,6 @@ tamautorumors.com 32
 tategami.cocolog-nifty.com 1
 teachspeech365.com 3
 techdaring.com 2
-televa.com 1
 tennis-kojilog.com 1
 tenpinbowling.ie 32
 tesp.co.uk 5
@@ -423,7 +407,6 @@ thelabradorsite.com 3
 thelatestkate.art 16
 themessyepicure.com 2
 themindfulpalate.com 2
-thestreetssalute.com 1
 thesweetbits.com 96
 thezenofgaming.co.uk 512
 thissideofheavenblog.com 35
@@ -445,7 +428,7 @@ trips-4-lovers.de 3
 tucuatro.com 3
 tukini-saboten.com 1
 turbocomic.com 3
-twincitiesfrugalmom.com 3
+twincitiesfrugalmom.com 2
 twitchdj.com 3
 tytoneves.com.br 1
 uneidou.com 3
@@ -454,7 +437,6 @@ unitedstatesghosttowns.com 64
 unityisstrength.org.uk 16
 unlockit.com 1
 urmccf.org 4
-urpartner.com 1
 usagi.cn 3
 vaxrv.com 3
 veganitalia.com 2
@@ -479,7 +461,6 @@ wkq.atuu.kimodameshi.com 1
 womenswork.org 8
 workplacepet.com 3
 writersconnection.org 8
-writestation.com 1
 wunderbar.jp 1
 xiaolongchakan.com 1
 xn--m9j180k8mx.com 1

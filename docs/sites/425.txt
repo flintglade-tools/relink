@@ -44,7 +44,6 @@ astrodatablog.blogspot.com 3
 avvocatomassaro.net 128
 b2bmarketing.technology 32
 background.sizeniro.com 1
-bakingdocmom.com 1
 balkanbluebeat.com 2
 beafreelanceblogger.com 2
 beingpahadia.com 1
@@ -94,11 +93,8 @@ confessionsofacleaninglady.com 96
 consoglobe.com 3
 converge.net 24
 crazycomputing.net 6
-createwithclaudia.com 1
-crfw.librarika.com 1
 crockpotladies.com 3
 cubbyathome.com 32
-culinarylore.com 1
 cynthialeitichsmith.com 24
 danjarvis.us 3
 daskreativeuniversum.de 3
@@ -122,7 +118,6 @@ drummercafe.com 3
 dt-planaria.com 3
 dulceida.com 128
 dutchaustralianculturalcentre.com.au 16
-e-deep.org 1
 eclecticatbest.com 3
 edison-univ.blogspot.com 3
 edmbu.com 3
@@ -140,7 +135,6 @@ family-fishing.com 3
 fashionsicons.com 32
 fastncuriousoffroad.com 3
 fibroidsecondopinion.com 3
-filterbestreviews.com 1
 followchain.org 3
 foodfirefriends.com 96
 fridaynightwives.com 3
@@ -153,7 +147,6 @@ gardenweb.com 16
 gear-gear.com 10
 gedankenfrei.net 3
 genevaglobal.com 8
-getfitfocus.com 1
 getnickt.blogspot.com 1
 giraffe-group.co.jp 3
 giti-giti.com 3
@@ -211,7 +204,7 @@ jseditions.fr 1
 justingo.com 8
 justthefacts.org 2
 kaalkop.com 1
-kabulmobile.com 17
+kabulmobile.com 16
 kakuyasu-simfan.com 3
 kampfsportschule-brunsbuettel.de 1
 kanada.eu 2
@@ -243,7 +236,6 @@ livingloose.com 3
 lizmoore.net 8
 looksgoodworkswell.blogspot.com 2
 lowend.fun 1
-luiscastellanos.org 1
 lyingforjesus.org 2
 mainegardenideas.com 3
 makecash.top 32
@@ -266,7 +258,6 @@ mito-gram.com 1
 mittelalter-entdecken.de 3
 miyagi34.com 3
 mlku-to.com 1
-moderndrummer.com 1
 mok.pops.obunko.com 1
 mordfall-angelika-foeger-graen.com 1
 moto819.com 1
@@ -280,7 +271,7 @@ mysteryshoppingequipment.com 1
 nariwai.net 1
 nat-you.com 4
 naturaldogtraining.com 3
-needweddingfavors.com 3
+needweddingfavors.com 2
 neighbourhoodmatters.com.au 16
 nerdkings.com 2
 newbiemom.com 3
@@ -329,7 +320,6 @@ plegaorigami.com 3
 pot-de-depart.fr 3
 powerefficiencyguide4all.com 32
 prettypluspep.com 39
-priyasfeast.net 1
 pro-fun.de 128
 procrastinators-anonymous.org 4
 professional-organizer.com 32
@@ -349,7 +339,6 @@ reachformontessori.com 99
 readthyself.com 3
 receitasmfp.com 1
 recomendaciones.top 1
-relivingthedead.com 1
 resonantequus.com 8
 retirementcareservices.co.uk 1
 reunionsaveurs.com 1
@@ -365,7 +354,7 @@ romanacaren.com 1
 romantische-garten-liebe.de 1
 roomieremote.com 4
 roseatwater.com 33
-ruralsprout.com 97
+ruralsprout.com 96
 russorobertootorino.com 160
 ryushinkai.com 3
 s-kueche.com 2
@@ -434,7 +423,6 @@ teawithjaine.com 32
 techforwardcabinetmaker.com 32
 theautomatedeconomy.com 3
 thedivareview.com 3
-thegoldensclub.com 1
 thehomemadeparty.com 3
 thehuman.12writing.com 1
 theinkycreative.com 96
@@ -442,7 +430,6 @@ theintrovertedblogger.com 32
 themoissanite.com 3
 themoviereport.com 39
 thescorchingpoint.com 32
-thesongfoundry.com 1
 thisisnotnotmydayjob.blogspot.com 3
 thriftydecorchick.com 32
 timetraveltips.com 7
@@ -466,9 +453,7 @@ venetonutrizione.info 1
 venture-finance.jp 1
 verbenahealingarts.com 3
 verykerryberry.blogspot.com 563
-vintageguitarvalues.info 1
 vivawellnesswi.com 3
-viviendoporelmundo.com 1
 voheroes.com 3
 walleyetelevision.com 3
 wedding-navi.com 3

@@ -6,7 +6,6 @@
 49writers.blogspot.com 2
 5thelementpemf.com 32
 aba-adler.com 1
-acmansite.com 1
 acruisingcouple.com 3
 afterhoursstamper.com 67
 akaxx-2.cocolog-nifty.com 1
@@ -52,7 +51,7 @@ bentomonsters.com 16
 best-powertower.com 1
 binocle-factory.com 3
 biohackingcollective.com 34
-bitsofpositivity.com 371
+bitsofpositivity.com 370
 blazeblue.tokyo 1
 blog.parentsforchrist.com 3
 blog.takasun.com 1
@@ -106,7 +105,7 @@ dancelookllc.com 64
 dancingcowboy.com 3
 date-chan.com 3
 de.ethancross.com 8
-de.k9mask.com 3
+de.k9mask.com 2
 deals.teamuptalk.com 32
 delightfullylowcarb.com 32
 derechoparatodos.com 1
@@ -115,11 +114,10 @@ deutschabitur.de 1
 dialysisroom.com 2
 dicashomeschooling.com 3
 digital-swing.com 1
-digitmath.com 1
 dillinghamdefense.com 32
 disabledparents.net 3
 doggyxyz.com 1
-doiturselfnow.com 3
+doiturselfnow.com 2
 dolce-gravure.jp 3
 dorkdiariesbooks.com 8
 dotnetcrunch.in 35
@@ -148,7 +146,6 @@ fiebrelectora.blogspot.com 1
 filamentstories.com 32
 filmclub.es 1
 finblog.de 1
-firearmsdaddy.com 1
 firsttinyhome.com 1
 fishingwaderspro.com 4
 fitnessfighters.co.uk 99
@@ -171,7 +168,6 @@ gemmamanning.com 16
 gensen-kakenagashi.jp 3
 georgemelly.co.uk 4
 geraldckane.com 8
-getthereview.net 1
 girlinflorence.com 18
 givemethedirt.com 32
 global-familia.com 3
@@ -191,9 +187,7 @@ harbourbreezehome.com 99
 haruhana2023.com 1
 harvest-srl.com 3
 healthmanagementcorp.com 1
-healtholino.com 1
 helengbailey.com 34
-helentech.jp 1
 helped.us 2
 hikerfeed.com 1
 hinabiyu.com 1
@@ -202,7 +196,6 @@ hmier.blogspot.com 96
 hobbygarten.de 3
 holisticfamilypracticeva.com 1
 hopkinshoppinhappenings.com 1
-huawei-handy.bernaunet.eu 1
 hundredpercentchance.com 8
 icdietproject.com 3
 ichiroimo.com 1
@@ -247,7 +240,6 @@ kikitarou.com 1
 kindergartenkiosk.com 1
 kindergartenmom.com 1
 komugiko-daisuki.com 2
-koreripi.com 1
 kousuiosusume.com 2
 krnlmagazine.com 8
 kyojiohno.cocolog-nifty.com 3
@@ -310,7 +302,6 @@ moneybuzz.net 32
 moonlightasset.com 1
 morublog.com 1
 moto4.it 1
-moviechurches.com 1
 moviereplicars.net 96
 mrtonneau.com 3
 muddydogs.life 2
@@ -319,7 +310,6 @@ munekichi.com 1
 musicfashionblog.com 1
 mychway.shop 32
 mymakeupbrushset.com 1
-mysoulfulhome.com 1
 nakatsuphoto.com 1
 neuenstadt-am-kocher-regional.de 1
 neustadt-am-kulm-regional.de 1
@@ -389,19 +379,16 @@ sangostyle.com 3
 sarahbowmar.com 32
 sarahskarten.com 1
 saranheyohandora.com 1
-sdlibrary.librarika.com 1
 seafrontmedia.co.uk 3
-seimusic.info 1
-sharireplogle.com 1
 shiitani.net 1
 shop.naturesgiftunlocked.com 3
 sifle.de 1
-sillyamerica.com 35
+sillyamerica.com 34
 singaporetravel1.com 1
 sisternovelists.com 8
 site316.com 3
 snapsoftball.com 1
-soberfemale.com 3
+soberfemale.com 2
 sr-parents.com 99
 stairs4u.com 2
 standunshaken.com 1
@@ -416,7 +403,6 @@ super-dupertoybox.blogspot.com 1
 svenkleinfotografie.de 1
 sweetcheeksandsavings.com 34
 taekwondonation.com 1
-tahoereport.com 1
 takeofujii.net 32
 taniblog-8-hfs.com 1
 tanrom.net 3
@@ -427,19 +413,14 @@ tessaafshar.com 8
 thanksgivingnovember.com 3
 the-modern-socialite.com 32
 the10principles.com 16
-theartofhandtools.com 1
 thebeautybackpacker.co.uk 3
 thebookwars.blogspot.com 16
 theboot.com 3
-thecostumerag.com 1
 thefamiliars.com 8
 thefishow.com 2
 thegamescabin.com 1
 thesarahstories.com 35
-theunvirtuousvegetarian.com 1
 this-weeks-walks.walkingclub.org.uk 1
-throttleholic.com 1
-tierrapost.net 1
 tiggerpritchard.com 512
 tomshistoryblog.com 1
 toolsforchange.org 32
@@ -451,7 +432,6 @@ tsohf.cavenoid.com 8
 tsuhanoyakudachi.com 1
 tuesdayswithjacob.com 2
 tukishiro01.com 3
-two-pack-sbs.blogspot.com 1
 umbrella-grow.co.jp 1
 unlimitedhangout.com 16
 uranai-debut.com 2
@@ -461,7 +441,6 @@ vantrue.com.au 32
 vegimalltag.de 3
 verbraucher-service.de 3
 vesab.de 3
-vidiotschannel.com 1
 vietnam-reiseprofi.com 128
 vivesancristobal.com 128
 voguemou.com 32
@@ -481,11 +460,10 @@ windowsontheworld.net 16
 winett.com 1
 wisewombman.com 16
 workroom.ph 32
-worlddrop.net 1
 worldlatestinfo.com 2
 worldscheapestdestinations.com 1
 wundef.com 8
-xn--12cfm4cab2b2dcbd3bo2ae1gsakk2bh93c.com 3
+xn--12cfm4cab2b2dcbd3bo2ae1gsakk2bh93c.com 2
 xn--kruterbuch-empfehlung-61b.de 3
 xn--u9j0md1592aqmt715c.net 3
 y-momiji.com 1
@@ -494,7 +472,6 @@ yarnwars.com 32
 yoleoyocomento.blogspot.com 16
 youchan.com 1
 yourinterviewcoach.co.uk 3
-yoursiteneedsme.com 1
 ypod.cymru 3
 ys-lesson.com 1
 yuichi.nu 1

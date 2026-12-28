@@ -4,7 +4,6 @@
 2mostimportantdays.com 8
 33f4.cn 128
 45-english.com 3
-acmelocksmith.com 1
 adelebuck.com 3
 adslane.com 1
 aegypten-urlauber.de 132
@@ -73,9 +72,7 @@ carancaran.com 1
 catan.kyovo.org 4
 catcherweb.com 3
 caveandpost.com 32
-cdn4.projectmealplan.com 1
 centredesolutionsante.com 32
-changeinseconds.com 1
 channygans.com 3
 chapellestlaurent.com 3
 chefeddy.com 1
@@ -83,20 +80,19 @@ chemda.com 8
 chicshopperchick.com 2
 cibered.com 32
 cockycrocheter.com 96
-coffeeandteaboutique.co.uk 33
+coffeeandteaboutique.co.uk 32
 complyport.co.uk 1
 cookiesstamp.com 3
 course-notes.org 1
 cozinfo.com 96
 craftingbycarol.blogspot.com 32
 createwithcheiron.com 96
-creeklinehouse.com 97
+creeklinehouse.com 96
 creer-hair.com 3
 cs.litlovers.com 3
 cumbrowski.com 164
 cybersecuritymag.com 32
 d-illust.com 2
-damned.org 1
 danielleworld.com 8
 dasspringseil.de 1
 davidchrisinger.com 8
@@ -108,7 +104,6 @@ deeperintomusic.net 1
 dice-k.info 2
 diegoguerrero.info 1
 digital-editorial.com 2
-digitalaudiowiz.com 1
 directorywidzard.com 32
 dirtymotorcycleadventures.com 1
 dispatchesfromtheisland.blogspot.com 4
@@ -134,7 +129,6 @@ exurbe.libsyn.com 8
 faia.christianpohler.at 1
 falcon-one.net 1
 farmakis.gr 16
-fashiontrendforward.com 1
 fastenpraxis.de 1
 favour-hair.com 3
 feedmelikeyoumeanit.blogspot.com 3
@@ -155,7 +149,6 @@ frestocks.com 3
 fromcaterpillarstobutterflies.com 3
 fudousanpo.com 3
 gabriellevezina.com 104
-gadgetswright.com 1
 gameactuality.com 1
 garden-blog.de 3
 gardening.org 32
@@ -217,8 +210,7 @@ jenniferannemessing.wixsite.com 8
 jennypearce.com.au 17
 jenron-designs.com 99
 jiftup.com 1
-jimmystoysandgames.com 1
-jrelibrary.com 3
+jrelibrary.com 2
 juliannetaylorstyle.com 64
 jumeauxandco.com 1
 jyohoku-estate.com 3
@@ -242,7 +234,6 @@ kousakuland.com 1
 koyomikisetsu.com 1
 kreativzimmer.net 2
 kristenkalp.com 11
-kryptonkodi.com 1
 kunstmalerei-schott.de 128
 kyg.okusan.bufsiz.jp 1
 lake-constance.com 16
@@ -266,7 +257,6 @@ logicalrabbit.jp 1
 lostaddictsblog.com 1
 lovetolisten.de 3
 lowtoxinrabbit.com 16
-ls1rx8.com 1
 lucachittaro.nova100.ilsole24ore.com 2
 lucid-dreaming-advice.com 8
 luckyorchiddesigns.com 1
@@ -286,7 +276,6 @@ marialopes-maria.blogspot.com 128
 masafumi.cocolog-nifty.com 1
 mattwingett.com 3
 media.wiing-wsc.com 1
-mentalnerd.com 1
 mexicoqt.com 3
 mgassociation.org 32
 migaruna.com 3
@@ -307,7 +296,6 @@ mycreativekingdom.com 1
 mylittlegreengarden.com 64
 mywaytocook.com 1
 naughtybitsbookreviews.blogspot.com 1
-nekonometravel.com 1
 nenkin.yoshimura-sr.com 1
 nerdzone-blog.de 1
 net-und-web.de 1
@@ -325,7 +313,6 @@ origym.co.uk 34
 outdoorsmecca.com 3
 partnergap.com 32
 paulweller-jp.net 3
-pdfhive.com 1
 penguin-pharma.com 1
 perromochilero.com 1
 pfm.jyanjyan.kumogakure.com 1
@@ -333,25 +320,20 @@ philly.thedrinknation.com 2
 piccola-bella-napoli-bregenz.smarto.net 2
 piglovesmouse.com 3
 platacoloidal.co 96
-pmexamsmartnotes.com 3
+pmexamsmartnotes.com 2
 podjetnistvo.delo.si 16
-popularhomeimprovement.com 1
 practicalresearchparenting.com 19
-presglossary.indezine.com 1
 pressurecookingtoday.com 11
 psycho-analy.net 3
-pugcity.org 1
 qhgaechwyg.firebaseapp.com 1
 rachelhengqp.com 8
 rachelsearles.com 8
-rackpick.com 1
-racsotrader.com 1
 radiocamino.net 3
 raffaelapflueger.com 1
 rathandco.com 2
 rcaguilar.com 3
 realityme.net 3
-rebelmoms.com 33
+rebelmoms.com 32
 recal.jp 1
 receitasdanat.com.br 1
 recipe.tenzo.net 1
@@ -359,7 +341,6 @@ reiseversicherung.tips 1
 relatedsite.com 16
 remember-leos-mc.de 1
 rental-camper.jp 1
-retro1025.com 1
 reviewcivilpe.com 3
 revista.poemame.com 3
 rezeptservices.at 1
@@ -381,7 +362,7 @@ schoolrise.jp 1
 scopeuout.co.nz 2
 secondgeekhood.com 2
 selbstdarstellungssucht.de 2
-seniorsafetyadvice.com 35
+seniorsafetyadvice.com 34
 sewsimplebags.com 32
 sharonbiggswaller.com 8
 shbarcelona.com 16
@@ -401,7 +382,7 @@ songsforteaching.com 3
 soulcamp.online 3
 souvenir-hair.com 3
 sprachluecke.com 1
-stacisalazar.com 33
+stacisalazar.com 32
 star82review.com 2
 steepangle.com 3
 stern-basteln.de 4
@@ -423,7 +404,7 @@ tartufo.org 1
 tawnyballardphotography.com 32
 teacheryuki.com 1
 teiji-taisha.com 3
-teknonel.com 33
+teknonel.com 32
 teluguswag.com 2
 the-back-room.org 8
 the-legion-of-decency.blogspot.com 2
@@ -465,8 +446,7 @@ wambooli.com 3
 wasatoshi-guitar.com 3
 webmaster-source.com 32
 wheatoncollege.blog 8
-wheel-sizes.com 3
-where2journeynext.com 1
+wheel-sizes.com 2
 wildheavenfarms.com 3
 wizardwalk.com 2
 wonderfulathome.blogspot.com 32
@@ -476,7 +456,6 @@ worldforum.jp 7
 worldmetrics.org 32
 worldofintegratedresorts.blogspot.com 3
 www-old.bartlettpublishing.com 4
-xn--cck7fxbya.xyz 1
 xn--cue-293b9b3g8b4c.net 3
 xn--gteborg-q1a.net 128
 yamaurayasuhiro.com 3

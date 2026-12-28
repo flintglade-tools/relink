@@ -18,7 +18,6 @@ alex.arfmedia.com 129
 aliciaeverafter.com 35
 andrewdubber.com 6
 answering-islam.de 4
-anyoutdoors.com 1
 apfelcenter.de 128
 apha.org 8
 applianceassistant.com 2
@@ -55,7 +54,7 @@ bogleheads.es 1
 bone-conduction.com 97
 bookfoundry.ai 8
 borge.dk 6
-bornagainboating.com 33
+bornagainboating.com 32
 boscarol.com 3
 boutdegomme.fr 3
 brainybackpackers.com 32
@@ -63,15 +62,14 @@ bridgitdanner.com 35
 brndle.com 32
 brooklynmathtutors.com 2
 buddit-net.wahoo1205.link 1
-campingandcamping.com 3
+campingandcamping.com 2
 campnou.de 128
 cartes-bancaires-gratuites.fr 128
 cashback-anbieter.com 131
 casino-fan.net 3
-catchourtravelbug.com 3
+catchourtravelbug.com 2
 chessbazaar.com 32
 chickchicksewing.blogspot.com 3
-chickencoopguides.com 1
 chinalanguage.seesaa.net 4
 chiyobear.info 1
 christianity.com 1
@@ -89,7 +87,6 @@ cosmos-ink.com 96
 cosylife.co.uk 1
 craftgossip.com 34
 crazycoffeebean.com 3
-crewroom.ca 1
 crochetncrafts.com 2
 crossroadpublishing.com 4
 currentkick.com 1
@@ -136,14 +133,12 @@ enjoysaving.xyz 3
 entsafter-kaufen.net 3
 esimoney.com 2
 esterdaphne.blogspot.com 3
-evolvingwellness.com 1
 extreme-movies.cool4you.eu 3
 fabricadeartesania.com 1
 fabulousdoodles.blogspot.com 4
 family.org.sg 16
 feetmd.com 1
 fit-2-hoop.com 36
-fitlivinglifestyle.com 1
 flaggingdown.com 8
 fluentincoffee.com 99
 footballs.jp 7
@@ -154,9 +149,8 @@ freeinsup.com 32
 frontaalnaakt.nl 16
 fussfactory.com 8
 gagnerloto.fr 3
-gameglide.com 35
+gameglide.com 34
 gameshogun.ws 1
-gamingbelle.com 1
 garagespot.com 1
 gardencentreguide.co.uk 2
 gdan.jp 3
@@ -166,7 +160,6 @@ getcasely.com 32
 giocopadel.com 1
 glbproductions.com 6
 global-crown.com 1
-global-goose.com 1
 go.megandixononline.com 32
 guidebpm.com 3
 h-pan-zuki-blog.com 1
@@ -187,7 +180,6 @@ how-to-pizza.de 98
 human-design-education.com 3
 hundebett-dogg.de 128
 hunterstorm.com 8
-ibnsina.librarika.com 1
 ideenparty.com 3
 igc-forum.de 1
 ikujira.com 3
@@ -195,8 +187,7 @@ ilblogdigio.it 1
 illini-club.jp 4
 ilmondodilella88.blogspot.com 32
 imli.com 130
-indoorbreathing.com 97
-inflatableboater.com 1
+indoorbreathing.com 96
 infoline.bplaced.de 128
 innocence-plus.com 3
 isearch.kiev.ua 32
@@ -224,7 +215,7 @@ karinkalife.com 3
 kayakcat.com 1
 kbjojo.com 1
 keepingchickensnz.com 16
-kenfeting.com 33
+kenfeting.com 32
 kickincrochet.com 99
 kico.es 32
 kilima.com 1
@@ -249,12 +240,11 @@ littabi.com 3
 littleduckie.com.au 3
 littlepeanuts.ie 3
 live-well-fit.com 32
-livelytable.com 3
+livelytable.com 2
 lo-bo.com 8
 lovenurture.com 1
 lycopene.uripongifted.com 3
 lynnerees.com 16
-madebycarolina.com 1
 magokoroplus.com 3
 maialnakib.com 8
 malagaes.com 128
@@ -314,7 +304,7 @@ palabrasdefe.info 1
 parenting.leehansen.com 34
 pariscon.com 3
 parliamodicucina.com 1
-patriotresource.com 3
+patriotresource.com 2
 patterner.net 1
 payetteback.com 32
 pepesplants.com 3
@@ -328,7 +318,6 @@ positionreussite.com 1
 powderinjectionmoulding.com 1
 praxis-frisch.de 2
 predictiveindex.com 8
-premiermountaininsurance.com 1
 preppersportal.com 3
 pressetext.com 128
 proverbiallyemily.com 3
@@ -348,7 +337,7 @@ realpigeons.com 8
 rebecaleemorales.com 8
 rebeccashaw.co.uk 16
 reise-koffer-test.de 3
-researchparent.com 33
+researchparent.com 32
 retropopmagazine.com 1
 riccardodemassimi.com 160
 robert-zucker.com 3
@@ -380,7 +369,6 @@ smile-life-cloudcat.com 1
 smyck.net 2
 so-geht-chromebook.de 3
 so-on.link 1
-societyhealth.org 1
 spicyexchange.com 97
 spiritual-box.net 3
 spotlight-jp.com 1
@@ -397,7 +385,6 @@ sunsoilwater.life 2
 syufu-jitan.com 3
 tabibike.net 1
 tabicamp.net 3
-tabledecuisson.com 1
 takibi.blog 3
 talbraiman.com 32
 talkinginallcaps.com 3
@@ -457,7 +444,6 @@ wackelwald.de 2
 wanderousaffair.com 64
 warthunder-skins.de 2
 wayne-wise.com 1
-webmanga.link 1
 webwire.com 16
 wecandoallthings.blogspot.com 5
 wefacecook.com 1
@@ -468,7 +454,6 @@ whywhywhy.jp 1
 womplestudios.com 32
 wpmet.com 32
 xn--o9jzh9dxdv13qdhoj3erv0f.com 3
-yamagoya-moroq.blogspot.com 1
 yourlifevents.com 6
 yurudokuonline.com 3
 yururinnews.com 3

@@ -51,7 +51,6 @@ bookslope.jp 1
 bootsinbaghdad.blogspot.com 1
 bousaiportal.com 1
 brettharriman.com 1
-brianwildsmith.com 1
 brotgelehrte.de 1
 bubbarecetas.com 1
 buydmtvapeoregon.com 64
@@ -72,7 +71,6 @@ coachesoftechnology.com 2
 coachingleaders.co.uk 3
 coastrangecollective.com 32
 coc.emmeohan.kibisuwokaesu.com 1
-cogenicamedia.com 1
 comicslifestyle.com 8
 comicsreview.co.uk 1
 confidenceheadquarters.com 3
@@ -93,7 +91,6 @@ disc-o-inferno.com 4
 dissenysoriola.es 1
 download-monitor.com 32
 dqn.sakusakutto.jp 1
-dramafan.club 1
 dramimi.com 3
 drangelawalk.com 32
 drchazan.blogspot.com 25
@@ -102,9 +99,7 @@ dreamyposy.com 3
 drjessicatartaro.com 8
 dsta.jp 3
 dunton.org 1
-e-oam.com 1
 e-tonsuke.net 1
-ebikegearplus.com 1
 ebikeuser.com 3
 ebird.me 3
 elcomic.es 1
@@ -132,7 +127,7 @@ foojay.io 16
 footballfaro.com 1
 footballjp.com 1
 forgingmagic.substack.com 1
-forkidsandmoms.com 33
+forkidsandmoms.com 32
 fortyeighteen.com 35
 free-blue.com 1
 freedominfluencer.com 36
@@ -161,7 +156,6 @@ greenwich.co.uk 2
 gridstudio.cc 32
 growebiz.com 32
 guide-blackjack.com 1
-guineapigtube.com 1
 gurvi-movement.com 1
 gwenrhys.com 1
 hardloophorloge.com 128
@@ -189,7 +183,6 @@ ignitingbusiness.com 96
 ikillspies.com 3
 ilovetea.dk 1
 index-medres.com 1
-infinitepowersolutions.com 1
 infraeye.com 2
 ingersoll.at 1
 intervalsofhope.com 16
@@ -219,7 +212,6 @@ kinkygerlinky.blogspot.com 7
 kirarafan.com 3
 kitchenandwares.com 1
 kitchentoolreviews.com 1
-kkfly.app 1
 klattenberg.de 2
 kpy.iina.ikaduchi.com 1
 kristinlgray.com 8
@@ -228,7 +220,6 @@ la-mouette.com 128
 labobine.over-blog.com 99
 laid-back-scientist.com 1
 laneycowan.com 1
-learnplanning24.com 1
 lee-halimin.blogspot.com 1
 leebaconbooks.com 8
 lespenseesdesophie.fr 2
@@ -241,9 +232,7 @@ livingahealthylifestyle.co.uk 1
 lookslikefilm.com 32
 lookslikehappy.com 96
 louvrepourtous.fr 1
-lovinglowcarb.net 1
 luai28.com 1
-luv4crosstitch.com 1
 luxegen.ca 4
 makcraft.com 1
 maliniparker.com 16
@@ -257,8 +246,6 @@ meingrilltest.de 1
 meitaku-floor.com 3
 mettsalat.de 2
 mickmal1.blogspot.com 17
-milbenbeimhund.de 1
-minogashi-vod.com 1
 mobiusbooksus.com 8
 mogose.jp 3
 mohammadyazid.com 16
@@ -268,13 +255,11 @@ momdayori.com 3
 momosyotros.com 1
 moncollections.com 3
 monoreview.com 1
-montanasflatheadlake.com 1
 moohv87.fr 1
 moroccodoko.com 3
 mountainbikingtube.com 1
 moversonduty.com 1
 music.deramos.org 3
-mxk.myapple.pl 1
 myholidaynet.de 131
 mylandscapecoach.com 7
 mymercury.net 2
@@ -324,7 +309,6 @@ petitpouyo.fr 2
 pettorina.eu 3
 photofieldnotes.com 2
 piecesofliz.com 2
-pilates-reiki.com 1
 pixemweb.com 34
 playmarket.jp 1
 polypropylenvlies.herstellerkatalog.de 2
@@ -332,7 +316,6 @@ pop64.com 2
 powerfulhunger.com 5
 powertoolsonlinecorp.com 1
 primolicious.com 2
-project-mj.com 1
 publicanqualitybread.com 8
 pug-eng.com 1
 puyoman.com 1
@@ -365,7 +348,6 @@ saucierwilly.com 96
 savvymalayali.in 3
 scene5.com 1
 seamanizm.com 1
-sewingmachinedirectory.com 1
 sharkwatertrading.com 2
 sharpened.ca 2
 shesscrappy.blogspot.com 32
@@ -385,7 +367,6 @@ stemandspoon.com 32
 stenborg.se 128
 stephanierosenbloom.com 8
 stephaniesbookshelf.blogspot.com 1
-steuerrechner24.de 1
 stevessmallenginesaloon.com 1
 straightfromhel.blogspot.com 16
 streamer-setup.com 1
@@ -410,8 +391,6 @@ the360mag.com 32
 thebeehiveconnection.com 35
 thebestdegree.com 96
 thecraftchop.bravesites.com 99
-thecrydsdaily.com 1
-thedoglist.com 1
 theeveningclass.blogspot.com 8
 thegadgetshome.com 64
 theharriedhomemakerpreps.blogspot.com 2
@@ -421,7 +400,7 @@ themusettes.com 3
 thenewcreator.itentertainment.org 1
 theprancingponypodcast.com 18
 thesidewalkballet.com 2
-thessdreview.com 5
+thessdreview.com 4
 thewatermarkshop.com 3
 thewhittlingguide.com 3
 thinglishlifestyle.com 3
@@ -433,10 +412,8 @@ tmssoftware.com 3
 tomonagayoga.org 1
 tomotan821.seesaa.net 1
 tomy04.com 3
-topmarkfunding.com 1
 topsatcoach.com 3
 toptech.news 96
-tosavealife.com 1
 toyosuspace.com 3
 train.graph.jp 3
 travelhoken.com 3
@@ -478,7 +455,6 @@ wolfstreet.com 20
 woodwork.cooperjason.com 3
 woof.quebec 1
 worthwhileorganizing.com 1
-wp.missingremote.com 1
 writersspire.com 99
 wwppm.com 16
 xch.xgps.sessya.net 1
@@ -493,4 +469,3 @@ zeemaid.blogspot.com 1
 zeijakunahiko.com 1
 zenergisezvous.com 3
 zerodechet-france.com 1
-zh-cn.gastronomiac.com 1

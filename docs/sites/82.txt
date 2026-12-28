@@ -7,18 +7,15 @@ acmeauthorslink.blogspot.com 5
 actuallynotes.com 1
 adventurebakers.com 1
 aktienkaufen.com 1
-alexandersmom.com 1
-algarage.com 1
-alittleinsanity.com 35
+alittleinsanity.com 34
 all-things-andy-gavin.com 1
 alumni.umassband.com 3
 andersonlayman.blogspot.com 2
 anleitung-zum-flechten.de 2
 annikainenpuikoissa.blogspot.com 16
-antiquecrochetpatterns.com 1
 appetiteforhumanity.com 16
 appsious.com 32
-artsychicksrule.com 99
+artsychicksrule.com 98
 arvindas.com 8
 ascp.org.au 16
 ashyda.de 3
@@ -27,12 +24,11 @@ auto-pedia.fr 1
 awacamp.site 1
 ayearofboxes.com 96
 baja-greenawalts-cozybooknook.blogspot.com 1
-basuosan.com 1
 beautyandthebumpnyc.com 99
 belaruslarpwriter.com 8
 belleview-college.org 1
 berrydakara.com 1
-beyondthelamppost.com 17
+beyondthelamppost.com 16
 bffct.org 2
 bigfastweb.net 1
 birgitquirchmayr.com 3
@@ -57,8 +53,6 @@ brightmindsgather.com 32
 bubblyheaven.co.uk 1
 bugspray.co.jp 1
 bwgwritersroundtable.com 8
-byjerryhuang.com 1
-caep.librarika.com 1
 camping-recipe.com 64
 carasutra.com 32
 carlalouise.com 34
@@ -86,7 +80,6 @@ cookdrankeat.com 24
 counting.hatelabo.jp 3
 coupon.readporium.com 32
 crankyfitness.com 1
-crewroom.net 1
 crimethrutime.com 2
 crt.the-mori.com 3
 cyber.harvard.edu 16
@@ -108,7 +101,7 @@ droneblog.com 64
 drumondpark.co.uk 2
 easierhouse.co.uk 3
 eatingwithfoodallergies.com 32
-ec2-34-213-16-137.us-west-2.compute.amazonaws.com 99
+ec2-34-213-16-137.us-west-2.compute.amazonaws.com 98
 ecolab-power.com 32
 ecouponpot.com 32
 edgeofdavid.com 3
@@ -176,7 +169,6 @@ homeworkinghenry.com 3
 hoshinomai.jp 2
 hostinghatch.com 32
 how2s.org 32
-howtomakemole.com 1
 hundund.de 3
 i-develop-cld.org.uk 2
 iamheatherh.com 32
@@ -187,7 +179,6 @@ immersiveauthority.com 3
 impresseventbranding.com 1
 infinetaste.com 3
 inspiracy.com 5
-intercommedia.org 1
 interessantesaber.com.br 1
 iotprojectsandtrainings.in 1
 ippa-member.info 3
@@ -204,16 +195,13 @@ joyblooms.com 3
 jrforasteros.com 1
 juicytrips.com 32
 kafidoff.com 32
-karwendeltour.info 1
 kdrama-hakusho.com 2
 kellycaroline.com 3
 kensin.nobody.jp 5
 kevq.uk 64
-kickassthings.com 1
-kids-sewing-projects.com 67
+kids-sewing-projects.com 66
 kids.shei2.net 3
 kigurumi.asia 1
-kizuki-delivery.net 1
 knowledgecommons.net 1
 koremaji.com 3
 koresaemireba.net 1
@@ -229,7 +217,6 @@ laguiaparaviajeros.com 1
 lanietadecarmenceleste1.odoo.com 1
 lapetitechronique.com 128
 laratonaviajera.com 1
-lasilhouette.fr 1
 laufen.org 5
 laurastegman.com 8
 laurbits.com 3
@@ -272,7 +259,6 @@ movinglish.net 1
 mynlp.at 2
 nahrath.de 2
 naotokui.net 3
-nationalanthemusa.com 1
 natural-hacks.com 35
 naturally-boost-testosterone.com 3
 neoprenschuhe.eu 1
@@ -280,7 +266,7 @@ new-terra-natural-food.com 96
 newjerseycarshows.com 32
 newsandpromotions.com 3
 nicolas-mercier.fr 3
-ninjawarriorx.com 3
+ninjawarriorx.com 2
 nittetsuren.jp 3
 norakura-gadget.com 1
 notjustbrides.blogspot.com 32
@@ -305,7 +291,7 @@ philippines.happypetpark.com 2
 photowalk56.com 1
 php-space.info 2
 pinksugar-kessy.de 1
-pinkycloud.com 3
+pinkycloud.com 2
 pioneerthinking.com 3
 pirosuke.com 1
 play-guitars.com 3
@@ -322,7 +308,6 @@ proteinaute.com 3
 psicologidelbenessere.it 1
 ptsuksuncannyworld.com 1
 pure-potential.co.uk 1
-puzzelbib.librarika.com 1
 qialance.com 3
 quaintlygarcia.com 2
 questionsquestions.net 32
@@ -373,7 +358,7 @@ smartsaversunite.com 64
 snackmag.co.uk 1
 socalfieldtrips.com 35
 spencerbrenneman.com 8
-spreadsheetpoint.com 33
+spreadsheetpoint.com 32
 sprucerank.com 1
 sr-road.com 1
 statisticool.com 1
@@ -398,7 +383,7 @@ thecephalopodpage.org 7
 thefreerangelife.com 3
 thekoalamom.com 99
 theplastichull.net 3
-thepondreport.com 3
+thepondreport.com 2
 thepuppymag.com 3
 thequickjourney.com 32
 therunningchickenquilting.blogspot.com 16
@@ -407,7 +392,7 @@ thetopsupplements.com 3
 thetravelingchild.co 35
 theworkspaceconnection.com 16
 theworthofwords.org 35
-thoselittlesteps.com 65
+thoselittlesteps.com 64
 threechicksandtheirbooks.com 11
 tiffin.com 2
 timesplit.co.uk 1
@@ -421,7 +406,7 @@ toolvee.com 3
 tous-au-piano.com 3
 towerwatchtech.com 1
 travelentice.com 3
-traveloffpath.com 33
+traveloffpath.com 32
 travelwithwadeanddani.com 32
 trianglepubs.com 1
 triptherapy.net 1
@@ -430,13 +415,12 @@ trstriathlon.triroost.com 3
 truenorthteambuilding.com 3
 turedureikuzi.com 1
 turnexchange.net 3
-twobitwoodworks.com 1
 uksafari.com 3
 virginiagray.com 1
 virginiaisforyoga.com 1
 volkmarsen-regional.de 2
 watermelonmarketing.com 32
-wedreamoftravel.com 3
+wedreamoftravel.com 2
 wendymbarnhart.com 8
 whenjekyllhides.com 2
 wien.sehenswuerdigkeiten-online.de 1
@@ -454,4 +438,3 @@ yumcurry.com 1
 zdrojeprovedouci.cz 16
 zelkoaesthetics.com 32
 zeulenroda-triebes-regional.de 3
-zoey1039.com 1

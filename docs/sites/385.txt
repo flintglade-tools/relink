@@ -1,12 +1,10 @@
 111places.com 8
 1200artists.com 2
 1deas.co.uk 1
-1n57.com 1
 3ji-kosodate.com 3
 9to5stuff.com 32
 a-m-i.de 3
 a-to-zchallenge.com 3
-abakingjourney.com 1
 abcjesuslovesme.com 3
 abejimu.com 1
 abini.de 3
@@ -35,13 +33,11 @@ arboristen.de 1
 archerreports.org 3
 arleneschindler.com 8
 arteref.com 3
-artpaintingblog.com 1
 athens.macaronikid.com 64
 august-1956.com 1
 aviationbusinessconsultants.com 1
 azure-recipe.kc-cloud.jp 1
 b-pop.jp 3
-backcountryplanet.com 1
 backpackwithbrock.com 64
 bagendstudio.net 32
 balanceandjoy.com 2
@@ -63,9 +59,7 @@ blog.uwabami.jp 1
 blogs.hibernatingrhinos.com 1
 blueartichokefilms.com 3
 blurballs.com 1
-bmw-retrofitter.com 1
 bobath-vojta.at 32
-bobsop.com 1
 boldermail.com 32
 boldwomenleaders.com 1
 bonesandbobbins.com 8
@@ -75,14 +69,10 @@ brickandthistle.com 96
 cakenknife.com 32
 camper4all.de 1
 capitalcookingshow.blogspot.com 6
-caribbeangreenliving.com 1
 carneyspeechandfeeding.com 1
 caseypycior.com 8
 celiactown.com 3
-celinedion.love-4-music.com 1
-cezary-wojcik.myapple.pl 1
 ch-files.net 3
-chabadnewton.librarika.com 1
 cheers2chapter2.com 32
 chie1129.hatenablog.com 1
 classic-horror.com 3
@@ -98,7 +88,7 @@ condolifehacks.com 2
 confident-cook.com 1
 cordeliafrancesbiddle.net 8
 coupleforlife.com 3
-crewelghoul.com 97
+crewelghoul.com 96
 cristommasi.it 1
 crop.wakayama.jp 3
 crossbridge.biz 1
@@ -108,7 +98,6 @@ curiositycreates.co.uk 3
 cycling.bura2.com 1
 cyclingsavvy.org 3
 dairyfreekids.ie 3
-danielshawaii.com 1
 dating.startkabel.nl 128
 ddn.ltuuhan.yukigesho.com 1
 deborahnedelman.com 8
@@ -148,13 +137,12 @@ eternalthirdplace.com 1
 everyday-wisdom.com 1
 fabworkingmomlife.com 99
 fallontravels.com 32
-figuronomy.com 1
 finance.ameis.biz 3
 flamingspork.com 2
 flyingabroad.co.uk 128
 foodforpoems.blogspot.com 3
 foodtwins.de 1
-forkingup.com 3
+forkingup.com 2
 fortador-usa.com 1
 fostersolutions.com 32
 fqc.ltuuhan.yukigesho.com 1
@@ -178,7 +166,6 @@ grinspace.jp 1
 grocerylists.org 2
 groundingdown.com 32
 grow-clever.com 16
-gunshowtv.com 1
 gyakuhibu.com 1
 hamersoft.com 16
 happymac.net 6
@@ -187,7 +174,6 @@ harishchouhan.com 3
 hausandhome.blogspot.com 33
 heatherearles.com 2
 hicage.com 3
-himmel-ellipse.com 1
 hiphopholic.de 3
 history-channel.org 1
 hitthetrailskc.com 1
@@ -195,7 +181,6 @@ holgerkorsten.com 1
 holy-mess.com 8
 holyghostgirlthebook.com 8
 homesteadlaunch.com 3
-hotelhunttv.com 1
 hydronalin.eu 1
 icenokakurega.com 1
 ihearthorses.com 32
@@ -230,7 +215,6 @@ knoxandbear.com 32
 kphoto.pw 1
 krinaphoto.it 1
 kuwahara-sihoushosi.com 1
-kxrb.com 1
 lazykat.fr 384
 le-pyjama.fr 1
 learnguitarcafe.com 67
@@ -263,7 +247,6 @@ marketingchannel.co.za 35
 marketurbanism.com 7
 maryliart.com 3
 masae.chips.jp 3
-massage-gun-guide.com 1
 mazooo.com 1
 mbc-school.com 1
 melo.graphics 64
@@ -271,7 +254,6 @@ mementomori.tokyo 1
 mentoringleaders.com 1
 michaelkardos.com 8
 mikel.org 2
-mikookoption.com 1
 mikrowellenkuchen.de 3
 missdulcesrizos.com 1
 missiondelicious.com 2
@@ -286,7 +268,6 @@ myblueberrynightsblog.com 128
 myfemspiration.com 32
 myfishingcapecod.com 2
 mykauffman.com 3
-myketokitchen.com 1
 mylittle.boy.jp 2
 nakasako512.com 1
 negotohime.com 1
@@ -302,7 +283,6 @@ notesoflife.uk 3
 novelpro.weebly.com 9
 npass.net 1
 ns2.healthinet.com 1
-nutri4m.com 1
 nycsubwaygirl.com 8
 ocdla.com 2
 office-saya.com 3
@@ -310,13 +290,11 @@ oklog.jp 3
 oldtimer.zone 3
 onelove-photo.com 32
 onichatime.com 1
-online-billiger-bestellen.de 1
 outdoorknowhow.com 2
 outerlevel.com 2
 oyq.tinpin.byoubu.com 1
 pays-basque-location.com 128
 pdrsecrets.com 2
-peartreemedia.co 1
 peggywilliamsauthor.com 3
 persuasivecat.com 24
 petergreenberg.com 9
@@ -328,7 +306,6 @@ philstarlife.com 16
 philstockworld.com 3
 pickystitch.com 96
 pietonpt.com 32
-pinkandpaper.blogspot.com 1
 planetnancy.net 3
 plantasyjardines.es 1
 plantily.com 2
@@ -340,7 +317,6 @@ probablegolfinstruction.com 35
 propertydivision.co.uk 1
 prowlcommunications.com 1
 puppytip.com 3
-purevisual.jp 1
 puroterrier.com 1
 pushbio.io 32
 qkp.sses.shakunage.net 1
@@ -370,7 +346,6 @@ sarari.club 1
 scandina-style.com 1
 scare-me.beehiiv.com 8
 schalke-fanseite.de 3
-sciautonics.com 1
 scuadradigital.com 1
 seiko-ta.com 3
 sesmithfl.com 1
@@ -391,7 +366,7 @@ skincaretherapy.com 2
 slackline-kaufen.net 3
 slocounty.info 32
 sloweurope.com 4
-smashingcamera.com 3
+smashingcamera.com 2
 solarpowercee.com 1
 sonet.com 1
 spm.okusan.bufsiz.jp 1
@@ -408,7 +383,7 @@ suzukimemo.com 3
 sweetroots.blogspot.com 35
 swimwearworld.com 32
 switchnatural.com 96
-sylvieinthesky.com 5
+sylvieinthesky.com 4
 szewong.com 16
 tabasco5656.com 1
 takemetothe.main.jp 1
@@ -418,7 +393,6 @@ talesofmommyhood.com 3
 tammeybrown.com 32
 taverna-bearppi.com 1
 teaching-tiny-tots.com 3
-techheadphones.com 1
 techsplatter.com 3
 telescopeguru.com 3
 tenaraicho.jp 1
@@ -446,9 +420,7 @@ topsailangler.com 3
 toutpayerenamex.com 1
 trafficforbeats.com 2
 trainingegypt.com 1
-travelsafe-abroad.com 1
 trendyrelish.com 256
-tricksclues.org 1
 tsuki-ichi-disneysan.com 1
 tvglobo.it 1
 udemaex.net 1
@@ -459,8 +431,6 @@ upandalive.com 32
 ureshi-design.com 1
 usedemikuray.hatenablog.com 2
 valeriotavano.com 1
-vbmbiblio.librarika.com 1
-vdiversify.com 1
 vicksup.com 32
 virtualgorillaplus.com 1
 vishwanews24.com 3
@@ -470,7 +440,6 @@ wallshoppe.com 32
 wealth-sr.com 3
 web-done.de 3
 wellynest.com 33
-westende.com 1
 whisperingwords747.blogspot.com 16
 white-board.jp 1
 whiting.org 8

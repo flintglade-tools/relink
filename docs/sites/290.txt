@@ -1,6 +1,5 @@
 100inamerica.blogspot.com 2
 2-9fx.com 2
-330ramp.com 1
 aarondemott.blogspot.com 1
 abundancewinecountry.com 1
 accessspeakers.biz 32
@@ -11,17 +10,16 @@ aitoyuuki.work 3
 alessiomichelini.com 3
 alt-zerbst.de 129
 amemono.com 3
-amzfact.com 1
 anacasabroda.com 16
 annakuehne.twoday.net 4
 annalenaphillipsbell.net 8
 annisadventures.com 128
 appradioworld.com 3
-archive.wdwnt.com 33
+archive.wdwnt.com 32
 ariellevate.com 1
 artandfoodofitaly.blogspot.com 1
 artunlimited.de 3
-as-he-leads.com 3
+as-he-leads.com 2
 asianfilmweb.de 128
 attachment-parenting.de 7
 au.callie.com 32
@@ -38,7 +36,7 @@ beatlesmagazine.com 1
 beautifulbutt.com 32
 bestairfryer.net 3
 beste-internetwinkel.nl 128
-bestebookreaders.com 17
+bestebookreaders.com 16
 bizbirthdaybash.com 1
 blackseawine.kolodkin.com 1
 blmsmedia.com 96
@@ -75,10 +73,8 @@ cmdr-scott.blogspot.com 1
 coastshop.com.au 2
 colleczone.blogspot.com 1
 comecosa.it 1
-conartesanos.com 1
 conglommora.com 8
 cotorimu.com 3
-creativefamilymoments.com 1
 creativemotions.it 64
 crimsonkimono.com 3
 crochetconfidential.com 96
@@ -95,7 +91,6 @@ die-online-ausweisfunktion.de 2
 dobokuno.blog 3
 dodopress.co.uk 16
 dollarsanity.com 2
-donmooredxer.com 1
 douche-italienne.net 2
 dragonball-press.com 3
 drawstringmag.com 8
@@ -138,7 +133,7 @@ glp.co.jp 1
 gn.jatoyas.com 32
 gobeautilicious.com 3
 gomita.me 1
-goodfinding.com 5
+goodfinding.com 4
 grayspeakstrategies.com 8
 greatman.merrymall.net 1
 green-office.top 1
@@ -177,7 +172,7 @@ jamablogi.blogspot.com 16
 jamiedella.com 8
 jawhitebooks.com 8
 jeanchristophe.me 128
-jeeadis.jp 5
+jeeadis.jp 4
 jimdoty.com 6
 jinchan2016.net 1
 jonathanmkatz.com 8
@@ -194,7 +189,6 @@ kiasuparents.com 34
 kimberlyfriedmutter.com 8
 kimlapacek.com 97
 kitchenpages.com 1
-kloud9ine.com.au 1
 koinu365.com 3
 kolleldeals.blogspot.com 2
 kotoba-st.com 1
@@ -256,7 +250,7 @@ musicart.com.au 16
 nadel-art.ch 2
 nands.way-nifty.com 3
 nashiusa.com 96
-natesviolin.com 17
+natesviolin.com 16
 naturehook.com 2
 ncbr.org 34
 nefla.com 1
@@ -288,14 +282,13 @@ onlinejewelryart.com 1
 opencar.site 1
 opo85-outdoor.com 3
 oposiciones.ecobachillerato.com 1
-original.tjredlich.com 1
 othersideofthenews.com 19
 ouchidepan.com 3
 ourneighborhood.community 3
 parshallphotography.com 1
 patiobrothers.com 3
 pecoegg.com 3
-personalmba.com 3
+personalmba.com 2
 petdecisions.com 4
 petnpat.com 2
 phillyproper.com 96
@@ -305,7 +298,6 @@ photo8.biz 4
 pinezoe.net 1
 plannerd.com 32
 plantbasednews.org 32
-playdarts.net 1
 playlearnlife.com 3
 pmachinery.de 1
 podcast.bostonk9concierge.com 32
@@ -318,7 +310,7 @@ practical-guide.com 8
 preciousnewstart.com 32
 pressprintparty.com 35
 primaryschooldance.co.uk 1
-projectsforpreschoolers.com 289
+projectsforpreschoolers.com 288
 proofpositivepro.com 17
 pyrsf.blogspot.com 267
 radio.doubleclickdata.com 4
@@ -340,9 +332,7 @@ rockymountainreads.com 1
 romancebookie.blogspot.com 1
 rondocoach.com 3
 rosehillfarms.org 1
-ru.packetlosstest.com 1
 rushradar.com 96
-sadalablog.com 1
 sarahchetrit.com 35
 saschafiek.de 1
 sbf-coach.de 1
@@ -367,9 +357,7 @@ stoploop.it 1
 strangelycreative.com 96
 styledenana.com 128
 stylesbyaricahart.com 2
-sublime-beauty.net 1
 successinhindi.com 1
-superoblog.com 1
 susanfrybort.com 32
 susurroschinos.com 16
 swenico.com 32
@@ -402,8 +390,6 @@ thesmarthome.nl 2
 thewhiskeywash.com 7
 tl-studio.jp 2
 tmaita77.blogspot.com 1
-todaydecortips.com 1
-togaware.com 1
 tokyonew.com 7
 tonayanoel.com 1
 topinfluencers.es 1

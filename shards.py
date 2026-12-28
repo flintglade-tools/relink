@@ -1,7 +1,10 @@
 # Builds docs/sites/ from the Common Crawl host graph edges (cc/): one row per site: which dead kinds it still links to, split into 512 small files by a hash of the name
 import csv,collections,os
 g={}; 
-for l in open('cc/ids.tsv'): i,k,h=l.rstrip('\n').split('\t'); g[i]=k
+for l in open('cc/ids.tsv'): 
+    i,k,h=l.rstrip('\n').split('\t')
+    # z-* hosts served scripts, mostly the old country redirect, so they say nothing about boxes.
+    if not h.split('.')[-1].startswith('z-') and '.z-' not in h: g[i]=k
 order=['amz_widget','amz_pixel','astore','indiebound','bookdepository','shareasale','shrsl','zanox','gan','wordery']
 bit={k:1<<i for i,k in enumerate(order)}
 name={}

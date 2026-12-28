@@ -38,7 +38,6 @@ autosport.at 135
 avenuereinemathilde.com 7
 avmagazine.it 2
 babyswingcenter.com 3
-barcodeprintersoftware.com 1
 barefootuniverse.de 32
 basser-laba.seesaa.net 5
 batgap.com 2
@@ -58,7 +57,7 @@ blog.chrisremspecher.de 2
 blog.greatjapaneseguy.com 3
 blog.jollyyou.com 3
 blog.masonblake.net 2
-blog.teichmann-it.de 3
+blog.teichmann-it.de 2
 blog.tokyo-sotai.com 1
 blog.twiintech.com 32
 bonin.blue 1
@@ -129,7 +128,6 @@ discounter-produkte.de 3
 dishesofsouthindia.com 1
 dive-in.life 8
 diybeautybase.com 3
-dmsretail.com 1
 docneuro.com 2
 dougreese.com 2
 downundertheology.com 16
@@ -151,12 +149,10 @@ fabriclink.com 32
 faeteam.blogspot.com 1
 fallerlandscape.com 32
 famicom-cassette.seesaa.net 1
-fascinatecity.com 1
 fashionpluselegancia.com 1
 favorite-fashion.com 1
 ffomake.com 1
 fhstr.net 1
-figmentcreativelabs.com 1
 fishingtyuetsu.com 3
 flower-photo.info 4
 fp.ipisjournals.ir 16
@@ -169,7 +165,6 @@ gameroominfo.com 35
 garagegymreviews.com 32
 generallynerdy.net 2
 generationstarwars.com 36
-georgeezratour.com 1
 ghwmemorialcenter.com 32
 gingerpixel.fr 131
 giniro-prism.blog 3
@@ -184,7 +179,7 @@ greynotgrey.com 2
 haimado.net 1
 happyhoefarms.com 32
 hari-camlife.cocolog-nifty.com 1
-hawkeyerecap.com 3
+hawkeyerecap.com 2
 hazymoon.net 1
 hdpemacias.com 2
 healingtouchpt.com 32
@@ -266,7 +261,6 @@ love-python.blogspot.com 2
 loveblog4all.blogspot.com 1
 lucasnotes.com 3
 luigiilardi.it 2
-madlymused.com 1
 mallseeker.com 2
 malvaniainternational.com 1
 mana-viva.jp 1
@@ -295,7 +289,7 @@ mogfry.co.uk 3
 mogh.net 129
 moisturemeterguide.com 4
 mommasociety.com 3
-momresource.com 97
+momresource.com 96
 moneystepper.com 1
 monsieura.net 3
 motorsportretro.com 2
@@ -309,7 +303,7 @@ music-concert.info 1
 mutenka-hiroba.com 1
 mystock-abc.xyz 1
 mystyle.biz 3
-namelyliberty.com 9
+namelyliberty.com 8
 namigroove.com 3
 naokomurase.com 3
 nativediscovery.com 8
@@ -328,7 +322,7 @@ obseussed.com 7
 office-inti.com 1
 okakinblog.com 1
 omactivities.com 128
-orientp.com 3
+orientp.com 2
 otona-curry.com 1
 outdoorosity.org 8
 outdoorsy.fr 3
@@ -349,7 +343,6 @@ philosophistry.com 1
 phoenixnomads.com 3
 physicsresourcebank.com 16
 pintorbcn.com 1
-pixelpowerpodcast.com 1
 pnwphotoblog.com 3
 pontas-gaming.com 3
 poolwissen.de 1
@@ -433,7 +426,6 @@ thedoggiedirectory.com 32
 thekeyitem.com 3
 thelintonacademy.blogspot.com 1
 themodernmomlounge.com 99
-theocracynews.com 1
 thepennypinchingmama.blogspot.com 32
 theplaceslauriegoes.com 3
 therealjapan.com 610
@@ -457,7 +449,6 @@ twofishproject.com 2
 uchinoko3.com 3
 ueo.king.karakuri-yashiki.com 1
 ufh.ryohn.zouri.jp 1
-uk.legocentric.com 1
 unluckysystems.com 1
 uuwayland.org 2
 verdiecontenti.it 3

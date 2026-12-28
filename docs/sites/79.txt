@@ -6,7 +6,7 @@
 50shousewife.blogspot.com 2
 absinth.dk 2
 acasadiro.com 128
-acorkforkandpassport.com 33
+acorkforkandpassport.com 32
 affiliatevenues.com 32
 afterthestork.info 2
 aicara.de 1
@@ -48,8 +48,6 @@ biology-roots.com 1
 blog.cashmerette.com 50
 blog.hacklife.net 1
 blog.timparkinson.net 2
-blue-jacket.net 1
-bnatural.com.au 1
 boardgamereview.co.uk 3
 bodyislandnz.com 16
 bornimaginative.com 3
@@ -61,11 +59,11 @@ calciopadovano.it 1
 carport-selber-bauen.de 7
 carrieoneill.com 8
 catfood-safety.com 2
-celebratingeverydaylife.com 35
+celebratingeverydaylife.com 34
 celesteselene.net 2
 changethatmind.com 32
 charleskaiser.com 8
-chautona.com 3
+chautona.com 2
 chef.co.uk 3
 chestnutgroveacademy.blogspot.com 291
 chextalks.blogspot.com 1
@@ -74,7 +72,6 @@ childsafetyexperts.com 3
 chillimame.com 1
 comicbookbin.com 5
 comicsheatingup.net 99
-computerhelp.glerner.com 1
 containers4sale.com 2
 contraperiodismomatrix.com 4
 couple-romantique.fr 3
@@ -95,7 +92,6 @@ darkmysteryclub.de 1
 dartn.de 2
 davecullen.com 8
 decidingbetter.com 2
-dein-multimeter.de 1
 design-note.net 2
 discerninghearts.com 3
 disenoyarquitectura.net 2
@@ -105,8 +101,7 @@ dunnro-gu.com 3
 dustibowling.com 8
 dyky.net 131
 eboveandbeyond.com 32
-eckleburg.org 11
-ecliptic-12-360.com 1
+eckleburg.org 10
 edfa.org.au 16
 edibleindy.com 10
 eichsfelder-kreis.de 3
@@ -144,7 +139,6 @@ gnarlygnails.blogspot.com 1
 go4magic.com 2
 golbourad.com 96
 goodreport.net 3
-grace2grace.me 1
 grellodesign.de 1
 groumet-traveller.com 2
 growup23.com 3
@@ -161,16 +155,13 @@ hawaii-kekkon.com 1
 hayato.one 3
 hayden-hill.com 1
 healthmj.com 32
-healthyandnaturalworld.com 1
 heatherspinsayarn.com 32
 hereforyou.co 8
 higedatu.net 1
 historiativa.com 3
 hivthrive.com 1
 hodgepodgemoments.com 35
-hoe2021.com 1
 homenetwork.livedoor.biz 3
-homesbasics.com 1
 hondana.biz 3
 horseshoe-hardware.com 32
 howdoyousayacademy.com 1
@@ -225,7 +216,7 @@ koron5791.com 3
 koya7v.com 3
 kristenlevine.com 99
 lacquerexpression.com 1
-ladymarielle.com 49
+ladymarielle.com 48
 lakakuharica.com 2
 lasvegasglamourboudoir.com 32
 lelocalapizzas.fr 96
@@ -234,16 +225,13 @@ lighthouseprayernetwork.com 3
 lillith3.blogspot.com 4
 lindylu222.blogspot.com 96
 liverguardplus.com 32
-logoworks.com 1
 lubieenserie.fr 1
-luvmychihuahua.com 1
 mac-business-coaching.de 3
 madisonlawson.com 8
 mainlinecounselingpartners.com 3
 makingamark.blogspot.com 27
 manga-hamburg.de 4
 manningwolfe.com 8
-manyafabiniak.com 1
 mapsandmerlot.com 2
 marisaono.com 1
 marissahenley.com 2
@@ -257,7 +245,6 @@ me.monry.dev 3
 mein-reisebericht-online.de 3
 mepicaelchollo.com 96
 method.rihu.ac.ir 16
-mexicandoo.com 1
 micorin55.com 1
 mieux-gerer-son-argent.com 3
 mikefinding-online.com 1
@@ -290,8 +277,6 @@ nikecatblog.com 1
 nonpara.net 1
 norio-study.com 1
 normangruss.de 2
-north-way.net 1
-northdelivery.com 1
 nsknet.or.jp 1
 oanabotezatu.ro 16
 ohlaliving.com 34
@@ -333,7 +318,6 @@ primesound.org 32
 productivityalchemy.com 8
 psysite.co.il 16
 puentemania.com 1
-pulse2.com 1
 ran110.com 2
 raspberry.cat 1
 rasukasasu.com 2
@@ -350,7 +334,6 @@ road-buddies.de 1
 rockfordkingsley.org 32
 rockmusicdaily.com 2
 roseizzyquiltdesigns.com 32
-roxychowdown.com 1
 rudegrooms.com 2
 rvingreviews.com 1
 sabukaru-world.com 1
@@ -395,9 +378,7 @@ tcfrank.com 8
 techiemechie.com 3
 teen-disney.com 1
 teket.way-nifty.com 1
-thecryptomagic.com 1
 thedriftingdesk.com 32
-thefiretravellers.com 1
 thefoxykat.com 1
 thefrugalfind.deals 99
 thefrugalnavywife.com 99
@@ -405,7 +386,6 @@ thefullnester.com 35
 themorningmind.com 8
 theohiotransplant.com 32
 theorangerhino.com 8
-thepowerall.com 1
 therelaxedartist.com 3
 theresnoplacelikehomeplate.com 35
 thescheherazadechronicles.org 3
@@ -455,7 +435,6 @@ yanvalou.yokohama 3
 ysblog-nanana70712.com 3
 yukioda-pcfun.com 1
 yurufuwa.org 1
-zekagraphic.com 1
 zeke.com 2
 zubehoerdirekt.de 3
 zwischenmieter.de 1

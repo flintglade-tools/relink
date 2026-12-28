@@ -9,7 +9,7 @@ adventuresofbearandwildflower.com 3
 afrenchbulldoglife.com 3
 alainsamson.net 3
 alishagabriel.com 3
-aliventures.com 3
+aliventures.com 2
 allbud.com 32
 anecdote-du-jour.com 1
 anglegrinder101.com 3
@@ -26,12 +26,11 @@ authorkellydaniels.com 8
 autoconfig.midpa.com 3
 azestforlife.com 1
 baby-skin.net 3
-bakeat350goessavory.com 293
+bakeat350goessavory.com 292
 basicallyeverything.ca 3
 bayerische-kultserien.de 2
 bd-1.urban-navi.info 3
 beatricehoward.com 8
-bent-tronics.com 1
 benthamshouse.blogspot.com 2
 biancaaguglia.com 1
 bike99.info 1
@@ -45,7 +44,7 @@ blog.tys-cure.com 3
 blog.watchthisspace.org.nz 16
 blog.y-temp4.com 2
 blogbuzzter.de 130
-bluestones.com 3
+bluestones.com 2
 bobharris.com 8
 bodolog.com 3
 bonaventura.blog 16
@@ -106,7 +105,6 @@ dooasia.com 4
 drawnandquarterly.com 8
 dubmusic.com 3
 e-zigarette-tipps.de 3
-ebanman.com 1
 ecohome42.de 2
 elclubdeldado.com 1
 elevenpluscourses.co.uk 1
@@ -126,7 +124,6 @@ fandomania.com 2
 femmetomom.com 1
 fictitiousbiz.weebly.com 8
 financebow.com 32
-fitnessrebates.net 1
 flamel-forum.eu 1
 fly-wings.com 1
 focussocialmediagroup.com 32
@@ -184,7 +181,6 @@ inpursuitofgiants.com 8
 insaner.com 1
 ioco.de 2
 irokazari.com 1
-itslitho.com 1
 iusedtowatchthis.com 1
 jamieridlerstudios.ca 34
 janeesselstyn.com 64
@@ -218,13 +214,11 @@ leossan-2nd.com 3
 letsgojcg.com 1
 letslets.xyz 1
 life-cycling.com 1
-lightscribelabeling.com 1
 liketheresnotomorrow.net 96
 lindadhope.com 32
 link.soft.at 1
 liveandlovemn.com 99
 lohr-am-main-regional.de 1
-luckylegalservice.com 1
 ma-jann.com 3
 make-astronomie.de 1
 makeupbyjoyce.com 289
@@ -233,7 +227,6 @@ marionandrews.com 1
 maritweisenberg.com 8
 marybethholleman.com 8
 marypolancodesigns.com 64
-mendelchs.org 1
 michaelmarshallsmith.com 16
 michaelmay.online 6
 michaelwolraich.com 8
@@ -244,13 +237,12 @@ mmcc-eitango.com 1
 moto-travellers.com 3
 mslilyanderson.com 8
 mybabise.com 3
-mybeautifuladventures.com 65
+mybeautifuladventures.com 64
 mybloggertricks.com 32
 mybodyfabulous.co.uk 32
 mylifeunexpected.co.uk 1
 mynapoleoncomplex.com 1
 mynihongojourney.com 1
-mytechclassroom.com.wmggroup.net 1
 nachunachu.seesaa.net 4
 naee.org.uk 16
 naturalreplacements.com 1
@@ -301,7 +293,7 @@ ptmoney.com 34
 punipunijapan.com 3
 purplepops.com 3
 quantotempocivuole.it 1
-racheous.com 161
+racheous.com 160
 ranmomo.shop 1
 rayanthonyshepard.com 8
 readersrespite.blogspot.com 8
@@ -315,14 +307,13 @@ rich-miler.com 3
 richardsonviolinstudio.com 3
 ride-for-life.fr 3
 riding-camping-haruka.com 3
-riozelle.com 3
+riozelle.com 2
 ritsuko04140619.com 1
 robertnewman.com 3
 robertokello.com 32
 rocas.in 1
 ronizealine.com 1
 rookie-fotoblog.online 1
-rootedandreading.com 1
 rosemaryjfisherauthor.com 16
 rossjukesphoto.co.uk 1
 rossmurray.org 8
@@ -341,7 +332,6 @@ selfpublishingnewsreviews.midwestjournalpress.com 32
 seniorcitizendiscountlist.org 1
 sensoryfriends.com 3
 seoguelph.com 32
-sesiro-kosaku.com 1
 sewwhite.com 3
 shelleycollins.com 2
 shiruou.cocolog-nifty.com 3
@@ -352,7 +342,6 @@ singleparents.co.nz 16
 sissythings.com 32
 sitrepworld.info 16
 skateboard-electrique-lyon.fr 2
-slottrackpro.com 1
 smokingpassions.com 2
 socialnomics.net 2
 solareximaging.com 16
@@ -365,10 +354,9 @@ sportscoaching.jp 1
 staceybutcher.com 3
 stacyrd.com 96
 staefcraeft.blogspot.com 1
-stereoindex.com 1
 stihlmschainsaw.com 1
 stockheart.com 32
-stroller-envy.com 99
+stroller-envy.com 98
 stumbit.com 35
 stylesdaddy.com 3
 subwoofer.tools 1
@@ -438,8 +426,7 @@ walkeepaws.com 32
 watashinoshimatabi.com 3
 wear-mens-suits-with-swagger.com 2
 whatsavvysaid.com 96
-whattheheckdoieatnow.com 3
-whistlerhiatus.com 1
+whattheheckdoieatnow.com 2
 winagainacademy.com 1
 worthingtonchamber.org 8
 writewaycommunications.ca 16
@@ -451,6 +438,6 @@ yomotsublog.com 1
 yoshikoikarashi.com 1
 yu-yorozoo.com 1
 yuraneco.hateblo.jp 1
-yurani.com 35
+yurani.com 34
 zh-cn.actualidadviajes.com 128
 zoe-delay.de 7

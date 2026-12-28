@@ -79,7 +79,6 @@ canineauto.com 1
 carloscastrofotografo.com 1
 ccnswact.org.au 16
 chakra-colors.com 64
-cheetahstunguns.com 1
 chelseapearl.com 96
 chemindevie.net 3
 cherelin.cc 16
@@ -135,7 +134,6 @@ fr.qingshunzou.com 16
 fr.sleepradio.co.nz 32
 fractalmax.agency 32
 fraudo.com 6
-freaksense.com 1
 free-pet-advice.com 3
 freequeue.com 1
 futurerevealed.com 3
@@ -145,7 +143,6 @@ galagirl.social 96
 gametaruru.net 3
 gamingfonts.com 1
 ganjly.com 32
-gearfork.com 1
 germangirlinamerica.com 99
 geschichtenseiten.de 3
 get-into-medicalschool.com 1
@@ -172,7 +169,6 @@ housemag.it 1
 hudafahmy.com 8
 hybridtennis.de 131
 id.fnshr.info 3
-idropnews.com 1
 igakubuyobiko.com 1
 ikoa-f.com 1
 imaflanker.tv 1
@@ -235,12 +231,11 @@ lucyo.co 16
 lumeamare.ro 1
 lyndamullalyhunt.com 8
 maeaderiva.com.br 2
-maibergerinstitute.com 1
 mail.campgroundsalaska.com 3
 mainewriters.org 8
 make-a-hair.net 2
 makopi.com 3
-mamabearoutdoors.com 99
+mamabearoutdoors.com 98
 manahaudog.com 3
 mariagrip.se 128
 marieruggles.com 3
@@ -257,7 +252,6 @@ moveoo.com 32
 mrmaresca.com 8
 muxigo.com 2
 mvholsthum.de 1
-myapple.pl 1
 mybestwriter.com 16
 myeagereats.com 3
 myhealthblog.org 1
@@ -270,7 +264,6 @@ naturewalkswithjudy.com 1
 naturopathiccommunitycenter.org 4
 nayamama.com 1
 nedlandsclinicalpsychology.com 16
-neochi.org 1
 nerdtalk.de 3
 neulichimgarten.de 3
 newszii.com 35
@@ -302,7 +295,6 @@ personal.qisoftware.com 39
 pinwheeljournal.com 8
 pollinatorprojectroguevalley.org 8
 poojamahimkar.com 1
-popandfigures.com 1
 portalgeek.co 1
 ppandorasbox.blogspot.com 32
 practicaldogblog.com 3
@@ -341,7 +333,6 @@ satyacolombo.com 1
 sayurice.com 1
 schnauzenfreun.de 3
 scrapentreamigasblog.blogspot.com 32
-scubaartfoto.com 1
 secondlifeperth.com 2
 sewways.com 3
 shantisparrow.com 528
@@ -385,7 +376,6 @@ tanyaturton.com 24
 tanzkurs-per-dvd.de 1
 techbook.in 3
 techfreshguru.com 3
-teknolsun.com 1
 tekuteku-life.com 2
 tesladisplay.com 3
 tessmw.blogspot.com 17
@@ -397,7 +387,6 @@ thegreatbazar.onlc.fr 32
 theguitarpages.com 1
 thelinen.company 32
 themilliondollarmama.com 35
-themummyfront.com 1
 thequeerfamilypodcast.com 8
 therestingbee.com 64
 thesewingclub.co.uk 16
@@ -418,7 +407,6 @@ tunaynamahal.com 3
 twosmalllives.co.uk 2
 u-tse.co.jp 1
 ub.workdesign.jp 1
-ultravr.org 1
 vacation-in-florida.com 32
 vacha-regional.de 2
 vadimpacajev.com 1
@@ -453,4 +441,3 @@ zadovoljna.si 128
 zeek.net 1
 zero-food-loss.com 1
 zhiteradio.wikeo.eu 1
-zwitserlandvakantie.eu 1

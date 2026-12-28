@@ -27,7 +27,6 @@ antipaucity.com 2
 anzeigen24.biz 4
 aoi-kurage.com 1
 ap2hyc.com 23
-apple-videos.com 1
 apprendre-est-un-voyage.fr 3
 ara120.com 2
 aromaticas.eu 1
@@ -43,7 +42,7 @@ bambus-essen.de 2
 barbarabellphotography.com 3
 baseball.morelents.com 1
 basicwavez.com 3
-bestfriendspizzaclub.com 3
+bestfriendspizzaclub.com 2
 biblioasis.com 8
 bicyclingheather.com 8
 bigdreams.ca 2
@@ -58,8 +57,6 @@ blog.sharpcrochethook.com 4
 blog.techdreams.org 32
 blog.teizan.com 1
 blog.tooby.name 2
-blowery.org 1
-blufashion.com 1
 bocchi-science.net 3
 bookthewillows.com 1
 britishseafishing.co.uk 3
@@ -67,7 +64,6 @@ brockmcgoff.com 32
 brookemigliaccio.com 32
 brucerawles.com 4
 bsmartguide.com 4
-buscarinstrumentos.com 1
 cancergrad.org 3
 caprilite.com 2
 carenmcvicker.com 8
@@ -85,13 +81,12 @@ codecreateplay.com 32
 coderdreams.com 1
 codyleet.com 8
 coffee-otaku.com 3
-content.washcochronicle.com 1
 cosecinesi.it 64
 coupon.couponstag.com 32
 coziecorner.blogspot.com 1
 creativehats.com 32
 crosscubja60.net 1
-darksitefinder.com 3
+darksitefinder.com 2
 davidambroz.com 8
 davidbrewsterwriter.com 16
 deafrontier.net 4
@@ -111,7 +106,6 @@ donnashepherd.blogspot.com 259
 donsturgill.com 2
 dreamsandscreamsbookaholics.blogspot.com 1
 drjeffbrown.com 8
-eastcoasthdtrally.com 1
 easy-turkish.com 1
 easyflavorful.com 3
 easytarotlessons.com 16
@@ -183,7 +177,6 @@ homeschoolpanda.com 3
 hopman.seesaa.net 1
 hosono.org 1
 howhealingworks.org 8
-hungrypaperproducts.com 1
 hyu-san.com 1
 ideesmontessori.com 1
 immigrationopportunity.com 1
@@ -193,7 +186,6 @@ investirdanslocatif.fr 3
 irgendwo-sowieso.de 2
 ishiwon.com 1
 itatwagp.com 1
-ja.getappsolution.com 1
 jailhouse.jp 1
 jamiebjcooks.com 3
 janetgover.com 16
@@ -215,17 +207,14 @@ karaleah.com 16
 kaya-blog.com 3
 kennethrodgers.com 1
 kerricraftsit.com 96
-keywestaudiotours.com 1
 kidsareatrip.com 35
 kidzcraftcorner.com 3
 kigyou-no1.com 1
 kimapa.de 3
 kindergartencrayons.blogspot.com 1
-kmgadvice.com 1
 kochbuch-leser.de 131
 kreativrauschen.de 7
 kroatisches-kuestenpatent.schule 3
-ksoftlabs.com 1
 kurasiki.net 1
 kyosai-jutaku.com 1
 la-recherche-du-savoir.fr 3
@@ -233,7 +222,7 @@ lasueur.com 3
 lavieapreslamort.com 1
 learningandteachingwithpreschoolers.blogspot.com 2
 learnmykanji.com 1
-legendarycollectorcars.com 3
+legendarycollectorcars.com 2
 lensnotes.com 1
 life.yinteing.com 3
 lifecrust.com 2
@@ -248,7 +237,6 @@ logansluxuries.com 32
 lolitas.se 4
 lookatthesegems.com 8
 mabraham.de 2
-madcape.com 1
 maeson-gt.com 1
 maisondefinesse.com 1
 maketecheasier.com 32
@@ -296,7 +284,6 @@ news.wfsu.org 8
 nicsnutrition.com 3
 ningoma.com 1
 nokias60.seesaa.net 1
-nonnabox.com 1
 nonprofitmarketingguide.com 3
 npng2000.com 1
 nrw-geschichte.de 2
@@ -317,7 +304,6 @@ ouiwegirl.com 3
 outdoorwildliving.com 1
 overlandingsolutions.com 64
 palm-dreams.blogspot.com 1
-pawbuzz.com 1
 pawsink.blogspot.com 1
 paytoplayscam.com 32
 peggieshoe.io 32
@@ -325,7 +311,6 @@ perichickering.com 8
 permaculture-network.eu 32
 pfadfinder24.xsrv.jp 1
 philiproy.ca 16
-photo.webindia123.com 1
 piercesocial.com 32
 piuvenduti.it 1
 placeofmytaste.com 35
@@ -333,7 +318,6 @@ plast-project.jp 1
 pomodoro-technique.fr 1
 pomusannoheya.com 3
 poptingz.com 1
-poshbeautyhub.com 1
 postaffiliatepro.es 32
 postcolonial.net 35
 premlall.com 32
@@ -345,7 +329,7 @@ radiosidewinder.com 2
 rangerplanet.com 64
 ranjeetdigital.com 32
 realworldhouses.com 1
-rebootwithjoe.com 9
+rebootwithjoe.com 8
 recode.org.br 16
 redaktio.de 135
 republicofmath.com 1
@@ -375,10 +359,9 @@ shigerublog.site 1
 shokuikuko.net 3
 singingandyou.com 2
 site-study.com 1
-sizemywipers.com 1
 sketchblock.com.br 18
 skywalkingthroughneverland.libsyn.com 96
-slickgarden.com 97
+slickgarden.com 96
 slowcookergourmet.net 3
 smart-parenting-guide.com 3
 so-baut-deutschland.com 128
@@ -431,7 +414,6 @@ top15webhost.com 96
 torseidler.com 8
 tourismattractions.net 32
 travelswithmyboys.co.uk 3
-trendsblogging.com 1
 tripjp.site 1
 trompete-lernen.com 1
 tsuchidayu.com 1
@@ -464,7 +446,6 @@ webofthings.org 34
 wellappointeddesk.com 2
 whatever-my-lot.com 2
 wheresmyglow.com 16
-whydocatsspray.com 1
 windischeschenbach-regional.de 1
 work-outer.com 1
 worldnews.primeraclasemexico.com.mx 97
@@ -476,7 +457,6 @@ yeyasalon.com 64
 ymgcmtk.cocolog-nifty.com 1
 yodaplush.com 2
 zakuro.picturesque-jordan.com 3
-zeetraveler.blogspot.com 1
 zeppinbook.com 3
 zirzameen.com 8
 znetlive.com 128

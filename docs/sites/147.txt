@@ -20,7 +20,6 @@ angelasasser.com 3
 anis-co.co.jp 1
 antredeslivres.blogspot.com 2
 anubhavsrivastava.com 2
-apath.org 1
 applogy.jp 1
 ar-compendium.com 1
 architekt-architekturbuero.com 1
@@ -35,13 +34,11 @@ aub.edu.lb 16
 auf-dem-holzweg-durchs-universum.de 3
 auroraprehn.com 16
 ausinterline.com 4
-barngeek.com 1
 bassy-kenkou.info 3
 bbqpete.com 35
 bears.com 2
 beckypovich.blogspot.com 8
 bergnews.com 1
-bestbengalisarees.in 1
 beststeamshowers.com 3
 bettingexchange.tv 128
 bibleenfamille.com 3
@@ -88,11 +85,8 @@ codogara.pl 128
 coleycooks.com 24
 colinwoodard.com 8
 comparetld.com 96
-completelyyou365.com 1
 comunicazionenellaristorazione.it 2
-consciousnessineverydaylife.com 1
 cookingwithcocktailrings.com 32
-crammbon.com 1
 crayonadvisory.com 32
 creativity-excellence.com 32
 crushthememory.com 32
@@ -120,7 +114,6 @@ drvonschwarz.com 16
 e-urheilua.com 32
 east-shibuya.com 3
 ebool.com 32
-ecotopical.com 1
 eisenbahn-bildschirmschoner.de 6
 electricalfun.com 1
 elifinkel.com 8
@@ -155,7 +148,6 @@ garrettsparks.blogspot.com 3
 geo-dan.com 3
 gernekochen.de 3
 getmorehrclients.com 32
-giftsandmagazines.com 1
 glasul.info 32
 glenbrook.com 3
 glutenfreeworks.com 99
@@ -175,7 +167,6 @@ gutsneedlove.com 96
 hackingdigital.com 32
 hahahumor.com 1
 halflinghobbies.com 64
-halfmoney.com 1
 hapihapi-kosodate.com 3
 happybed.com 32
 hardwicksugarshack.com 2
@@ -227,8 +218,6 @@ jonglierkurs.de 1
 josenscifi.com 8
 journalofamnangler.com 1
 joyslife.com 99
-jumpstart-hr.com 1
-justinmuseum.com 1
 kaitlyndavisbooks.com 26
 katedillon.com 32
 kawaguchi-website.jp 3
@@ -236,9 +225,7 @@ keitai-senpu.seesaa.net 1
 kenwoodcookingblog.it 1
 kesshosha.com 1
 ketovida.de 3
-kgv-neuenhof.de 1
 kierstenj.com 64
-kixs.com 1
 konoie.net 2
 kreativita.info 128
 kristiancolasacco.com 3
@@ -283,7 +270,6 @@ medicosnotes.com 1
 mh-text.com 16
 michaelkranish.com 8
 milenasbookcorner.blogspot.com 19
-milusiowo.pl 1
 mimizackery.com 99
 miracle-eyes.jp 3
 mobilinkd.com 3
@@ -314,7 +300,6 @@ nwdesignsit.com 32
 olpcnews.com 6
 onlybrightnessblog.com 3
 onpointquilter.com 97
-ontariolimoservices.com 1
 optimal-banking.de 129
 organized31.com 99
 orlandogolfblogger.com 66
@@ -364,17 +349,14 @@ revistalifestyle.com 64
 revizando.es 1
 rgsitebuilder.com 32
 rickzullo.com 32
-rocknrolljournalist.com 1
-rockstarpublishing.co.uk 1
 ronnidiamondstein.com 8
 ryancanmakeit.com 96
 ryousaku-ramuh.com 1
 safa-ivrit.org 3
-sailingworld.com 1
 saltyginger.com 32
 salubrityvida.com 32
 samcycle.blogspot.com 2
-sarahmaker.com 97
+sarahmaker.com 96
 scarfolk.blogspot.com 16
 sdoar.com 8
 seaks.blogspot.com 16
@@ -382,7 +364,6 @@ second-fitness.com 1
 sedomiler-travel.com 3
 seedtospoon.net 3
 sekitatsuya.com 3
-sellersinvestors.com 1
 sewincrediblycrazy.blogspot.com 96
 shanebow.com 32
 sharoushi-no-susume.com 3
@@ -409,8 +390,7 @@ solpatisserie.blogspot.com 1
 sparrowdance.weebly.com 16
 spin.bboooster.com 32
 spreadmusic.jp 3
-spusht.blogspot.com 1
-starthealthy.com 9
+starthealthy.com 8
 stbende.com 24
 stephendsolomon.squarespace.com 8
 streetwearbox.de 128
@@ -428,11 +408,11 @@ tankanokoto.com 3
 tapis-rafraichissant.fr 1
 tarrynfisher.com 8
 teacupsandthings.com 96
-techxreviews.com 97
+techxreviews.com 96
 teenfictioncafe.blogspot.com 266
 thatmumblog.co.uk 1
 theclassychapter.com 35
-thecountrychiccottage.net 107
+thecountrychiccottage.net 106
 theimpatientfarmer.com 3
 theindependentchild.com 16
 thekmills.com 1
@@ -467,7 +447,7 @@ videoschool.com 3
 virtual-surfer.com 3
 vivianyeung.com 96
 vmja.tirirenge.com 1
-webnorah.com.ng 33
+webnorah.com.ng 32
 wellexplain.com 3
 whos-he-podcast.co.uk 1
 wildearthacupuncture.com 3
@@ -488,5 +468,4 @@ yourchicagotherapist.com 8
 yukalid.com 3
 zannekrep.si 32
 zenhuber.blogspot.com 1
-zenorzen.com 1
 zoesfoodhaven.blogspot.com 32

@@ -4,7 +4,6 @@
 3m-mail.com 1
 4gentleman.pl 128
 6yaku.com 1
-843biz.com 1
 9p4.tokyo 1
 abstractart.live 3
 academiamary.com 1
@@ -19,7 +18,6 @@ aki-f.com 3
 albinz.net 1
 allaboutsushiguide.com 33
 alpensepp.de 2
-andymerrett.co.uk 1
 animauxmarins.fr 3
 anitafelicelli.com 8
 anitamaedraper.com 8
@@ -29,8 +27,7 @@ arashi-fashion.jp 1
 arriveandthrive.com 8
 artcritical.com 16
 artforkidshub.com 3
-ask.aboutlaw.com 33
-atvillustrated.com 1
+ask.aboutlaw.com 32
 autotk.com 2
 awonderfulworldofwordsa.blogspot.com 16
 baetia.com 1
@@ -69,7 +66,6 @@ bloggingchicks.blogspot.com 1
 bloodoftheninja.com 3
 blumenbilder.org 2
 bodoge-view.online 1
-boesepferde.de 1
 bonniehhill.com 8
 bookjunkiemom.blogspot.com 27
 bookmenus.co 3
@@ -84,7 +80,6 @@ cakeoversteak.com 32
 career-bank.co.jp 1
 carolmcquaidart.com 1
 carry-on.info 2
-caseyhines.com 1
 catholicculture.org 3
 cayenne.fr 1
 cevirihaber.com.tr 32
@@ -92,7 +87,6 @@ charlesegan.ie 16
 charliebrownrats.com 1
 che24.de 1
 cheriliefeld.com 3
-chimeneas.casa 1
 chobits.com 1
 christinestark.com 1
 chuzit.co 32
@@ -115,9 +109,7 @@ datagrail.io 32
 delhitv.in 1
 delicious1000.com 1
 delioncourt.com 2
-demosaw.com 1
 designmaroc.de 1
-detective-stories.classic-literature.co.uk 1
 dice-play.com 1
 diealltagsfeierin.de 3
 doemitz-regional.de 3
@@ -128,7 +120,6 @@ dooxy.fr 32
 downtowndenver.macaronikid.com 32
 drbilltoth.com 2
 drbudgets.com 8
-drjoycestarr.com 1
 drsabinakhan.com 8
 dyslexialondon.org 1
 ebarrera.ds-dp.com 2
@@ -196,7 +187,6 @@ hullwideworld.com 3
 hustlefan.com 3
 hyaroo.com 32
 ianthomsen.com 8
-ifoedit.com 1
 ilovemydogsomuch.com 64
 indiansimmer.com 4
 infoligth.com 3
@@ -207,7 +197,6 @@ inyourcommunity.org.uk 3
 io-diary.com 2
 ipfbiz.com 3
 irmgard-schenker.de 3
-jahangiri.us 1
 jasonoverdorf.blogspot.com 8
 javiramosmarketing.com 128
 jcomet.com 1
@@ -219,11 +208,10 @@ joanapol.blogspot.com 1
 jokefm.de 2
 jphein.com 1
 jstheater.blogspot.com 8
-juliegirlfriday.com 1
 kei-san.com 1
 keyholetv.jp 3
 kids-eigo-sunshine.com 3
-kitchengidget.com 3
+kitchengidget.com 2
 kjatlas.com 3
 kleingarten-neukoelln.de 2
 koalaninja.com 2
@@ -237,7 +225,6 @@ kyleeskorner.com 64
 ladn.eu 128
 learning-labo.info 3
 leisureandme.com 34
-lemonpuff.com 1
 lescoladelmon.com 1
 lh-travel.eu 3
 lhspodcast.info 4
@@ -250,7 +237,6 @@ littlebirdboston.com 32
 littlemountainpublishing.biz 4
 live2tech.com 32
 luebtheen-regional.de 2
-luxuryhomestuff.com 1
 mackbrady.com 2
 madaboutsquash.com 1
 makeaneasywebsite.com 32
@@ -314,17 +300,14 @@ pacsanmateo.com 1
 paloj.com 3
 patrick-steinbach.de 2
 perfitlypetite.com 3
-petfriendlymarthasvineyard.com 1
 petitevie.ca 3
-phonephototips.com 1
 photoshophexe.de 3
 plusdeshopping.fr 1
-postageonlinenow.com 1
 prepper-nerd.com 2
 prinzessin-fettfisch.de 1
 proweb.com.mt 32
 psia-rada.blogspot.com 128
-psychictwins.com 3
+psychictwins.com 2
 radha-body-arts.de 4
 radical-dating.com 3
 ramenkt-blog.info 1
@@ -359,7 +342,6 @@ shopcharlesalex.com 2
 shorecapmgmt.com 3
 sikhphilosophy.net 4
 simonseow.blogspot.com 2
-simplyhouseandhome.net 1
 siroianagura.cocolog-nifty.com 3
 skatime.de 1
 skintiquemiami.com 32
@@ -417,7 +399,6 @@ toddler-toys.com 3
 todoiguanas.com 1
 tonarinokagawasan.com 3
 torymccagg.com 8
-tourdatesearch.com 1
 trainingcourseware.com 2
 traveldividends.com 160
 trendingmagz.com 1
@@ -454,7 +435,6 @@ yarniacs.blogspot.com 32
 yoga-beautywellness.com 3
 youdocan.ne.jp 1
 yutaseno.com 1
-zachmanzano.com 1
 zenpra.com 2
 zimmer-hamburg.eu 128
 zslaboratories.com 2

@@ -2,7 +2,7 @@
 100mugikadowaki.com 1
 16rensha.com 1
 4teamcorp.co.uk 32
-5mininvesting.com 17
+5mininvesting.com 16
 7items.info 3
 a3710.com 1
 abundantlifewithkids.blogspot.com 2
@@ -23,7 +23,6 @@ allthingscupcake.com 14
 ami-tanaka.com 1
 amigurumilacion.blogspot.com 1
 anglersclub.com 3
-ar.packetlosstest.com 1
 archive.livingdice.com 7
 arinaphotography.com 3
 artofwendyxu.com 8
@@ -37,7 +36,6 @@ backroadsvanner.com 1
 bagel-cafe.info 1
 bamboolab.eu 16
 bananapook.com 1
-bauzon.ph 1
 beachwalkswithrox.com 34
 beautifulhi.com 33
 beautybites.org 99
@@ -56,7 +54,7 @@ blog.papertreyink.com 100
 blog.rx75.com 3
 blog.tsibouris.com 2
 blogforall.co.za 35
-bookglow.net 65
+bookglow.net 64
 bossedup.org 8
 brain-training.virtual-exam.com 1
 brgsw719.com 1
@@ -88,7 +86,7 @@ convictorius.de 3
 cornwall-ufo.co.uk 32
 corocn.dev 1
 couturingblog.com 96
-craftherway.com 3
+craftherway.com 2
 creapharma.ch 3
 credroo.com 32
 culinaryambition.com 2
@@ -98,7 +96,6 @@ dailygeekshow.com 64
 dairy-free-fudge.com 1
 daveasprey.com 40
 davidgerard.co.uk 16
-dd-works.info 1
 denis.mingulov.com 3
 designbychristinaperry.com 1
 dessertmanual.com 1
@@ -119,16 +116,14 @@ earthstyle.jp 1
 educagratis.cl 3
 einfach-dressurreiten.de 3
 electro-tests.com 1
-engineeringcivil.com 5
+engineeringcivil.com 4
 english-coaching-navi.com 3
 eriaustralia.downunderaustralia.net 3
 erickamcintyre.com 8
 ericksonian.com 2
-erikamiley.com 1
 eriscafe.com 3
 eveal.ai 8
 fabweb.org 130
-facebookog.com 1
 falmouthmemoriallibrary.org 8
 famipro.net 1
 farebneprsty.sk 16
@@ -139,8 +134,6 @@ festivalpreview.com 7
 financecolombia.com 1
 fineartsvoice.com 3
 firecycleabilene.com 32
-firstbirthdaywishes.com 1
-firstdogtraining.com 1
 flooringbysammer.com 64
 foreverkirk.com 32
 fr-tul.cz 2
@@ -152,7 +145,6 @@ fumo.cocolog-nifty.com 1
 game-debt.com 1
 gamereviewstop.com 4
 gao-hp.net 3
-garten-wasserpumpe.de 1
 garyrmorrison.com 3
 gin-kauf.de 3
 glassoholic.blogspot.com 1
@@ -162,11 +154,9 @@ greenartistblog.com 96
 growinghealthykids.co.uk 3
 guidetoworkingathome.com 32
 gvonne-sha.com 3
-gynecologist.aestheticsadvisor.com 1
-habitsbuzz.com 3
+habitsbuzz.com 2
 handgepaeckfamilie.de 3
 harshe.blog 8
-headphones-world.com 1
 healthyfollicles.com 3
 heibon.jp 1
 hidehiko-ohashi.com 3
@@ -193,10 +183,8 @@ jinsoda.com 3
 johaaroundtheworld.overblog.com 3
 john.osbornecentral.com 7
 johncooper.org.uk 16
-joobik.com 1
 josemortellaro.it 16
 journal.neilgaiman.com 24
-joyfetti.com 1
 julieleoni.com 1
 juliemariewade.com 8
 kaisendon.seesaa.net 1
@@ -221,9 +209,8 @@ lala.idea4u.net 3
 lazycreatives.com 3
 lecartabledeseverine.fr 3
 ledelog.net 3
-lego.fanspace.com 1
 lernfoerderung.de 1
-lesbrary.com 13
+lesbrary.com 12
 lgbtqstats.org 8
 libriepoesie.blogspot.com 1
 linus.tea-nifty.com 3
@@ -254,7 +241,6 @@ mashedthoughts.com 35
 masqueapple.com 35
 maxitophd.com 3
 mbman.uk 3
-medakamizu.com 1
 mediablog.andrewolson.com 1
 mego.o106.com 2
 meister.igl.uni-freiburg.de 3
@@ -308,7 +294,6 @@ pamyun.com 3
 paperheartfamily.com 35
 partyplandivas.com 35
 perfectisboring.blogspot.com 64
-petfriendlymiamibeach.com 1
 pharmacistedit.com 16
 physicsoverflow.org 16
 pili-inlovewithhandmade.blogspot.com 24
@@ -320,7 +305,6 @@ portdouglasau.com 32
 positivityresonance.com 8
 predietplan.com 3
 prettyextraordinary.com 99
-pretzelwarmer.com 1
 printer.smartcomputerinc.com 3
 printerfriend.ly 8
 prnoticias.com 128
@@ -375,7 +359,6 @@ solotermos.es 1
 soo-blog.com 1
 southroom.net 2
 speronispa.com 512
-srtninjausa.com 1
 staging2.hitxp.com 3
 starsandstripescatamaran.com 1
 starwarsbooks.yodasdatapad.com 1
@@ -403,7 +386,6 @@ theconsumerjournal.com 32
 theessentialsofwellness.com 1
 thefamilytravelfiles.com 8
 thehappyhomelife.com 3
-themindguild.com 1
 theneguide.com 104
 thenourishinghome.com 26
 theparentsocial.com 1
@@ -412,7 +394,6 @@ theredguidetorecovery.com 1
 theresourcefulapple.net 3
 therockofrochester.com 1
 thewhiteisle.co.uk 2
-thewoodcutter.info 1
 thisistomorrow.info 4
 thomashenrypope.com 8
 thomsylvester.wixsite.com 32
@@ -437,7 +418,6 @@ tsunoda.biz 1
 tvtips.it 1
 ultima.world.coocan.jp 3
 umakrishnaswami.com 8
-us.incontroldiapers.com 1
 vandipety.it 1
 velten-regional.de 1
 virginiacampbellmd.com 4
@@ -447,11 +427,9 @@ wakuwakuettpe.com 1
 wanpaku-camp.jp 3
 watch-times.com 3
 watchmanreports.com 1
-wblm.com 1
 wcn.ryohn.zouri.jp 1
 web-maniac.com 32
 webkatalog-webverzeichnis.com 1
-webvidagency.com 1
 weg.white.shimazu-yoshihiro.net 1
 westashevilleyoga.com 3
 whitetreefarm.ca 1
@@ -464,7 +442,6 @@ worholicanada.mydns.jp 3
 workfromanywhereintheworld.com 32
 wwv.kashrut.com 1
 www-lenen.be 128
-xn--bodposten-n8a.no 1
 xn--messgert-test-hfb.de 3
 yakuhido.net 1
 yofuijugador.com 1

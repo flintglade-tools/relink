@@ -3,7 +3,7 @@
 2020hindsight.cocolog-nifty.com 1
 24h-pflege-check.de 2
 30ol.tokyo 2
-4-the-love-of-jeeps.com 3
+4-the-love-of-jeeps.com 2
 52cues.com 3
 5cense.com 2
 90discountdeals.com 2
@@ -34,7 +34,6 @@ anordinaryepidemic.com 8
 anthropologyreview.org 3
 antiziganismus.org 1
 antonravindran.com 16
-apnatechonline.com 1
 applerivertarotreadings.blogspot.com 33
 archeologiainformatica.it 2
 artbywanda.blogspot.com 32
@@ -82,9 +81,7 @@ carolynyeager.net 4
 carryoncaro.com 1
 catmiimi.com 3
 cawoodbooks.com 1
-cemetery-headstones.net 1
 center-abris.com 1
-cgquarterly.com 1
 chandini-info.com 3
 channelkindness.org 8
 charnyhealing.com 32
@@ -104,9 +101,9 @@ construct.catkick.com 1
 consultoriaturisticaponiente.blogspot.com 1
 crazycomics.de 4
 creativehomemaking.com 3
-crowdsourcingeurope.com 33
+crowdsourcingeurope.com 32
 cruise202.com 3
-cupacabana.com 3
+cupacabana.com 2
 d51498.com 2
 daikunomiura.com 3
 daily-philosophy.com 11
@@ -115,11 +112,9 @@ ddmba.org 2
 deanandjerry.noebie.com 4
 designmag.it 2
 devotionalprayers.com 3
-devotionalsformoms.com 1
 diariodanatacha.com 1
 digital-camera-buyers-guide-and-tips.com 1
 digitale-unternehmer.de 1
-discovercircuits.com 1
 doitonadimeblog.com 67
 doodle-from-me.blogspot.com 16
 dramanite.com 3
@@ -141,7 +136,6 @@ eu-alps.com 1
 evely.com 3
 experten-beraten.de 1
 eyetricks.com 1
-familyfeudfriends.com 1
 fantasybaseballmoty.com 4
 fernwehwehchen.de 3
 festeki.com 3
@@ -153,7 +147,6 @@ flydestruction.com 2
 foodfunfamily.com 35
 formaldressshops.com 32
 forum.oldtownhome.com 1
-fredwhite.ca 1
 friedemannkarig.de 32
 frpkoden.blogspot.com 3
 fuku-tec.co.jp 3
@@ -182,7 +175,6 @@ gryporadnik.pl 16
 guiadoscuriosos.com.br 3
 guitaarr.com 1
 haiku-poetry.org 32
-hananganon.com 1
 heathernormansmith.com 1
 heavygauge.jp 1
 helloisaac.com 8
@@ -254,7 +246,7 @@ ladylux.com 2
 lauries-laudanum.blogspot.com 1
 laybacktravel.com 3
 leahflagg.com 1
-legacymusicmanagement.com 33
+legacymusicmanagement.com 32
 lericettediluci.com 1
 librarylearners.com 3
 link.kreta.net 1
@@ -266,7 +258,6 @@ love-nature.me 1
 ltfree.homupe.jp 3
 lugosicollection.blogspot.com 1
 m-o-mblog.com 8
-magnificentjapan.com 1
 majunnokai.com 1
 mamacyari.info 3
 mamalisa.com 5
@@ -297,13 +288,11 @@ momiji.com 3
 monster-dive.com 3
 motiv.top 3
 msd.huri.soudesune.net 1
-mumbaipuneportal.com 1
 musiciantuts.com 32
 musikmagieundmedizin.de 1
 mutoys.com 1
 mxlv.com 35
 mygfguide.com 32
-myhopewhispers.com 1
 mysbsgroup.com 1
 mytwintopia.com 259
 naganoto.com 1
@@ -312,7 +301,6 @@ natural-nester.blogspot.com 256
 nekofont.upat.jp 2
 nekoneko-wakakun.com 3
 neonbrand.com 32
-nerd-universe.com 1
 noclassroomwalls.com 2
 nofinishedprojects.com 1
 nopaymba.com 13
@@ -326,7 +314,6 @@ onenyan.info 3
 onestepatatime.co.za 1
 onlyonstreaming.com 1
 openskyfitness.com 34
-organizaciondeeventosbogota.com 1
 oshaberi-man.blog 3
 oteraspa.com 1
 outdoorspacedesigns.com 32
@@ -384,11 +371,9 @@ shariamiller.com 34
 sheila-allenavelin.squarespace.com 8
 shinagawa.in 1
 shirtloadsofscience.libsyn.com 16
-shop.sweetsofties.com 1
 shotakoblog.com 1
 simplylivingwell.com 8
-sin-gozila.minnade-inparusu.com 3
-sisphotography.shop 1
+sin-gozila.minnade-inparusu.com 2
 slowcookeradventures.com 27
 smoke.greengangster420.com 64
 snalime.com 3
@@ -401,7 +386,6 @@ sparklesofsunshine.com 32
 spinnewynopticians.com 32
 spritewrites.net 8
 sr.wordpress.org 32
-staceysansomdesigns.com 1
 starwars.com 2
 studyingholiday.com 2
 stuff4petz.com 35
@@ -422,7 +406,6 @@ tenkigaii.com 1
 terryfarish.com 8
 teslablog.de 3
 test-main.startblogup.com 64
-theastromech.com 1
 thebbsagency.com 32
 thebrickfan.com 291
 thedustyparachute.com 3
@@ -433,7 +416,6 @@ theleftahead.com 2
 thenerdmag.com 3
 therapyandsocialchange.net 16
 thesavvymamma.com 16
-theskincareculture.com 1
 threecedarspress.com 8
 tipsogvejledninger.dk 1
 tranya.com 32
@@ -476,6 +458,5 @@ yone-diary.com 1
 yukico.org 3
 yurupori.com 32
 yuruyuruseitai.com 2
-zarzarland.com 1
 zou3blog.com 1
 zubora7chicken.com 3

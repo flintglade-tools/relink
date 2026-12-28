@@ -1,6 +1,5 @@
 1016watch-style.com 3
 123koch.com 128
-3dknowledge.com 1
 45nuclearplants.com 4
 4864.jp 1
 4wheelpipe.com 1
@@ -38,7 +37,7 @@ aurorebelleyang.com 3
 awf.hikaku.tabigeinin.com 1
 azzurro-diary.com 2
 badgecollecting.com 1
-banthaskull.com 3
+banthaskull.com 2
 bastel-kinder.de 1
 beaglepro.com 3
 beautifulfraud.com 3
@@ -75,7 +74,6 @@ chelseaadamsphoto.com 96
 chevenement.fr 5
 chowdownwithme.com 2
 chris-ch.net 32
-clippingdeals.com 1
 cnv.pops.obunko.com 1
 cocona-garden.com 1
 codeblueocean.com 1
@@ -83,13 +81,11 @@ coisasdajuuh.blogspot.com 16
 commonwealth-exchange.org 2
 compandsave.com 32
 computer-service-frankfurt.de 1
-cookingtemple.com 1
 corollia.com 2
 cosmesnap.com 3
 courses4kids.com 96
 coursesthattransform.online 1
 craftsbury.com 8
-createyourwoodsign.com 1
 crochetmemories.blogspot.com 33
 cryptofreeblog.com 1
 culturepopcorn.com 1
@@ -100,7 +96,6 @@ darcywiley.com 33
 dataminingdna.com 1
 dawnceleste.com 33
 daysongreflections.com 24
-dc-cc706c799ec1.dwarfhamsterhome.com 1
 defendingthearcticrefuge.com 8
 dermrefine.com 16
 descargarparapc.net 1
@@ -115,8 +110,7 @@ diyauto.com 97
 docs.themeisle.com 32
 doorto.net 3
 drgailgross.com 8
-droid-life.com 99
-duckhuntingfanatics.com 1
+droid-life.com 98
 e-kyu.com 1
 e-secchi.com 1
 ecrivayon.over-blog.com 3
@@ -163,10 +157,9 @@ gatos-apartment.com 3
 gayfortoday.blogspot.com 5
 generationxrewind.com 3
 gift-journey.com 3
-gigoptix.com 1
 glauchau-region.de 1
 glutenfreefoodcritic.com 3
-glutenfreetrini.com 5
+glutenfreetrini.com 4
 go99.us 4
 goblinsnook.com 1
 golflab.net 3
@@ -208,7 +201,7 @@ impress.co.il 32
 indystry.cc 32
 infofind24.it.gg 32
 inner-clique.org 1
-inspiredbysavannah.com 283
+inspiredbysavannah.com 282
 investor-z.com 1
 its-there.com 1
 jackiecollins.com 8
@@ -248,9 +241,7 @@ leightmoore.com 25
 lejardindekiran.com 2
 levycreative.com 32
 libraryromp.com 1
-lifeessentially.com 1
 lifespringmedia.com 6
-lifoti.com 1
 link.west.at 1
 lisawalker.com.au 8
 lisearin.com 8
@@ -334,7 +325,6 @@ planet-erbe.de 1
 planetpookie.com 1
 plans-maisons.architecte-paca.com 3
 playwire.com 32
-plughitzlive.com 1
 portfolio14.com 3
 pulpfactory.blogspot.com 25
 putikuri.way-nifty.com 1
@@ -370,7 +360,6 @@ scontacci.it 32
 sdlashbrook.ramblingsfromseks.com 115
 seasiderecipes.com 32
 secao31.com 1
-secretlifeofsquirrels.com 1
 sej.org 8
 sfpodcastnetwork.com 3
 shadowplayent.blogspot.com 2
@@ -385,7 +374,6 @@ shoppingsesh.com 3
 si.wikibooks.org 16
 sikaku7.com 2
 sikifuku.net 3
-sirquotesalot.com 1
 slangeigo.com 3
 sm4lg.com 32
 snoozecanada.ca 32
@@ -405,7 +393,6 @@ subaru.es 4
 sudouest-gourmand.fr 16
 sunsworks.net 1
 surounin.com 1
-sustainmycookinghabit.com 1
 sweetlittleonesblog.com 3
 swimmingpoolguru.eu 3
 tacticalgunreview.com 3
@@ -414,13 +401,11 @@ take-de-x.jp 1
 tausendfremdeorte.de 1
 tea-sanrokuen.com 1
 teacherbythebeach.com 3
-teamgiants.com 1
 techanswerguy.com 3
 tenipri.noihjp.com 1
-testmandelaeffect.com 1
 texaspetcompany.com 3
 thailandamulet.net 2
-thatwasafirst.com 3
+thatwasafirst.com 2
 thearnoldfans.com 1
 thecfoclub.com 96
 thefabricbeautique.com 36
@@ -437,13 +422,11 @@ thesimpleway.ca 1
 thetalespensieve.com 1
 thetoycoach.com 3
 theundiet.info 3
-thewatchblog.co.uk 1
 think-fitness.com 1
-thrueat.com 33
+thrueat.com 32
 tideeula.weebly.com 16
 time-save.com 1
 timoaden.de 1
-tintling.de 1
 tocotocoharappa.com 3
 toms-life.blog 1
 trb.jp 1
@@ -464,9 +447,7 @@ vtt-alsace.fr 1
 wambekeassociates.com 32
 wandering-around.com 1
 web-pallet.com 1
-weddix.de 1
 whj.in 32
-whohillaryis.com 1
 wholesaleclothingdeals.com 64
 whybuyplexus.com 1
 wineanorak.com 3

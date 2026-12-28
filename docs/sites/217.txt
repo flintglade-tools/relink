@@ -5,9 +5,7 @@
 a-rosa.de 128
 a-taro-log.seesaa.net 3
 aconytebooks.com 24
-actingbiz.com 1
 adstasher.com 3
-afrasaid.com 1
 afreshperspectivediy.weebly.com 3
 ai-nutrition.com 3
 aimeepokwatka.com 8
@@ -28,17 +26,13 @@ arthouseamerica.com 8
 asideofsweet.com 65
 atsushi-iwata.jp 3
 au.myonlinegolfclub.com 1
-autouptodate.com 1
 avadchiropractic.com 96
-b5books.com 1
 bakemyday.blogspot.com 16
 bautagebuecher.ch 1
-beaumontappliancerepair.com 1
 bendinggenres.com 8
 benfarahmand.com 1
 best3.net 3
 bestpocketknifereview.com 3
-bibliavida.com 1
 bimaris.de 3
 birthday-tomo.com 2
 bizgonesocial.com 1
@@ -49,14 +43,13 @@ blog.china-family-adventure.com 2
 blog.konishi-dental.tokyo.jp 1
 blog.modellheli.com 3
 blog.pawsitivefeedback.com 3
-blog.pynck.com 1
 blogmikazuki.com 1
 bluebirdstudio.blogspot.com 2
 bodyaltarmassage.com 1
 bookread-mumswritings.blogspot.com 3
 books.babb.no 8
 booksbydave.com 8
-bookwormblues.net 11
+bookwormblues.net 10
 booteblog.net 3
 borerut.com 16
 bottle-life.indoor-freedomlife.com 3
@@ -73,7 +66,6 @@ centrorevisionicolombani.it 160
 chargeur-batterie.fr 3
 cityofbogo.com 3
 claireleggett.co.uk 512
-clireahome.net 1
 cloudcroft.com 1
 clubpoetico.it 1
 co-bonno.com 2
@@ -81,7 +73,6 @@ commonclimber.com 1
 confessionsofahermitcrab.blogspot.com 8
 connectingtheagenda.com 2
 cookingandbeer.com 3
-cookingwithk.net 1
 couponmama.nl 128
 createwebsite.it 1
 creativejumble.info 3
@@ -110,7 +101,6 @@ easylawnmowing.com 3
 ecomena.org 16
 ecomyths.org 3
 eden-saga.com 2
-egrojworld.blogspot.com 1
 ei-infinity.com 3
 einfachschweden.de 3
 elconsultorsolar.com 1
@@ -120,7 +110,6 @@ enterpriseadoption.com 1
 erobo.net 2
 es.globalvoices.org 16
 espacioimpulsa.com 32
-essentialprod.com 1
 everytinything.com 2
 evilwitches.substack.com 8
 exitrichbook.com 8
@@ -137,7 +126,6 @@ floorcritics.com 3
 florist-westvillage.com 1
 fogelitmusic.co.il 1
 foruful.com 1
-francescarivetti.com 1
 froggityfrog.com 3
 frugalforluxury.com 3
 fulltimeexplorer.com 3
@@ -232,7 +220,6 @@ leeanngtaylor.com 33
 leidovividovisto.blogspot.com 1
 lemon8mitsu.com 1
 leonadiestra.com 1
-leseknochen.net 1
 letournepage.com 1
 libsy.net 3
 linkram.digital 32
@@ -260,7 +247,6 @@ mee6.hatenablog.jp 3
 megumin.tokyo 1
 metavacation.jp 3
 meupiaui.com 2
-michaelmorningstar.com 1
 michaelwills.eu 2
 michelrauch.de 1
 milesandemma.com 2
@@ -293,7 +279,6 @@ nekominati.com 1
 neon-ghosts.de 1
 net-zero.blog 1
 new49.com 2
-nicolamilan.com 1
 nicolekalil.com 64
 nomadicpt.net 32
 noplagas.com 3
@@ -303,7 +288,6 @@ notionparallax.co.uk 1
 oberlausitz-leben.de 3
 office-ogata.com 2
 officeanryu.com 1
-ogresgrove.com 1
 okayama.yutoridx.com 3
 omarkholeif.com 16
 osumanga.com 3
@@ -322,12 +306,10 @@ planificacionfinanciera.es 1
 pocketnews.in 1
 pomapoo.net 3
 pr-gamer.com 3
-primerfusion.com 1
 productosgamer.com 3
 programs.newdimensions.org 2
 quatresaisons.eu 3
 radio.wpsu.org 8
-radiowoche.de 1
 railwayblogger.com 1
 raimeiv.com 1
 rascalrides.com 99
@@ -360,7 +342,6 @@ sekapaka.com 3
 sensitiveperson.com 7
 serviceperformance.com 2
 sewing-machine-reviews.com 64
-share.j-treasure.com 1
 sharpsbros.com 96
 shedking.net 3
 sheenascooking.com 1
@@ -369,7 +350,6 @@ shikakuhiroba.site 3
 shintaroc.com 1
 shop.brianakdesigns.com 64
 shopleadsafemama.com 3
-shredderparts.com 1
 simpleple.com 3
 simplybyheart.com 67
 simplymardi.com 16
@@ -411,7 +391,6 @@ tornoincampagna.it 1
 toydigicame.com 3
 trampolinesireland.com 3
 travelguide2egypt.com 2
-travelontv.com 1
 trendylatina.com 67
 triciakagerer.com 8
 triple1.de 3
@@ -433,7 +412,7 @@ webshima.jp 1
 wernerjaenicke.de 1
 wheelvisionary.com 1
 wifihouse.net 1
-witchipedia.wdfiles.com 33
+witchipedia.wdfiles.com 32
 withhattatu.com 1
 wizardstaffgame.com 3
 wmr.tokyo 3

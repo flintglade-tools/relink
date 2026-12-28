@@ -28,7 +28,6 @@ atxtshirts.com 2
 auction-kensaku.com 3
 authorsusanross.com 8
 axrock.com 3
-bachkhoasaigon.com 1
 bartenderscompanion.com 1
 basttraining.com 3
 bellyfeathersparty.blogspot.com 1
@@ -40,14 +39,12 @@ blog.cambridgescp.com 16
 blog.climbing-aska.com 3
 blog.faq400.com 1
 blog.kelleylcox.com 3
-blog.mphomphego.co.za 1
 blog.purity.ph 1
 blog.pyroweb.de 4
 bluecats.co.uk 2
 boardgamebackroom.com 2
 bonsaiplanet.com 1
 brackfllo.de 3
-brickseasy.com 1
 buildawellnessblog.com 32
 bushcraft.wagamamalive.com 1
 bycrescence.com 2
@@ -57,7 +54,6 @@ campingcarfan.net 1
 campingcarjournal.com 2
 canadianmedievalists.org 16
 caseyalanewilson.com 8
-catholicnewlywed.blogspot.com 1
 cenaclepress.com 16
 cheapteflcourses.com 32
 chezpatchouka.com 1
@@ -70,7 +66,6 @@ cinn48.com 2
 cobra-ranch.com 3
 colectionaradecarti.ro 1
 color-guide.com 1
-coltautos.com 1
 community.avast.com 3
 comologia.com 49
 configurarmi.com 1
@@ -78,13 +73,11 @@ conservativegovernment.net 32
 contramundumpress.com 8
 cookly.me 1
 coonhuntinginfo.com 1
-craftwalks.com 97
+craftwalks.com 96
 crankykangaroo.com 64
 creativerehab.co.uk 2
 crossfitvirtus.com 4
-crunchreviews.com 1
 cupio24.de 3
-czickontheroad.com 1
 dadsuggests.com 41
 das-wilde-gartenblog.de 131
 data-compression.org 1
@@ -130,11 +123,9 @@ ff14.karasu.work 3
 fichier-ppt.fr 1
 financialflamingo.com 99
 firstgradeblueskies.com 3
-firsttimetravels.com 1
 fishingpioneer.com 3
 fisiodanielutrilla.com 1
 fitness.takaiwa.net 3
-fixmyoldride.com 1
 flautadepico.consev.es 2
 flightoftheconchordsfanclub.com 1
 flowlight-music.com 3
@@ -219,7 +210,6 @@ jmcc.ie 16
 johnshepherdfitness.com 35
 jojotastic.com 98
 joseylifeline.com 1
-joshwieder.net 1
 juanmagonzalez.com 16
 jugaadinnews.com 1
 kabukicic.com 1
@@ -262,7 +252,6 @@ literaryamerica.net 11
 livetoreadtolive.com 11
 londonphototours.co.uk 2
 loveforlacquer.com 32
-luggagebee.com 1
 maachandesuyo.com 1
 main.tinyjoker.net 1
 makerturtle.com 8
@@ -288,7 +277,6 @@ ms-magoshi.co.jp 1
 mummy2twindividuals.com 1
 mypapercrafting.com 32
 nashvillebrideguide.com 96
-naturalskindeep.com 1
 navy-base.seesaa.net 1
 netatic.com 4
 nicmyers.com 2
@@ -322,12 +310,10 @@ perfumesnovia.com 1
 peterlourie.com 8
 phoenixlawngames.com 96
 pickhose.com 3
-pieironsandcampfires.com 1
 plantsbymail.com 32
 podcast.wellevatr.com 40
 powerusersoftwares.com 32
 presentinglenore.blogspot.com 24
-princemilan.com 1
 privateproperties.com.au 16
 produktfreiraum.de 131
 profilegrid.co 32
@@ -366,8 +352,6 @@ shikokumin.com 3
 siege-engine.com 3
 silenceteaches.com 1
 simplecampwithdogs.com 1
-siv.co.il 1
-small-kitchen-appliances.co.uk 1
 softwaresamurai.org 3
 soramame-shiki.seesaa.net 7
 soundsroyaltyfree.com 1
@@ -394,7 +378,7 @@ tbimedslp.com 1
 techministry.blog 1
 tecnicodesonido.com 3
 tequiladealer.de 1
-thatgirleveryday.com 3
+thatgirleveryday.com 2
 the-best-islamic-clothing.com 33
 theadventuresofjackcarpenter.com 16
 thebaseballhaggadah.com 2
@@ -436,7 +420,6 @@ windows7professional.windowsreinstall.com 4
 winningmindtraining.com 2
 witchshop.4lima.at 3
 withasplashofcolor.com 64
-xakemate.eus 1
 xc40.roid7.com 3
 xingdi.me 3
 xn--yogabcher-u9a.de 4

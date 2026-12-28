@@ -1,7 +1,6 @@
 0am.de 4
 100years.tokyo.jp 3
 420libs.com 8
-4ashoponline.com 1
 a3shop.hu 16
 accendilamemoria.com 2
 adderabbi.blogspot.com 2
@@ -10,16 +9,13 @@ africa-kodomo.com 3
 aimingthedreams.com 32
 airdropzones.com 32
 akosuke056.com 2
-alisonmwood.com 1
 allaboutgoodvibes.com 96
 alternativegolf.co.uk 1
 amazinganimalphotos.com 128
-ammoandguncollector.com 1
 andreybleme.com 3
 anglobooks.pl 16
 annpatchett.com 8
 anshin-mall.net 3
-appliancerepaircolumbia.com 1
 ariahan.net 3
 artnews.de 128
 artport.de 1
@@ -34,7 +30,6 @@ bauerngartenfee.de 131
 beautyandglow.net 3
 belote.tv 2
 bergreif.de 2
-bestdailyreviews.com 1
 beyofan.com 3
 blog.first-ascent.jp 1
 blog.paulmcnamara.com 3
@@ -60,7 +55,6 @@ cathyzielske.com 98
 catvonle.com 1
 chattelhouses.com 3
 china-b-japan.org 1
-chiropractor.com 1
 christinehoffmann.de 1
 clarklittlephotography.com 8
 classiccriticscorner.com 64
@@ -80,7 +74,6 @@ creator-sou.net 1
 crochetforyoublog.com 35
 custom-auto-maruta.com 1
 czoczo.de 3
-czskoxford.librarika.com 1
 dalukgreen.com 32
 danielschrage.com 8
 davidsonpublishing.org 3
@@ -116,7 +109,6 @@ estilodevidacarnivoro.com 32
 etarhosigmasorority.org 32
 ethoscolorado.com 2
 exbir.de 131
-exquisitecoasts.com 1
 ficusginseng.org 4
 fighterpreneur.com 1
 filasiete.com 1
@@ -180,7 +172,6 @@ ivandabetic.com 32
 jackdann.com 16
 jaco-cdm.com 2
 jakkafatajoga.is 3
-jamaicaportroyal.com 1
 jeanieandluluskitchen.com 1
 jennifergreer.net 8
 jensinkspot.blogspot.com 96
@@ -210,7 +201,6 @@ kyotoclick.com 2
 labedu.org.br 1
 lamesadelconde.es 1
 largopeinados.com 1
-las-termitas.com 1
 lasercuttingfundamentals.info 1
 lateinamerikareisen.info 1
 lavidatranquila.com 1
@@ -221,7 +211,7 @@ lifebycandlelight.blogspot.com 9
 lifehacking360.com 1
 lilypatchstamps.com 32
 lisa-kreativ.de 2
-littleonionfarm.org 97
+littleonionfarm.org 96
 liveoffshore.com 5
 logic-kotenkotenpan.seesaa.net 1
 lonewolf17.com 1
@@ -236,7 +226,7 @@ marketingkawowarka.com 32
 markmerrill.com 2
 martinasaiu.it 2
 masa-enjoy.com 1
-matadorcostume.com 33
+matadorcostume.com 32
 mathe-lexikon.at 3
 mathkidsandchaos.com 8
 matrixx.blog 1
@@ -248,9 +238,7 @@ megapencil.co 1
 meigenn.jp 3
 metricool.com 32
 michaeldennispoet.blogspot.com 8
-michal-rz.myapple.pl 1
 miki800.com 3
-millionairestate.com 1
 mindfulmonstera.com 3
 miuran.net 1
 miyunikki.com 1
@@ -293,7 +281,6 @@ oneheatminute.com 8
 onirik.net 1
 ontinternet.com 2
 originelle-adventskalender.de 131
-osakadeep.info 1
 osmomedia.de 2
 outofdebtagain.com 2
 pacifiqueirankunda.com 8
@@ -311,14 +298,12 @@ pinpaws.com 32
 plantbasedgabriel.com 1
 portraitprofis.de 3
 prepareforchange.net 10
-profitablelivestock.com 1
 python-bloggers.com 3
 rachel-monroe.com 8
 raftingmag.com 1
 rapurim.com 3
 rcdronegood.com 1
 rebeccagarzaconsulting.com 35
-reciprocatingsawzall.com 1
 regalosymuestrasgratis.com 128
 renaissance-farms.com 2
 resanaplaza.com 3
@@ -390,7 +375,6 @@ tecnomodo.com 2
 teddy-stampers.blogspot.com 1
 tenmeibijin.com 1
 tetsuo358.com 3
-thailandtripadvice.com 1
 thatsrandomkate.com 3
 thebeautifulproject.es 1
 thebookofworlds.blogspot.com 6
@@ -398,7 +382,6 @@ thebrainwads.com 1
 thecodpast.org 3
 theconservativemonster.com 1
 thecrafterslibrary.com 33
-thedallassocials.com 1
 thedsrnetwork.com 3
 thefourallotmenteers.com 2
 thehoar.org 2
@@ -417,7 +400,6 @@ timswast.com 2
 tirol-erleben.at 2
 tokyogamestation.com 3
 tommerritt.us 1
-tools.unvisual.com 1
 top100comedymovies.blogspot.com 5
 top4crypto.com 3
 total-drums.com 2
@@ -426,9 +408,8 @@ traumfaehrten.de 3
 trickwire.com 2
 trip-well.com 3
 tropicalboating.com 3
-trucktoolboxes.net 3
+trucktoolboxes.net 2
 truenorthranch.org 32
-uendure.com 1
 ul-life.com 3
 update.dailysource.org 1
 uppermanhattanforestkids.com 3
@@ -441,13 +422,10 @@ vgaservices.com 32
 viajesairbnb.com 3
 violetaura.com 2
 vipmathur.com 1
-virgin71.myapple.pl 1
 vpg.credittuuhan.yukihotaru.com 1
 wandern-kanaren.de 1
-websuche.de 1
 weetacon.com 256
 weheartya.com 24
-wholesale2you.org 1
 wildancestors.blogspot.com 1
 wildswimming.co.uk 1
 will-stanton.com 2

@@ -18,9 +18,7 @@ akvaforum.no 1
 al3arabiya.org 3
 aliensolarsystems.com 2
 alisoncanavan.com 16
-all-the-bikes.com 1
 allen.alew.org 1
-amazinggameroom.com 1
 andrewleland.org 8
 animal-dengen.net 1
 annaeverywhere.com 99
@@ -41,7 +39,7 @@ auto-tipp.eu 130
 averielane.com 3
 averyadventures.com 2
 axix.com 1
-ba-bamail.com 161
+ba-bamail.com 160
 back2gaming.com 2
 bad-muskau-regional.de 1
 bad-segeberg-regional.de 3
@@ -71,7 +69,7 @@ blog.travelish.net 2
 blog.wild-pitch.jp 1
 blogger.com 8
 blogolb.info 35
-bluego.tistory.com 3
+bluego.tistory.com 2
 blues-boy.com 3
 bnext.com.tw 1
 bobigentrygoodwin.com 8
@@ -138,7 +136,6 @@ dx.qsl.net 2
 e-ronbun.net 3
 ebook.uweaole.net 1
 ellenbyron.com 8
-elp.librarika.com 1
 elternlebenleichter.com 3
 embracemakeup.com 96
 enchiladasblog.blogspot.com 4
@@ -151,7 +148,6 @@ evelynpuerto.com 3
 executedtoday.com 3
 eyeballkid.blogspot.com 3
 fashionperiscope.net 32
-felineandstrange.com 1
 financer.bg 32
 financesindependantes.fr 3
 financialfives.com 32
@@ -164,7 +160,6 @@ fluffbucket.co.uk 1
 forevolve.com 1
 free-noblog.com 1
 freedivination.org 3
-freshpresso.net 1
 friul81softball.it 1
 fromabooklover.blogspot.com 3
 fuehrerscheininfos.de 3
@@ -174,7 +169,6 @@ furansujapon.com 3
 fxmt4auto.com 3
 gadgetsplace.com 1
 gakumonnosurume.com 3
-gardening-abc.com 1
 garretthandley.com 32
 geekon.us 32
 geekoutofwater.com 64
@@ -213,11 +207,8 @@ igallo.blogspot.com 4
 ihchiro.com 1
 ikeitsu.com 1
 illinoislawcenter.com 512
-immersivehomeimprovement.com 1
 import-selection.mods.jp 3
 indian-share-tips.com 1
-infraredeverything.com 1
-instantcamerablog.com 1
 insultswordfighting.blogspot.com 1
 inuseka.com 1
 ipofamily.com 1
@@ -258,7 +249,6 @@ kimvanalkemade.com 8
 kindererziehung.com 3
 kinoubi-design.com 3
 kompastra.ru 128
-koudahl.de 1
 krass-verpeilt.de 3
 kravmagacours.com 2
 kuma-partners.com 3
@@ -322,7 +312,6 @@ motherswhowork.co.uk 1
 munmun.moo.jp 3
 my-landimmo.de 128
 mycorgi.com 6
-myricecooker.com 1
 n12vu9ewvd.garyoutensei.com 3
 nakedtruthbeauty.com 99
 nandinibajpai.com 8
@@ -370,8 +359,8 @@ piloter.org 2
 pizzastein-fuer-backofen.net 2
 plentyfullvegan.com 2
 podcastubuntuportugal.org 16
-poptartmanifesto.com 17
-psychologiastastia.sk 9
+poptartmanifesto.com 16
+psychologiastastia.sk 8
 puj.okusan.bufsiz.jp 1
 pumpitupmagazine.com 72
 pym.ippin.okoshi-yasu.com 1
@@ -403,7 +392,7 @@ salwaars.com 2
 samoken.com 1
 schmidts-katze.info 1
 serenaclarke.com 16
-sexual.nu 33
+sexual.nu 32
 sharktanksuccess.blogspot.com 1
 shemakesandbakes.com 32
 shilotri.com 1
@@ -430,7 +419,7 @@ sonicsciencefiction.com 8
 sonyalphalab.com 1
 sorvadaszat.com 16
 spainhillfarm.com 7
-spearsmarketing.com 33
+spearsmarketing.com 32
 splitterkultur.de 2
 standtallthrough.com 3
 standupeconomist.com 10
@@ -453,7 +442,6 @@ terri-grothe.com 3
 tetetenoblog.com 3
 thaimassage-dd.de 1
 the411online.com 2
-theampersandagency.co.uk 1
 thebasicsofblogging.com 32
 thegreendotgroup.com 3
 thekidstory.com 3
@@ -495,10 +483,9 @@ welcome2ourtable.com 3
 whm.superileri.com 34
 wifiexperts.online 1
 worldrainforests.com 1
-worshipguitarclass.com 3
+worshipguitarclass.com 2
 writersandpublishersnetwork.com 8
 www2.term.jp 1
-xn--gartengertevergleich24-84b.de 1
 yasai0142.livedoor.biz 4
 yasu-lifestyle.com 1
 ymaty.com 1

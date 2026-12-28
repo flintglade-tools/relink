@@ -27,7 +27,6 @@ anti-stress-team.de 2
 aoba-y.net 3
 apaixonadaporromances.com.br 3
 apple.nagano.jp 2
-arcgo-ph.com 1
 arqueologiaegipcia.com.br 3
 arthistoryanimalia.com 1
 assarion.jp 3
@@ -63,18 +62,15 @@ bongquotes.com 3
 bookedforlife.in 3
 brand-crown.com 3
 braunlage-regional.de 1
-breathalong.com 1
 breezy-designs.com 99
 brickcollecting.com 2
 buddhisteconomics.net 8
-buy-bikes-online.com 1
 buykitchenproduct.com 3
 callieknutrition.com 96
 camaradeseguridadpro.com 1
 carlifefan.com 3
 cassisaari.com 2
 castlehillremedialmassage.com.au 3
-cdn.forum.ohmydollar.com 1
 celticartworks.com 3
 cerrajerofontanero.com 1
 charles-de-flahaut.fr 3
@@ -85,9 +81,7 @@ chevreuil.net 1
 chichi-log.net 3
 chieffamilyofficer.com 3
 chino-markblog.com 1
-christophor-rick.com 1
 cine-forum.it 1
-cinematicdiversions.com 1
 cleaveland1999.com 3
 codrudepaine.ro 16
 coffeesupremacy.com 3
@@ -103,10 +97,9 @@ cosasqmepasan.com 3
 costco-usagi.com 3
 coupleslearn.com 2
 cover-vs-original.com 6
-coverville.com 3
+coverville.com 2
 cpr-test.org 2
 crazy-crow.de 3
-crookedscoreboard.com 1
 cruisediva.com 1
 culturebienetre.fr 2
 dailyclout.io 3
@@ -167,8 +160,6 @@ getflashnotes.com 7
 getvegan.com 1
 ghostwhite.under.jp 1
 glamorandgloss.com 32
-glossypurifier.com 1
-gnmnetworks.com 1
 growingxwings.blogspot.com 16
 grundehrlich.de 3
 guter-whisky.com 1
@@ -185,14 +176,12 @@ ill-do-it.com 2
 image-field.org 3
 inazumatv.com 1
 ingdemurtas.it 1
-innerlightjournal.com 1
 irisblobel.com 11
 isalillo.com 32
 jakobagsds.com 96
 jamietennant.ca 16
 japonpedia.com 3
 jayelithe.com 2
-jbarmrabbitry.com 1
 jeffmcneill.com 33
 jendairobinson.com 32
 jennyredbug.com 2
@@ -210,10 +199,8 @@ kakliden.com 1
 kanarien-insel.de 135
 katzesokuhou.com 3
 kawahara-zakki.com 3
-kaylannk.com 1
 kaystyle3020.com 1
 kc-ko.com 1
-keepupjones.com 1
 kendareblake.com 24
 kerry-obrien.com 8
 kerrymaymakes.com 3
@@ -265,7 +252,6 @@ mjcarey.net 3
 modeling-languages.com 3
 modernsnowwhite.blogspot.com 3
 mooresperformance.blogspot.com 1
-mothersdaycentral.com 1
 moveeatlivewell.com 4
 movierapture.com 3
 mrmind.net 1
@@ -277,7 +263,6 @@ myautoimmunemd.com 32
 mycankersoretreatment.com 3
 mygreenterra.com 3
 myhousedeals.com 3
-myliceadvice.com 1
 nancykricorian.net 8
 naoko3.com 3
 nationalpriorities.org 8
@@ -350,7 +335,6 @@ sandhyamenon.com 8
 sandkasten-spass.de 1
 satomi.social 1
 saulustig.com 3
-savasplace.com 1
 savingchief.com 32
 sbmerge.com 1
 scalpmed.com 32
@@ -363,7 +347,6 @@ shakaran.net 1
 sheilaomalley.com 3
 shop.boudoirofthebeaches.com 4
 simple-life-clark.com 3
-simplelivingeating.com 1
 simplytogether.co 3
 singleboersen-test.at 128
 sites.google.com 124
@@ -375,7 +358,6 @@ southyourmouth.com 4
 spanish.academy 16
 squirrelsofafeather.com 35
 stcroix360.com 3
-stickycomics.com 1
 storyleap.com 2
 strategies-for-managing-change.com 2
 streamingmuseum.org 16
@@ -389,7 +371,6 @@ takipaper.com 1
 talkingwithbees.com 3
 tarifecheck.de 128
 taro.cocomo.jp 3
-teamworkdefinition.com 1
 techkee.com 34
 techmagazine.info 32
 testschmecker.de 130
@@ -414,13 +395,10 @@ thezestquest.com 11
 thisnthatparenting.com 1
 thisworldexists.org 1
 throughfood.online 3
-toomanly.com 1
 trains-and-railroads.com 1
-travelcribreviews.com 1
 travelfreakuk.com 2
 travelguide-south-korea.com 3
 tropical-fish-keeping.com 3
-truewhimsy.com 1
 tssession.com 3
 tsukuroi.tokyo 1
 twentytravel.com 99
@@ -447,7 +425,6 @@ weirdcalifornia.com 3
 wisevu.com 32
 wiveliscombetaxis.co.uk 3
 workfromhomewatchdog.com 34
-worldofmodernmom.com 1
 wp.discount 32
 writingnsw.org.au 16
 x404.co.uk 4

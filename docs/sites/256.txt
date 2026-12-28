@@ -25,7 +25,6 @@ amandacaldwell.com 3
 amandamanfredi.com 2
 ameliasmagazine.com 18
 amerispan.com 32
-amputeemommy.blogspot.com 1
 amywestervelt.com 8
 anacortesnow.com 8
 andreashobi.com 1
@@ -35,7 +34,6 @@ archivrecherche-dresden.de 3
 arisan.work 3
 arkansasfreedmen.com 1
 aromaticwisdominstitute.com 2
-arrosage-techno.com 1
 artdaily.com 32
 artmaterial.com 32
 artsnarrogin.com.au 16
@@ -47,7 +45,6 @@ auto-facile.com 3
 averagetoabs.com 2
 axelgoeswild.com 3
 azoren-blog.de 130
-backyard.hildsoft.com 1
 bad-staffelstein-regional.de 3
 baguio.jp 3
 barbarasbookreviews.blogspot.com 27
@@ -59,7 +56,7 @@ beigephillip.com 1
 berlin-beachvolleyball.de 3
 bestebookfinder.de 131
 bestgpsfordogs.com 2
-bestratedmassagechair.com 67
+bestratedmassagechair.com 66
 big-wing-s.com 3
 bigcuplittlecup.net 96
 blackheneducation.com 3
@@ -108,7 +105,6 @@ christinealemshah.com 3
 ciboutile.it 1
 citi.umich.edu 1
 cleanplates.com 96
-clever-und-erfolgreich.de 1
 cmbm.org 8
 comicnurse.com 8
 confinelive.it 2
@@ -126,7 +122,6 @@ dailyrootsfinder.com 3
 dallarussiaconilcuore.blogspot.com 1
 ddr-rezepte.de 3
 deepsouthmag.com 10
-devga.me 1
 devonashleywrites.blogspot.com 25
 devoradordeletras.blogspot.com 1
 diaet-test.com 131
@@ -138,7 +133,6 @@ dokugakufudousan.com 1
 doriens.com 16
 drinkgoldthread.com 32
 e-nlp.de 2
-e.g-shock.space 1
 echorecovery.blogspot.com 2
 efm.ba 16
 eigoto.jp 2
@@ -170,16 +164,15 @@ free-shrimp-recipes.com 3
 freebfinder.com 32
 friendsofutokyo.org 16
 ftio.com 512
-funthriftymom.com 1
 furufurublog.net 3
 gabers.de 1
 ganabitcoin.gratis 3
 garden-diy.com 3
 gastronomicalibrary.com 3
-geeknewscentral.com 33
+geeknewscentral.com 32
 genarobardy.com 3
 georgesfreche-lassociation.fr 2
-gillsolutions.com 33
+gillsolutions.com 32
 glennquigley.com 16
 globalenergycertification.org 32
 gotouchi-curry.com 1
@@ -190,8 +183,7 @@ halmal-culture.com 1
 handoutnu.dk 3
 happy-idea.com 1
 happyeatshealthy.com 3
-hastyreader.com 1
-healing-crystals-for-you.com 67
+healing-crystals-for-you.com 66
 helpcenter.shoplazza.com 32
 henrysthreads.com 3
 hirosankitchen.com 1
@@ -202,7 +194,6 @@ homelesschroniclesintampa.blogspot.com 16
 homemedia.fr 32
 homemonte.com 1
 honeybeecapital.org 8
-horos.me 1
 hoshinami.net 3
 houseofturquoise.com 355
 houston.txkungfu.com 2
@@ -218,7 +209,6 @@ innovativewealth.com 2
 intelligenttradingtech.blogspot.com 1
 ioscrivo.net 16
 is-firewood-burning.com 1
-jandeecrafts.com 1
 janeville.blogspot.com 1
 joanasworld.com 1
 jordanharper.substack.com 16
@@ -264,7 +254,6 @@ lifeinjeneral.com 96
 lifelogweb.com 3
 linguistics.hk 2
 linux-ru.ru 1
-littlefishblog.com 1
 littlegreen.me 2
 livinglifeinruraliowa.com 3
 lizgarnett.com 16
@@ -287,7 +276,7 @@ mcqbiology.com 2
 meinohama.jp 1
 melissapenfold.com 8
 metricsmule.com 1
-micro.chrisjwilson.me 9
+micro.chrisjwilson.me 8
 middlewareinventory.com 1
 millssmokehouse.com 32
 minamimitsuhiro.info 1
@@ -337,8 +326,8 @@ panamafantastico.com 3
 paradisecircus.com 3
 pauladieli.com 24
 pauljamesog.blogspot.com 4
-paulolyslager.com 35
-peakhomefitness.com 3
+paulolyslager.com 34
+peakhomefitness.com 2
 pen-online.jp 1
 perumira.org 32
 phillyyardyvibes.com 1
@@ -350,7 +339,7 @@ pop.subscriptionboxmom.com 96
 popsparklefizz.com 3
 portugalia.net 128
 protophoto.com 32
-quick-german-recipes.com 33
+quick-german-recipes.com 32
 raisingprayerfulkids.com 3
 rawveganlivingblog.com 3
 realfoodgirlunmodified.com 3
@@ -359,8 +348,7 @@ redmeatblog.com 1
 reelfoto.blogspot.com 1
 renewablesphere.com 3
 resources.printhandbook.com 3
-reviewsbestheadphones.com 35
-rhodadesignstudio.blogspot.com 1
+reviewsbestheadphones.com 34
 riversandfeathers.com 1
 robert.xn--schbel-yxa.net 3
 roboticstomorrow.com 4
@@ -414,7 +402,6 @@ sunhatsandwellieboots.com 1
 sunshineflights.de 128
 superwatches.com 3
 svenisfactory.de 1
-swartzsdeli.com 1
 sweepstakesoffers.com 32
 synesthesia.com.au 3
 t.tszeiri.com 3
@@ -495,6 +482,5 @@ yzf-r1300.com 3
 zercool.blogspot.com 2
 zero-loosediary.com 3
 ziginews.com 32
-zionperuclub.pe 1
 zoc.moo.jp 1
 zonawod.com 2

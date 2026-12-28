@@ -28,7 +28,7 @@ ar.webchronos.net 1
 archegirl.net 1
 archives.liveandinvestoverseas.com 2
 archkids.com 129
-artsupplytestlab.com 97
+artsupplytestlab.com 96
 asliceofsmithlife.com 1
 assesor.es 3
 attaccalite.com 3
@@ -86,7 +86,6 @@ clicksdealz.com 32
 clp.hat.osonae.com 1
 coach-mot.com 3
 cocinamarroqui.blogspot.com 1
-codingideaswithkids.com 1
 coffeedays.net 3
 collegefans.com 1
 comprendre-les-relations-humaines.net 3
@@ -98,7 +97,6 @@ cozycomfycouch.com 64
 criminallawconsulting.com 3
 cript.co.jp 1
 cryofthespirit.com 1
-curatedwants.com 1
 dabbled.org 3
 de.70mai.store 32
 de.targettrend.com 32
@@ -132,7 +130,6 @@ everythingsysadmin.com 19
 excusememissptd.blogspot.com 1
 fadtothebone.blogspot.com 1
 fangirlblog.com 72
-fashionsearchtoday.com 1
 feedyio.com 32
 feelingfictional.com 27
 feraios.blogspot.com 3
@@ -153,14 +150,12 @@ garmoniya-dushi.ru 32
 garrisoninstitute.org 2
 gazzettadelgusto.it 1
 geeklife.ca 99
-gentwenty.com 99
-gfew.com 1
+gentwenty.com 98
 giantsfunclub.com 1
 ginawilkinson.net 8
 girloflondon.nobody.jp 1
 goodmanson.com 2
 grantsforcreators.com 32
-greendaygardens.com 1
 guywindsor.net 3
 haseblo-blog.com 3
 hat.wordpress.org 32
@@ -176,11 +171,10 @@ hifromashley.com 1
 highraystars.com 1
 hikunblog.com 3
 hiroswar.com 8
-hobbyshophq.com 1
 homehelphub.com 3
 homemade-sex-toys.com 64
 househack.net 3
-houseofeilers.com 97
+houseofeilers.com 96
 hypnotic-healing.store 1
 i-net-japan.co.jp 1
 ilcorsaro.info 8
@@ -194,7 +188,6 @@ isabelsguide.com 32
 isolacomputer.com 1
 ivebeenreadinglately.blogspot.com 16
 jakemorley.com 16
-jasonaldeantourhq.com 1
 jasonsautel.com 8
 jeanwich.com 130
 jessekimmelfreeman.com 35
@@ -209,14 +202,12 @@ junebuganddarlin.com 64
 jyonantakuraku.com 1
 kara-online.com 3
 karinakudinova.ru 32
-kathrynleecarpenter.com 1
 kazeiro.com 1
 kazlog.jp 1
 keihi-setsuyaku.com 1
 kenzieraephotography.com 32
-kidsonbikes.co.uk 1
 kimchance.com 16
-kindlysweet.com 3
+kindlysweet.com 2
 kinotsukaikata.site 1
 kintore.tv 3
 knowledge.time2tri.me 1
@@ -243,7 +234,6 @@ littlematrix.com 3
 livinginsingapore.org 2
 loafybread.com 3
 logoblink.com 2
-longdistanced.com 1
 lou16.com 96
 lovecookingdaily.com 3
 lowertoxliving.com 34
@@ -251,9 +241,8 @@ lubren.jp 1
 m2gaming.ca 3
 maggieshipstead.com 8
 magimix.us 32
-makeandtakes.com 103
+makeandtakes.com 102
 mamastillgotit.com 1
-mancavedetails.com 1
 mannendou.com 1
 marchans-choice-music-and-accounting.com 3
 mariposasquevuelan.blogspot.com 16
@@ -284,12 +273,9 @@ myantora.com 3
 mysterysuspence.blogspot.com 58
 n47.com 8
 nailsalonprices.com 3
-nathanagin.com 1
-nations-software.info 1
 natsukindia.com 3
 natural-alternative-therapies.com 66
 neighborhoodofgod.blogspot.com 1
-newfitnessidea.com 1
 newhistorian.com 1
 news.local-group.jp 3
 nextstepsurvival.com 3
@@ -304,10 +290,9 @@ nwy.khiroba.yamagomori.com 1
 officiallabo.com 3
 okaycheckitout.blogspot.com 1
 olafnitz.net 2
-omnis.r0zzin.com 1
 onceagain.com 32
 onscreen-sci.com 1
-ourkitchenreviews.com 3
+ourkitchenreviews.com 2
 outlawpoetry.com 8
 padmaviswanathan.com 8
 paintedfurnitureideas.com 3
@@ -413,7 +398,6 @@ thatbookaddiction.blogspot.com 1
 thedevilwearsparsley.com 3
 thefourmonkeys4.weebly.com 4
 theideaslab.org 16
-theirrigationrepairspecialist.com 1
 theknifecuts.com 3
 thelittleshopofstitches.com 96
 themeditationpodcast.com 32
@@ -426,10 +410,8 @@ thirdstopontheright.com 3
 thrivenomad.com 32
 tichcheap.com 32
 timeslips.org 8
-timesofmaharashtra.com 1
 tlp.hikaku.tabigeinin.com 1
 tobitate-tt.com 3
-tomonisodatsu.com 1
 tracystreasury.blogspot.com 2
 trading-evolution.de 3
 transformationcounselingatl.com 3
@@ -460,7 +442,6 @@ weestreem.com 32
 wenigerstress.de 3
 whatwaterfilter.com 1
 white-stella.com 3
-wildandfreeinc.com 1
 wildlife-film.com 55
 williamsportwebdeveloper.com 3
 wlc.iqyeohan.mitarashidango.com 1
@@ -469,10 +450,8 @@ womensclothing.jdthoughts.com 3
 wyattrehab.com 2
 xaviersuarez.com 3
 yamajieiko.com 3
-yo-mama-is-a-geek.com 1
 yogainsanantonio.com 1
 yogispodcastnetwork.com 32
-yourblast.com 1
 yourweddingtips.com 4
 yucatanmagazine.com 32
 yuru-character.com 3

@@ -11,7 +11,6 @@ advenchatera.com 1
 adventureswithzap.com 8
 albaoriens.it 1
 alexprati.it 1
-allturtles.com 1
 alnpete.co.uk 1
 alter-image.com 1
 amallymama.xyz 3
@@ -20,9 +19,8 @@ anabrazil.com 8
 andersonroe.com 2
 andrewrothbooks.com 8
 andylegal.info 3
-angeleschorale.org 1
 animalslostandfoundinkent.co.uk 1
-anindieadventure.blogspot.com 17
+anindieadventure.blogspot.com 16
 annaangenend.com 1
 annhedreen.com 8
 annieinaustin.blogspot.com 4
@@ -36,7 +34,6 @@ audreygaleauthor.com 8
 autozeitung24.eu 3
 azdivorcelaw.org 3
 babolat-belarus.by 3
-babyviolets.com 1
 badcatdesigns.blogspot.com 1
 baka-ke.com 3
 bdj.douzo.sukimakaze.com 1
@@ -44,7 +41,6 @@ be.myonlinegolfclub.com 1
 beboldandbloom.com 1
 belmontgallery.org 32
 berkeleywellbeing.com 35
-bestpoc.com 1
 bestworkshop.co.uk 3
 bettyskitchen.nl 128
 bibelwelt.mozello.de 2
@@ -64,12 +60,10 @@ blog.littleadi.com 35
 blog.spiritualbookclub.com 3
 blog.umeshunni.com 2
 bnb-directory.com 3
-bookmarksplus.info 1
 booksdirectonline.blogspot.com 29
 bossgirlcreative.com 32
 breakingmuscle.com 32
 brighterdaysinc.com 32
-budgetwithrachel.com 1
 buerodeals.de 128
 canamen.co.jp 1
 canario.club 32
@@ -98,10 +92,8 @@ craftoart.com 3
 crazyforcosmetics.com 1
 creativemini.com 32
 cristinterrill.com 24
-cruisingequipment.com 1
 cubaindividual.de 128
-dallaslawngames.com 97
-dampfreiniger-24.com 1
+dallaslawngames.com 96
 dancepajaritos.com 2
 daniellenadler.com 8
 danrockwellfitness.com 1
@@ -164,12 +156,10 @@ genki-wifi.net 1
 gillmertens.com 16
 giovannironci.it 32
 girlcon.net 3
-globosurfer.com 1
 gozworks.com 1
 grandgennetaygarden.blogspot.com 5
 gratisproduct.nl 128
 great-webdesign.com 1
-greentransportation.info 1
 growingambition.com 1
 growingupdisney.com 3
 gymkata.com 1
@@ -205,7 +195,6 @@ iconografiadahistoria.com.br 1
 imageman-417.com 1
 inspirationalweb.org 2
 ironstefblog.com 3
-italy4.me 1
 iyasakado.com 1
 jakuseki-shop.com 3
 jamiekiffelalcheh.com 8
@@ -342,7 +331,6 @@ orenda-ranch.com 3
 ourbabyai.com 32
 packphase.de 3
 pages.praxiscenterforaesthetics.com 8
-pandemico.com 1
 parscaeli.com 32
 partiturespiano.blogspot.com 1
 partytime.fr 3
@@ -351,7 +339,6 @@ peascode.com 3
 peikoff.com 8
 penlight777.com 1
 pennypinchinmom.com 291
-personalityandpersonalgrowth.biz 1
 peterbrannen.com 8
 pfstock.com 3
 pictureyourstrategy.com 8
@@ -384,13 +371,11 @@ ronnistrendyhome.com 1
 royalchampion.de 1
 rptwjoip5.tyonmage.com 1
 ruthnuss.com 98
-rvweekends.com 1
 saduseless.com 2
 saku-momiji.com 3
 sallyclarkson.com 51
 samuraifinanciero.com 32
 sandraclarke.ca 32
-saraandalexjames.com 1
 savicevicjenio.com 3
 schooldepot.net 1
 schottmueller.tv 1
@@ -400,7 +385,6 @@ searchenginez.com 32
 securityinfo.ch 128
 seekingstamps.com 96
 seenlandtourist.de 3
-selfcaremastery.com 1
 sendraabogado.com 1
 seo-gmbh.com 128
 shelbyspear.com 2
@@ -416,7 +400,7 @@ squatsandrunningstitches.com 1
 star-diary.com 3
 stella-office.com 1
 sterlingwineonline.com 32
-stonefryingpans.com 33
+stonefryingpans.com 32
 str8kim.com 33
 straker-61.blogspot.com 1
 strickenlernen.info 2
@@ -464,8 +448,7 @@ twenty-four-story.com 1
 twiter.es 1
 typotype.eszett-design.com 3
 uminalog.com 1
-uncleakin.com 1
-uninterruptedsleep.com 3
+uninterruptedsleep.com 2
 untappedcities.com 11
 urquhartbay.com 1
 utahfantasyauthors.com 5
@@ -484,7 +467,7 @@ wearesonar.org 3
 webclap.com 1
 webmarketing-school.fr 3
 wethepossibility.com 8
-whereissarahblog.com 35
+whereissarahblog.com 34
 willmays.com 16
 winehistorytours.com 2
 withbabylife.com 1
@@ -496,7 +479,6 @@ yamanotoshi.com 1
 yasuyosan.com 3
 yellowstudiosonline.com 3
 yomusta.com 3
-youngpeopletoday.net 1
 yourcontentempire.com 2
 yoursocialbae.com 32
 yukibowz.net 1

@@ -18,7 +18,6 @@ amatteroftrust.info 4
 amazingandatopic.com 3
 amazingfoodmadeeasy.com 34
 amberleesky.com 34
-anneijun.com 1
 aohyon.blogspot.com 4
 ashleytee.com 1
 askthebellwether.blogspot.com 2
@@ -78,11 +77,9 @@ chineselyrics4u.com 1
 chuhaizhinan.com 32
 cindysuecausey.blogspot.com 1
 clarepovey.com 512
-classictelly.com 1
 cleareyesfullshelves.com 27
 coffeeview360.com 3
 colonial-beach-virginia-attractions.com 37
-comicsnewsboom.com 1
 community-wealth.org 8
 consignmentmommies.com 33
 constructionzip.com 3
@@ -99,10 +96,10 @@ dab.hi-ho.ne.jp 1
 daddysimply.com 35
 dailydiet-blog.com 3
 dancefordaddy.blogspot.com 1
-danieldavidwallace.com 35
+danieldavidwallace.com 34
 darrenstott.com 3
 dealcloset.com 1
-deals4gym.de 129
+deals4gym.de 128
 der-bogenschuetze.de 2
 destinationhorizon.fr 1
 dew-itwebservices.com.au 1
@@ -129,7 +126,6 @@ erichpueschel.de 1
 eslexpat.com 32
 esportistes.cat 1
 etresoi.fr 4
-evilbloggerlady.blogspot.com 1
 excitebike.info 1
 expatcairo.com 2
 faire-une-terrasse-en-bois.com 3
@@ -174,7 +170,6 @@ gutemeditation.info 2
 gwendolynvansant.com 8
 habitsnice.com 3
 havingababyinchina.com 2
-hbradosti.com 1
 he.sleepradio.co.nz 32
 help3d.it 65
 herautoexpert.com 3
@@ -213,7 +208,7 @@ jodipicoult.com 8
 jonathanmooney.com 8
 journaldulapin.com 2
 juicybomb.com 35
-justbeslower.life 3
+justbeslower.life 2
 kanashisa.blue 1
 karadagimon.com 1
 kattpowers.com 3
@@ -228,7 +223,6 @@ kosodate-ie-dukuri.com 1
 kraft-pflanzen.info 1
 kraftderduefte.de 3
 kraftingkreations.blogspot.com 32
-kultur-wissenschaft.de 1
 kuma-niche.com 1
 kurzschluss-blog.de 3
 lafenicebook.com 1
@@ -247,7 +241,6 @@ lifedesign.pro 1
 lingalot.com 3
 lisatschauner.com 8
 lizzie-harris-rty6.squarespace.com 16
-logitech-lautsprecher.de 1
 loribarnett.blogspot.com 32
 losangelesdominatrix.com 32
 lothianlife.co.uk 3
@@ -275,7 +268,6 @@ mbainsight.com 32
 mediaexperience.com 32
 meetingtheauthors.com 16
 memoryactivity.com 128
-michal-kubowicz.myapple.pl 1
 michiganstays.com 3
 mineforlife.blogspot.com 1
 mini-and-me.com 3
@@ -302,7 +294,6 @@ nemores-nubium.com 3
 neojaponisme.com 2
 nimico.org 3
 no4channel.xyz 3
-nomadiclives.com 1
 nomadmovement.xyz 3
 nomss.com 97
 nonde-tabete.com 3
@@ -312,7 +303,6 @@ northerncrossingsmercy.org 2
 northwardho.blogspot.com 8
 noshameinsex.com 3
 nova-rahman.blogspot.com 1
-nyfashion.org 1
 obenvedigerleri.com 16
 odacmt.com 2
 oev.at 1
@@ -320,7 +310,6 @@ old.yokusul.co.jp 1
 olybop.fr 130
 onguardgenerators.com 96
 operationnimrod.com 2
-oscarsalguero.com 1
 osracing.net 3
 pacificmentalhealth.com 32
 packngogirls.com 8
@@ -351,7 +340,6 @@ popartsplace.net 3
 popcornfabrik.de 2
 pourspecialevents.com 1
 preggokitchen.com 96
-premierweddingspeeches.com 1
 pressthink.org 16
 primozbozic.com 32
 pritikiti.pl 2
@@ -367,7 +355,6 @@ readbefearless.com 8
 realcoolsavings.com 35
 resumail.de 1
 reupmen.com 2
-revitalsalomon.com 1
 ripefruit.com 34
 roadsumo.com 32
 robynpineault.com 3
@@ -388,7 +375,7 @@ sexrulesbook.com 8
 shanesheartsofhope.com 4
 sharondelaney.tv 32
 shinshu.net 2
-shootlighter.com 3
+shootlighter.com 2
 singing-tips-with-barbara-lewis.com 2
 sirihustvedt.net 8
 sites.prh.com 16
@@ -417,7 +404,6 @@ successguardian.com 33
 suinikki.blog.jp 3
 summerspaseries.com 32
 systemcontroltech.net 1
-t10ranker.com 1
 talbotone.net 1
 tazze-spaiate.blogspot.com 1
 tbs.co.jp 1
@@ -465,7 +451,7 @@ vamokun-life.com 3
 venustas.ca 32
 verity-pcos.org.uk 1
 vices-caches.com 2
-vidprohero.com 3
+vidprohero.com 2
 virginiaroberts.com 3
 vis-a-vis.co.jp 2
 wat22.com 3
@@ -476,7 +462,6 @@ weekendfoodproject.com 1
 wellself.com 97
 whatsgoodattraderjoes.com 256
 whitelightherapy.co.za 1
-wineracks.org 1
 wisdomcareproject.org 8
 wumpscut.com 32
 xn--espaasabor-w9a.es 128

@@ -1,8 +1,5 @@
 100smoothjazz.com 2
 100songwriters.com 2
-2cryptocalc.ru 1
-542317.us16.myftpupload.com 1
-803biz.com 1
 acookablefeast.com 2
 adamwmorgan.com 8
 adashofdolly.com 32
@@ -17,7 +14,7 @@ almosttheweekend.com 2
 altinify.com 3
 altwindpower.com 3
 am-coll-nutr.org 1
-amazing-wild-animals.com 33
+amazing-wild-animals.com 32
 androidphoria.com 64
 anime-number.com 2
 annessieconnessi.net 3
@@ -29,7 +26,7 @@ asseenontvmeaningfulbeauty.com 2
 astraeasweb.net 3
 astrologyjp.blogspot.com 1
 atopserenityhill.com 38
-atstory.net 3
+atstory.net 2
 attribuly.com 32
 atuk.dog 1
 aubreywithgrace.com 1
@@ -60,7 +57,6 @@ blog.twinsprings.com 2
 blog.twshop.asia 1
 bloggingunplugged.com 64
 book-is-my-love.blogspot.com 16
-bookwormr.com 1
 boomertechtalk.com 2
 bpcustomdev.com 32
 brianchappell.co.uk 1
@@ -69,7 +65,6 @@ brooklyncraftpizza.com 34
 brophy.net 2
 bspcn.com 259
 buymytimeback.com 3
-calcoastalcounseling.com 1
 camillaverdacchi.it 1
 campoquantico.it 2
 campus.japanwonderguide.com 3
@@ -83,7 +78,6 @@ chittorattsu.com 1
 choir.wjg.jp 1
 christinenykoluk.com 8
 christmas.simonegansmith.com 32
-ciber-tips.com 1
 clairepettibone.com 64
 clippapers.jp 3
 clnx.jp 1
@@ -96,7 +90,6 @@ construccion.quieroalgo.com 1
 contest2020.unleash.or.jp 1
 contracostawatch.com 1
 contrapositive.blogspot.com 1
-cookingonthefrontburners.com 1
 coolqueue.com 3
 corestudio.jp 1
 costumesoutlet.com 32
@@ -134,7 +127,6 @@ easyathomehealth.com 32
 educacionfinancieraeinversion.es 1
 effizientes-zuhause.de 3
 elcineessueno.blogspot.com 1
-elearningdesk.com 1
 ellenmayerbooks.com 8
 elsumillerdigital.com 1
 emergentkiwi.org.nz 19
@@ -190,7 +182,6 @@ gyousei-souzoku.com 1
 handmadebydeb.blogspot.com 4
 happinessharmonyhub.com 32
 hausplaner.expert 1
-healthyeditor.com 1
 heatherharpham.com 8
 heisgardin.no 128
 herbomass.com 1
@@ -214,7 +205,6 @@ invitation-anniversaire.fr 2
 iphonereader.seesaa.net 1
 itschriskeith.com 32
 jacobbogle.com 1
-jenn.org 1
 jennieslade.com 32
 jggweb.com 2
 jimanime.xyz 3
@@ -230,7 +220,6 @@ karutaclub.com 1
 katiemccabeauthor.com 8
 kazunosuke.com 5
 keizemi.com 1
-kencrossland.co.uk 1
 kennypowersfanclub.com 32
 kevinallocca.com 8
 khatarnaklootoffers.com 3
@@ -252,10 +241,8 @@ leaveitontheporch.com 64
 leemunroe.com 4
 lennesimoblogdicucina.com 3
 lessonsfromthecreek.com 1
-libraryireland.com 1
 lifeacrossthetable.com 3
 lifeaftercollege.org 6
-lifefamilyjoy.com 1
 lilinhaangel.com 1
 limitlessnurses.com 1
 lingshappyplace.blogspot.com 96
@@ -268,7 +255,6 @@ loscuadernosdejulia.com 23
 losextras.es 2
 loudandproud.me 3
 lovelossandwhatweate.com 8
-lovinghealthyme.net 1
 macprimeur.nl 128
 makaphoto.net 1
 mamishirotani.jp 3
@@ -294,7 +280,6 @@ monkeymojo.com 512
 mormonsocialscience.org 2
 mshinnet.com 3
 multifunktionswerkzeug-test.eu 1
-my-travelmonkey.com 1
 mybeaglebuddy.com 1
 mycdaclass-unit3.com 3
 mychristianbookcoach.com 3
@@ -312,7 +297,7 @@ nonben.way-nifty.com 1
 nonewsmagazine.com 1
 north-york-moors.com 2
 northcalfrenchies.com 32
-notimeforstyle.com 99
+notimeforstyle.com 98
 nychristmasgifts.com 1
 ocosabat.com 3
 officiallyshamsa.co.uk 2
@@ -339,7 +324,7 @@ pfuschprofis.de 3
 photo-studio9.com 3
 photoflytravel.org 32
 photographyworkshopsabroad.com 32
-pickledplum.com 99
+pickledplum.com 98
 pinvi.net 3
 playmatshop.com 3
 plume-etoile.com 1
@@ -366,7 +351,6 @@ regalosynavidad.es 2
 republicancentral.weebly.com 1
 rhettg.com 2
 rhodiola.diegogallardo.com 1
-ricecookerjunkie.com 1
 richardbarone.com 8
 rogerruckstuhl.ch 32
 runningwithinfertility.com 96
@@ -383,7 +367,6 @@ send2go.net 2
 seo.bookstudio.com 1
 shahanmufti.com 8
 sharongarloughbrown.com 8
-shoebrands.org 1
 shopysmdesigns.com 3
 shoroublog.com 1
 sim-jozu.net 32
@@ -395,7 +378,6 @@ spanien-reiseinfos.de 3
 spaologynj.com 64
 spicamagica.com 1
 steamworksbooks.com 8
-stickmanx.com 1
 stormstory.com 32
 storysmith.net 3
 streambang.com 1
@@ -419,15 +401,12 @@ textundblog.de 2
 thaiiju.com 1
 thasneen.com 67
 thebookshelf.biz 3
-thecastleconcierge.com 1
-thedarlingacademy.com 1
 theharunafamily.com 1
 thenerdybasement.com 40
 thepointnews.net 32
 thereisgrace.com 2
 thesimplelifecompany.com 98
 thestrategybridge.org 16
-thetrendingreport.com 1
 thewildschooler.com 3
 thewomeninbusinessradioshow.com 71
 timojappinen.com 2
@@ -451,11 +430,9 @@ unanuovameta.it 33
 vinkus.com 16
 vivant.com 32
 voiceathome.com 3
-vrfitnessinsider.com 1
 waisu.asdj.org 7
 waltershausen-regional.de 3
 wangfolyo.blogspot.com 16
-wdea.am 1
 weareseaborn.blogspot.com 1
 web-children.com 1
 webinthelife.com 3
@@ -466,9 +443,7 @@ welcometohellworld.com 8
 westerberg-fineart.com 1
 wfd.oisiis.goraikou.com 1
 windparkwaldhausen.de 2
-windpowersports.com 1
 wirelesshack.org 3
-wokandskillet.com 1
 worldclassweddingvenues.com 32
 wowitsveggie.com 3
 writtenbycharlotte.com 1
@@ -476,7 +451,6 @@ xn--regolaritetrasparenzanellascuolarts-92c.com 1
 yesandyes.org 34
 yippodcast.com 2
 ykq.hp77.yaekumo.com 1
-yoga-teacher-training.blogspot.com 1
 yonehara.club 1
 yourvoiceisyoursuperpower.com 8
 yua-evo.com 1

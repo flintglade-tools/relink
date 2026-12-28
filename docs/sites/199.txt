@@ -3,7 +3,7 @@
 100jfolk.com 2
 1goten.jp 1
 24framez.blogspot.com 1
-2kidsandtiredcooks.blogspot.com 3
+2kidsandtiredcooks.blogspot.com 2
 35gtr.ichirock.com 3
 3glol.net 1
 51southmedia.gr 32
@@ -17,7 +17,7 @@ agriculturebio.com 1
 airbnb-japan.xyz 1
 akakisax.com 1
 alarrecordingstudio.com 3
-aleahshilling.com 65
+aleahshilling.com 64
 alisakwitney.com 8
 allfingersandthumbs.blogspot.com 16
 allscrapbookingideas.com 32
@@ -28,7 +28,6 @@ andrewfullercenter.org 16
 angloswedishsociety.org.uk 16
 anurseandabook.com 16
 apostel-paulus.com 1
-appliancerepairmiami.com 1
 apprendre-guitare.vivre-aujourdhui.fr 3
 artful-journey.com 3
 asarichanseikatsu.com 3
@@ -47,14 +46,13 @@ believeandcreate.com 35
 bennionkearny.com 16
 bestcyclist.com 3
 bigfootdiscoveryproject.blogspot.com 2
-biggergarden.com 1
 bkhamburg.de 3
 blog.defcon.it 1
 blog.nettementchic.com 128
 blog2.taifuh.com 1
 blogaboutbeer.com 2
 blogsbyheather.com 33
-blsciences.com 3
+blsciences.com 2
 bohoseo.com 32
 bonjourkatrina.com 3
 bookish-ramblings.weebly.com 8
@@ -65,7 +63,6 @@ boutique.rapidopresco.com 1
 brennr.de 2
 brickdistorted.com 2
 bridgetbrennan.com 8
-bryanclaesch.com 1
 bryanfoxjr.com 3
 bsinthekitchen.com 3
 buggiesunlimited.com 32
@@ -92,18 +89,15 @@ christinenorvell.com 8
 christoph-steinlechner.de 32
 chroniclesofabookaholicblog.blogspot.com 514
 ciaraoneal.weebly.com 9
-climbskirepeat.com 1
 clintgrider.com 8
 cocoawind.blogspot.com 1
 codeandcoconut.com 32
-collegesofdistinction.com 1
 comfortzoneshakeup.com 3
 comohemoscambiado.eu 1
 conjuntodaobra.blogspot.com 16
 connectcollaborative.net 16
 couponqueensthrone.blogspot.com 16
 couponsforyourfamily.com 35
-craigerson.com 1
 crajun.com 34
 creatingreallyawesomefunthings.com 34
 cubing.us 32
@@ -153,9 +147,8 @@ everydayhomemaking.com 5
 everythinglabradors.com 32
 evous.fr 128
 exponentialview.co 512
-extremechristmassavings.com 3
+extremechristmassavings.com 2
 f22.jp 1
-faither.com 1
 faithsoundsunl.com 3
 faq.nyc 8
 fashion-express.hatenablog.jp 2
@@ -163,7 +156,7 @@ fatherly.com 32
 fee.org.es 12
 femcatholic.com 1
 femme-entrepreneur.fr 1
-fifplay.com 3
+fifplay.com 2
 fighttofire.com 1
 firstl00k.com 1
 fish2fishdating.blogspot.com 35
@@ -174,7 +167,6 @@ fp-gamba.com 1
 frankmiddendorp.nl 1
 frenchfamilymontessori.com 3
 from-colombiawithlove.blogspot.com 32
-ftp.nigeriannewsleader.com 1
 funazushinokabe.com 1
 future-foods-lab.com 1
 futurekingandqueen.com 32
@@ -228,7 +220,6 @@ jlfromwithin.com 32
 jontic.com 3
 journalofbusinessnews.com 8
 jugarmania.com 128
-juveriente.com 1
 kaleidoscopeevents.co 32
 kame-zimusyo.net 2
 karak.jp 3
@@ -336,7 +327,6 @@ patricia-smith.com 8
 patsyterrell.com 3
 pdxlocal.net 3
 peggyheinkelwolfe.com 8
-pepuphome.com 1
 personalecon101.com 3
 petwellbeing.eu 32
 pferd-als-lehrer.at 3
@@ -398,7 +388,6 @@ somotiffated.com 2
 son59.me 1
 southbaysolutions.net 3
 spartanmedia.com 32
-specser.com 1
 speedace.info 1
 spellbindersbooks.com 8
 stachowitz-medien.de 2
@@ -411,10 +400,10 @@ stuartcoaching.com 33
 sugarbysarahla.com 1
 sugarpixels.com 32
 survivalguardian.com 3
-swatchcolor.com 33
+swatchcolor.com 32
 swing.gipies.net 1
 syarebu.com 3
-tamatsubakikai.com 3
+tamatsubakikai.com 2
 tarjoushaku.fi 32
 taxi.tokyo.jp 3
 taylormilliman.me 2
@@ -437,7 +426,6 @@ thestokefam.com 96
 thestylesisters.net 1
 thetransformationleadershub.com 16
 timidrider.com 3
-tinyhemphouses.com 1
 tomsterner.com 8
 tottoriloop.miya.be 3
 towin-sf.com 1

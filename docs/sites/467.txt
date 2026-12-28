@@ -1,6 +1,5 @@
 100motown.com 2
 13cm.jp 3
-25sleeps.com 1
 2san-gochisocho.net 1
 30cm.xyz 2
 3pun-papa.com 3
@@ -34,7 +33,7 @@ archive.jamesonfink.com 8
 arnaitz.com 2
 artbeadscenestudio.com 2
 artisancarat.com 32
-artisynq.com 3
+artisynq.com 2
 asahiyanoujou.jp 1
 ashitaomo.hatenablog.jp 1
 asnotedin.com 3
@@ -71,7 +70,6 @@ britishrailwaystories.com 1
 budget101.com 5
 bushwickwashnyc.com 3
 caligirlcooking.com 33
-campingcanopyguide.com 1
 car-camera.info 2
 casualclaire.com 34
 cat-and-teacher.com 3
@@ -88,10 +86,8 @@ clearcreekwellness.co 1
 coach-lew.com 32
 cocoadays-info.blogspot.com 1
 cocolabo.me 3
-coffeealways.com 1
 cogiendoforma.blogspot.com 1
 colevi.jp 1
-cornel1801.com 1
 cosmetic-web.jp 3
 cosplay-fan.de 32
 craftycookingmama.com 33
@@ -139,16 +135,13 @@ facts.healthtipsblog.net 3
 fastfind24.it.gg 32
 fatfully.com 32
 felix-kroll.de 1
-fencingtownsville.com.au 1
 fenomenologia.net 2
 finanzfreiheit.eu 1
 firefliesandmudpies.com 33
 firstmatterpress.org 8
-fishforreel.blogspot.com 1
 fitandsoulfood.de 2
 flickscene.com 1
 flowerdesignguide.com 32
-flyerdesign-webdesign.de 1
 fooddeliveryguru.com 32
 foodfashionhome.com 2
 footlogarchives.blogspot.com 1
@@ -160,7 +153,6 @@ ft.floatinghomes.org 8
 fumfum100.com 3
 funny-ai.com 1
 futurecurrent.io 36
-fuzzbucketbooks.com 1
 garynunn.co.uk 1
 gearupnature.com 64
 gekopit.work 1
@@ -191,12 +183,11 @@ hypnosishealthinfo.com 3
 i-s-umi.com 1
 iandexterpalmer.com 1
 iepromocodes.com 128
-ihsaanhomeacademy.blogspot.com 1
 ikukinlife.com 2
 ileet.net 35
 imfwp.law.stanford.edu 8
 impact20twenty.com 1
-insidekino.de 3
+insidekino.de 2
 internet4classrooms.com 6
 iryoukiki.me 1
 it-bienen.de 32
@@ -212,7 +203,6 @@ jjvirgin.com 32
 jmath.co.jp 3
 joventhailand.com 32
 jp.aqua-rinssweetroom.info 1
-jtsc1marketing.com 1
 julenebair.com 8
 justforests.org 1
 kakkotoji.com 1
@@ -253,7 +243,6 @@ meridianoutpost.com 1
 merryjade.com 32
 meuble-lit.fr 1
 mgedpress.org 512
-mijlocitoripentruisrael.ro 1
 mikehadlow.blogspot.com 3
 mikkun1122.com 1
 milife-business.net 3
@@ -262,7 +251,6 @@ mirage20.com 3
 misaqa.magicalcubism.com 1
 mitao-blog.com 1
 mlvoc.com 1
-mobilefun.pk 1
 modelinghappy.com 3
 modernbramaking.com 4
 mollainfotech.com 32
@@ -338,7 +326,7 @@ sarahfry.info 3
 sarasmithinteriors.com 32
 scolexportal.info 1
 scripturelady.com 3
-seathaven.com 65
+seathaven.com 64
 seelenguru.de 2
 seisanseiup.com 3
 seizethepage.ca 16
@@ -357,7 +345,6 @@ stackoftuts.com 3
 staging.yadayadamarketing.com 2
 stonehavenguide.net 1
 style-architectsweddings.com 128
-sucreetcoton.eu 1
 suncoastbookreview.com 1
 superbrothershq.com 8
 supercub-c125.com 1
@@ -385,11 +372,10 @@ thechozoproject.com 1
 thefrugalpreneur.com 3
 thegameweb.com 3
 thelusipath.com 32
-themanylittlejoys.com 3
+themanylittlejoys.com 2
 thenextbestbookblog.blogspot.com 24
 thepowerofintentionalliving.com 3
 thetrackahead.com 64
-thetrendingmom.com 1
 theunexplainedmysteries.com 2
 thevenustransit.com 1
 theworkonlineslayer.com 32
@@ -432,7 +418,7 @@ wrcj.jp 1
 wurgb.com 3
 xn--8ey7wp5mr2e0qm.com 2
 xn--t8j4aa4n902stvog90e2km.shop 1
-xnsports.com 33
+xnsports.com 32
 xoyu-nxo.work 3
 yeahwrite.me 34
 yeahyeahgirl.fr 128

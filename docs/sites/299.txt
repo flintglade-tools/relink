@@ -24,13 +24,11 @@ astrologieritter.de 3
 atsukunareyo.com 1
 attache-ta-tuque.com 3
 audio-no-susume.com 3
-babyfan.de 1
-bacheloronabudget.com 1
 badgatostudios.com 1
 ballspielverein.com 1
 barryharrispoems.com 1
 batteredsuitcasepress.blogspot.com 5
-beachbumadventure.com 3
+beachbumadventure.com 2
 beatinsights.com 32
 beforebuying.com.au 2
 bestguideusa.com 8
@@ -49,7 +47,6 @@ boostthebrainbook.com 24
 boro-photo.com 3
 borrible.de 1
 bossfunnel.com 32
-brianmay.com 1
 brookehagel.com 4
 brooklynbased.net 8
 brozzas.de 7
@@ -79,7 +76,7 @@ continuingschool.org 32
 cookab.net 32
 cooldad.jp 3
 covenberlin.com 16
-creatoropshub.com 33
+creatoropshub.com 32
 crisalideagency.com 32
 crudem.org 4
 cus.ryohn.zouri.jp 1
@@ -90,7 +87,7 @@ daniellejhanson.com 8
 darkfirepress.com 8
 daytonparentmagazine.com 2
 de.modernagriculturefarm.com 1
-dealectica.com 3
+dealectica.com 2
 dealorcodes.com 32
 dehnungsstreifen-info.de 1
 dere-ken.com 3
@@ -231,7 +228,6 @@ librate.ovh 3
 life-stage.biz 3
 logosbiblestudy.com 1
 lonefeatherfarm.com 1
-losangelesfertilityclinic.com 1
 lovelyhua.com 1
 lovelynbettison.com 3
 luftreiniger-raumluft.de 2
@@ -262,11 +258,9 @@ mokky.net 3
 momayazon.com 32
 momsoffaith.com 32
 mono-logues.com 1
-monozukuri.sqcd-aid.com 1
-monsterspost.com 35
+monsterspost.com 34
 morganbrownhome.com 64
 mountain-dc.com 3
-mrellis.co.uk 1
 ms-hey.de 3
 mueckenguru.de 1
 muntokpeacemuseum.org 16
@@ -291,7 +285,6 @@ nursecs.com 3
 nusantaracollection.com 64
 nvo.ctum.hujibakama.com 1
 odiousfunk.com 2
-oekraienseclub.librarika.com 1
 ohelterskelter.com 1
 ohmyvera.com 3
 oldno07.com 3
@@ -300,7 +293,6 @@ onlineprayerjournal.com 3
 otaku-english.com 3
 ourfermentedfuture.com 2
 ourfullnest.blogspot.com 1
-ourpaleolife.com 1
 ourprimeyears.blogspot.com 3
 oxfordonlineenglish.com 16
 oysteryachting.com 1
@@ -315,14 +307,12 @@ phucskywalker.com 8
 pimentoteca.com.br 1
 planforawesome.com 99
 plum.cream.org 2
-powderheadz.com 1
 prettyinposes.com 3
 princesaviajera.com 3
 projectspark.org 2
 prolegis.com.br 4
 promohomo.tv 1
 psymag.de 1
-publicatulibrogratis.com 1
 puregym.vip 1
 pureserenityhealthspa.com 32
 racebyrace.com 1
@@ -336,12 +326,11 @@ reiwa-worknews.com 3
 reluctantcannibals.com 16
 remcoitaly.com 128
 republictactical.com 1
-reviewedbyphil.com 1
 richlindgren.com 2
 rinare.com 3
 roadsanddestinations.com 3
 robinlund.no 2
-roboticgizmos.com 97
+roboticgizmos.com 96
 rockyhedgefarm.com 32
 rowena-kinread.com 16
 royaldiamondlabradoodles.com 3
@@ -394,7 +383,6 @@ thankfultea.com 1
 thecannaschool.ca 96
 thedsgnblog.com 96
 thefelderreport.com 3
-theinclusionpost.com 1
 thelazyveganbaker.com 3
 themook.net 7
 thevirtualword.org 2
@@ -423,7 +411,6 @@ vintage-speaker-review.com 7
 vuelosbaratos.es 128
 waltersoellner.com 8
 wankura.com 1
-warfare.x10host.com 1
 wastelesshero.com 3
 wechsel-werk.de 128
 wegotit.at 1
@@ -439,5 +426,5 @@ yama-taku.science 3
 youcouldmakethat.blogspot.com 256
 youdidwhatwithyourweiner.com 99
 youkai-watch2.game-cmr.com 1
-yourdogadvisor.com 3
+yourdogadvisor.com 2
 zum-nachreisen.de 3

@@ -18,7 +18,7 @@ annvoskamp.com 27
 apnealogy.com 3
 aqu.hikaku.tabigeinin.com 1
 aquascaping-berlin.de 2
-ar15tactical.com 97
+ar15tactical.com 96
 arandomphysicist.com 3
 archi-server.info 1
 arieslife.net 1
@@ -36,12 +36,11 @@ bandwerkz.com 1
 bass-fishing-info-guide.com 1
 basteldichgluecklich.com 3
 batsleeves.com 3
-batterynewsnetwork.com 1
 bauingenieurseite.de 1
 baulaser-test.com 2
 bayernreise.eu 128
 beabyrne.com 32
-beachandfishing.com 97
+beachandfishing.com 96
 behavioralcents.com 3
 beingberrak.com 4
 bellheim.online 3
@@ -77,7 +76,6 @@ camachowatcho.com 3
 caninebible.com 98
 carlosgruezoficial.com 99
 carnegieendowment.org 12
-carscabs.com 1
 cecile.bezen.org 1
 cedarrosecounseling.org 32
 cellomuseum.org 35
@@ -85,7 +83,6 @@ cestquoicevoyage.com 1
 chadtownsend.com 2
 channelhigherself.com 5
 chanpon.org 2
-chefandphotographer.blogspot.com 1
 chemiestudent.de 7
 chicora-books.com 3
 churchplanting.com 3
@@ -109,7 +106,6 @@ de.a7la-home.com 1
 dealsinfashion.com 128
 deborahdonndelinger.com 1
 decorcharm.com 2
-delicia.fr 1
 depauli.work 16
 devenir-figurant.com 1
 die-campingplatztester.at 3
@@ -164,7 +160,7 @@ genetsimone.com 8
 gerermonargent.com 130
 gilagreenwrites.com 8
 goodmath.org 2
-growinginthegarden.com 97
+growinginthegarden.com 96
 grownupdish.com 96
 gyoniku-news.com 3
 hairmax.com.au 32
@@ -174,18 +170,15 @@ haustiermagazin.com 128
 heavymetal-archiv.de 1
 heiditking.com 8
 hi-tie.com 32
-hiddlestoners.com 1
 hippiechickmemoir.com 8
 hirameppari.com 1
 historiamag.com 512
-historiclandscapes.org 1
 hitler-putsch.de 3
 horizonsfamille.com 3
 hotdatingguide.com 3
 huukablog.com 1
 ibeatitfirst.com 3
 imedica.biz 1
-inflatablepaddler.com 1
 inspinration.blogspot.com 128
 instit.info 1
 inuinublog.com 1
@@ -282,7 +275,6 @@ muenchen-bilder.blogspot.com 131
 mura-shin.com 3
 musicbyplv.com 3
 muslimmummies.com 3
-mybeachradio.com 1
 myblockchainexperts.org 99
 mybookandmycoffee.com 17
 myediblehabitat.com 32
@@ -299,18 +291,15 @@ nekoninaritai.net 3
 nerdbeach.com 3
 nestedworld.org 4
 netnoka.net 3
-neuroskillz.com 1
 newalexandria.org 2
 newayscenter.com 2
 newblog.cambridgescp.com 16
 newversenews.blogspot.com 7
 nextbookafter.com 8
 nicatourism.com 9
-nicemarkmc.com 1
-niceviewpoint.com 3
+niceviewpoint.com 2
 nicolevalentinebooks.com 8
 nikomarublog.com 1
-nl.ernieball.com 1
 nogarlicnoonions.com 2
 noripon.blog 34
 nwagility.com 32
@@ -334,7 +323,6 @@ phonetransact.com 2
 photowildmagazine.com 32
 phytophactor.fieldofscience.com 4
 pjmanning.dev 32
-play.maro-cyanin.site 1
 popdepresija.com 16
 portsidecuisine.com 3
 portsunlight1938.blogspot.com 16
@@ -358,7 +346,6 @@ riteenbookaward.org 16
 rntravelweb.com 35
 robertgaskins.com 24
 rodneygrocock.co.uk 512
-rollator-kaufen22.de 1
 romeobleu.com 1
 rootedinroutine.com 32
 route-okp.com 3
@@ -376,7 +363,6 @@ sapphirevalleyresort.com 2
 sayonara-japanglish.com 3
 scalahosting.com 32
 schkoelen-regional.de 2
-sciwc.librarika.com 1
 scootsafely.com 3
 seahawksdraftblog.com 32
 seekingslow.org 16
@@ -401,7 +387,6 @@ sparkpublications.com 8
 speakingaboutpresenting.com 2
 spicybeard.com 1
 spizzichino.com 1
-stalbansparish.librarika.com 1
 stampersworkshop.com 32
 stephaniesbookreviews.weebly.com 539
 stitchwhisperdesigns.com 2
@@ -424,7 +409,6 @@ teckbe.com 32
 tecnocino.it 2
 the-vegan-travelers.com 128
 thebestva.net 3
-thebrilliantkitchen.com 1
 thecoffeemom.net 99
 thehaunteddrive-in.blogspot.com 2
 thehealthyhomeeconomist.com 3
@@ -464,12 +448,10 @@ viagempelomundo.com 128
 viaggiando-mangiando.blogspot.com 16
 victoriasvoice44.blogspot.com 8
 visitcornwall.tv 1
-voiravantdacheter.com 1
 voiturebonoccasion.com 3
 wanderingchopsticks.blogspot.com 4
 wasulog.com 1
 watashinomanabi.com 1
-wearvs.com 1
 webflow.com 40
 webwalker.aim50.com 2
 wendydejong.com 32
@@ -482,7 +464,6 @@ wildundbunt.de 3
 wildwesttrail.co 3
 windsweptpoodle.com 1
 wissenswertes.at 4
-wnix.com 1
 wonderinhisworld.com 3
 wondermomwannabe.com 99
 woodygg.com 3

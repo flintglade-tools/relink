@@ -29,7 +29,7 @@ app-minden.de 1
 apprendre-a-jouer-de-la-basse-electrique.info 3
 aqueductpress.blogspot.com 8
 archives.midweek.com 3
-aromatherapyandmassage.com 97
+aromatherapyandmassage.com 96
 artimarzialibambini.it 1
 asktooltalk.com 3
 assessmentpsychology.com 3
@@ -58,7 +58,6 @@ blog.dailylogochallenge.com 3
 blog.hansoh.com 2
 blog.pulipuli.info 16
 blog.seancraig.com 2
-bobscentral.com 1
 bonnieanderson.com 8
 book.tatsuru.com 3
 bookishrealmreviews.blogspot.com 16
@@ -102,7 +101,6 @@ crafter.com 32
 crazyloucreations.blogspot.com 3
 creativejuicefreshsqueezed.blogspot.com 96
 cybercrip.com 1
-dailyanalog.com 1
 dailyprayer.us 3
 danielaleman.com 8
 debihollandgardening.com 16
@@ -156,7 +154,6 @@ freeenergytruth.blogspot.com 3
 freelancewritingstack.com 32
 frothyreads.com 3
 furniture-blog.de 3
-gaiaguy.com 1
 gak.it 1
 gamerguides.com 1
 girlsnightpodcast.com 32
@@ -208,7 +205,7 @@ joannazeiger.com 8
 joiwade.com 65
 jolenesrecipejournal.com 1
 joshuarivkin.com 8
-joyfullytreasured.com 97
+joyfullytreasured.com 96
 juliantrubin.com 3
 juutakudesign.com 3
 k4all.org 8
@@ -256,7 +253,7 @@ luvsavingmoney.com 99
 lynncahoon.com 8
 machrihanish.net 6
 mandyprojects.com 16
-marcadocomletras.com 17
+marcadocomletras.com 16
 marczewski.me.uk 1
 marysbusykitchen.com 3
 masomenos.se 2
@@ -275,12 +272,10 @@ mikaelacooks.com 1
 mildlypleased.com 8
 minako-channel.com 3
 mirai-media.net 1
-mischpult-tests.de 1
 miwachiri.com 1
 miyakousagi.com 1
 montessorieducation.co.il 3
 montseherrera.com 1
-moon999.club 1
 morningsonmacedonia.com 99
 mrsthompsonstreasures.com 3
 mugimugikomugi.tea-nifty.com 3
@@ -332,7 +327,7 @@ petrahoggarth.co.nz 16
 philipp-kemper.de 3
 piedrasdebuddha.com 1
 piemonteexpo.it 3
-planttestkitchen.com 3
+planttestkitchen.com 2
 poker.beep.ch 3
 postaffiliatepro.fr 32
 poweredbysteam.com 2
@@ -349,7 +344,6 @@ reallifeoflulu.com 64
 renaissancerachel.com 33
 robynsfrenchnest.com 32
 romankmenta.com 3
-romsmania.games 1
 rootblog.pl 64
 runeunderwater.blogspot.com 3
 sakaimisa.com 3
@@ -369,10 +363,9 @@ shiohirachihiro.com 3
 shoppingpartys.net 1
 simplesoutherncharm.com 1
 simplifyandenjoy.com 35
-simplyjillicious.com 33
+simplyjillicious.com 32
 singleboersen-finder.de 128
 sinri-psycho-blog.com 1
-smartlocksguide.com 1
 smartlypet.com 3
 snafu.twoday.net 1
 solangegarcesaguilar.com 1
@@ -430,7 +423,6 @@ trainingforuniversities.com 2
 traveltomorrow.com 16
 traviewler.com 32
 treasurednest.com 27
-trendhomedecor.net 1
 troyrunderwood.com 8
 tsuna8.com 3
 tulipemedia.com 32
@@ -465,7 +457,6 @@ world-national-flags.com 3
 world-tt.com 2
 wp.ykishi.jp 1
 wunschkinder.de 7
-www-origin.bikehugger.com 1
 xn--berleben-als-bersetzer-rlcn.de 3
 xn--u6jtnicx081a.xyz 1
 xoloxx.org 32

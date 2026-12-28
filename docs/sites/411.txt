@@ -14,7 +14,6 @@ abnewswire.com 80
 accountingbyedrina.com 35
 acreads.blogspot.com 17
 action-plenitude.com 3
-admanila.com 1
 adriennebashista.net 2
 aikotobaha.blogspot.com 3
 akaimi-kitchen.com 3
@@ -26,7 +25,7 @@ alternative-zu.de 128
 amberstorybook.com 1
 amykatehorn.com 1
 anatderacine.com 8
-angelaterga.com 9
+angelaterga.com 8
 angelmegtm.blogspot.com 1
 animalspiritspage.blogspot.com 2
 animetick.net 1
@@ -89,7 +88,6 @@ career.assamtest.in 1
 caroljadams.com 8
 cascatetrekking.com 1
 catpeterson.co.uk 16
-catschef.com 1
 catskinner.club 3
 chakratopia.com 1
 charenton-osteo.com 2
@@ -152,7 +150,6 @@ eatsmarterbook.com 24
 ecotonelookout.org 8
 elitepartner.de 128
 emath.de 2
-empressofdirt.net 1
 enspiremag.com 8
 estilosassantas.blogspot.com 128
 euwebagency.com 160
@@ -164,7 +161,6 @@ fi.litlovers.com 3
 firefighterinsider.com 3
 fishingequipmentsupplies.com 32
 fivecolorsoftravel.com 3
-flashfixers.com 1
 flinthillsofkansas.blogspot.com 1
 folibi.com 1
 foodanddiy.com 34
@@ -291,10 +287,8 @@ love-dokusho.tokyo 3
 loveandlondon.com 96
 lovecatsdownunder.blogspot.com 16
 ltap.website 3
-luggageontour.com 1
 lukesnotes.mataroa.blog 512
 macostyle.seesaa.net 1
-magnet-fishing.com 1
 mail.trstriathlon.com 3
 makeupbeauty.de 129
 makler-uebersicht.de 1
@@ -328,7 +322,6 @@ moneyliteracy.news 1
 montanapress.net 8
 mooreminutes.com 2
 movatikexperience.com 3
-musekinindou.com 1
 music-net.net 2
 musiquehaitienne.fr 3
 mxmossman.blogspot.com 3
@@ -340,7 +333,7 @@ na4rr.com 2
 nailsalonkaigyousyuukyaku.gifusi-nailsalon.jp 1
 naokohaga.com 3
 naomiriley.com 8
-naturallyrecoveringautism.com 97
+naturallyrecoveringautism.com 96
 netwaribiki.com 1
 nicholsonaudio.net 32
 niji-pic.com 3
@@ -392,7 +385,6 @@ robdrapeau.com 3
 rochestermedia.com 3
 rockingyourpath.com 3
 rockpaintingideas.com 3
-roughkut.net 1
 ryodrums0129.com 1
 sachinthakur.in 1
 sachynmital.com 3
@@ -459,8 +451,6 @@ the10minutecareersolution.com 34
 theaterhopper.com 2
 thebarbellbeauties.com 64
 theboardblog.com 3
-thecookingfamily.com 1
-thecoolerzone.com 1
 thefader.com 8
 thefrangipanicreative.com 34
 theleadershipbusiness.co.uk 2
@@ -499,7 +489,7 @@ walkersformalwear.com 1
 webradio.finance.it 2
 weihnachtsbaeckerei.net 3
 wheretokim.com 1
-whosgreenonline.com 33
+whosgreenonline.com 32
 widow.ie 1
 winenote.biz 1
 winfuture-forum.de 4

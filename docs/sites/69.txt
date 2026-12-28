@@ -1,5 +1,4 @@
 2013.startupnotes.org 2
-abg-analytics.com 1
 aboutphotography.blog 16
 academish.com 1
 acreativetouch.blogspot.com 96
@@ -33,13 +32,11 @@ apprentice-prince.net 3
 aprilgem.com 3
 archcityhomes.com 2
 arigatou-keiei.jp 1
-arrowandbliss.com 1
 asezyo.com 1
 asocalwayoflife.com 35
 atheistmindhumanistheart.com 8
 austerlitzshepherds.com 1
 autismparentingmagazine.com 48
-azreptiles.com 1
 babblingflow.blogspot.com 8
 backyard-foundry.com 32
 badmintonprofessor.com 3
@@ -48,8 +45,6 @@ bandwagonhost.net 32
 baseball-memories.jp 3
 bay-area-bands.com 3
 beatriceadlerbolton.com 8
-bellamusicadayton.com 1
-bghs1995.librarika.com 1
 biculturalmama.com 40
 bier2000.cocolog-nifty.com 5
 bigstupidtommy.blogspot.com 1
@@ -109,11 +104,10 @@ cookingnook.com 2
 coworkers.fun 1
 craftingandhobbies.top 99
 crochetforbabies.com 35
-cyberprotectit.pro 1
 daigokouryakutv.com 1
 danboehl.com 2
 dandelionsoap.com 1
-danfinnen.com 99
+danfinnen.com 98
 danielziermann.com 3
 dariusantwan.com 8
 dashtaxsolutions.com 32
@@ -125,7 +119,6 @@ dentalcarereport.com 35
 deutschgym.com 16
 digital.pressemeldungen.at 128
 dorn-breuss-portal.de 5
-dossierlabs.com 1
 dr-maple-blog.com 1
 dumplingmag.com 3
 eclecticjourneyphotography.com 32
@@ -133,7 +126,7 @@ eddiejones.org 8
 effectivexec.com 1
 eigi.solar.or.jp 4
 einstein1905.info 1
-electriceyerock.com 3
+electriceyerock.com 2
 elitisti.fi 16
 en.paperblog.com 58
 englewoodreview.org 11
@@ -149,9 +142,7 @@ filminthefridge.com 2
 finalsurvivalplan.com 32
 fiona-amann.de 1
 fishining-dream.com 1
-fitsmartnews.com 1
 fittnessandfashionzone.com 3
-fixmestick.com 1
 focalcollective.com 1
 focus-coffee.com 3
 foodstoragemoms.com 2
@@ -165,20 +156,17 @@ funnis.net 1
 gadget.e-sakenomi.com 3
 gakugadge.jp 3
 gallery-kaikaikiki.com 2
-geroldmatthes.de 1
 gisielepimel.com.br 1
 givebirthgivelife.com 66
 gkfooddiary.com 3
 globaldev.blog 16
 gomadnomad.com 3
 gopaintingcompany.com 4
-gossipbucket.com 1
 gotokuro.info 1
 grafarc.org 2
 greybeardactual.com 1
 grillcookbake.com 3
 groceries-online.weebly.com 32
-growhobby.com 1
 growmindfulness.com 19
 guidebook.tabino.info 1
 guitarstudiog.com 1
@@ -198,7 +186,7 @@ hi.phoenesse.com 8
 hibi-note.com 1
 hikari.click 1
 himawarioyako.com 1
-hindustanmerijaan.com 5
+hindustanmerijaan.com 4
 hinodeya-ecolife.com 1
 histoire-et-chronique.fr 16
 historyluebeck.de 3
@@ -255,7 +243,6 @@ kralonline.cz 2
 ksg-publishing.com 1
 kumachabin.net 1
 ladakh-economics-of-happiness-conference.localfutures.org 16
-lalalalazoku.com 1
 lamezzo.org 4
 land-gemeinde-lust.de 1
 latituderose.com 2
@@ -278,7 +265,6 @@ loaddevelopment.com 35
 logtaka.com 3
 lty.bishoku.oteage.net 1
 lucidsage.com 2
-luftwaffesim.com 1
 lvkosher.org 4
 lyu1.net 3
 madcastmedia.com 3
@@ -305,7 +291,6 @@ mitalupa.blogspot.com 2
 mizuki-0121.blog.jp 1
 mnmwrite.blogspot.com 1
 mobile-gastronomie-kassensysteme.de 1
-modadeamor.com 1
 modapp.it 1
 momisimusichouse.com 3
 moribetakashitraining.com 1
@@ -318,7 +303,7 @@ music-notation.info 1
 my-borderline-personality-disorder.com 3
 my-edition.net 3
 my-kingdom-of-books.blogspot.com 16
-my-vegan-life.de 3
+my-vegan-life.de 2
 mylibidodoc.com 32
 mylifediary.net 1
 myrateplan.com 32
@@ -372,7 +357,6 @@ predominantlypaleo.com 96
 prestamoseuros.es 128
 pretty-online.jp 3
 prettywellness.com 3
-prizepoodlesanddoodles.com 1
 prosperityforamerica.org 32
 psd2011.de 1
 puntoverde.com.mx 3
@@ -421,12 +405,11 @@ simplycelebrate.net 2
 sirensport.com.au 16
 sixprizes.com 38
 sleepfreaks-dtm.com 97
-slotcarsales.co.uk 1
 smalltownriches.com 1
 socialites.me 128
 sofiadiaz.es 1
 somewhereluxurious.com 35
-sparepartauto.com 33
+sparepartauto.com 32
 src2019.booksparks.com 8
 statisticssolutions.com 2
 steelthistles.blogspot.com 16
@@ -442,7 +425,6 @@ sub3jog.com 3
 supertutortv.com 1
 surajvarta.in 1
 svetwp.cz 32
-sweethings.net 1
 swissmilitary.jp 1
 tako-dairy.com 2
 tatsuakisakai.net 1
@@ -461,7 +443,7 @@ thedolectures.com 16
 theelderscrollsonlinepowerguide.com 1
 thehistoryherald.com 1
 theholymess.com 97
-themontrealreview.com 3
+themontrealreview.com 2
 theplumpantry.com 33
 theprimaryparty.com 64
 theqqqe.blogspot.com 24
@@ -473,7 +455,6 @@ tinteddy.com 35
 tokyokiwi.fr 1
 torabule.futene.net 1
 toulouseblog.fr 2
-travelwithcathy.online 1
 travisrogersjr.weebly.com 3
 trigger-points.org 1
 tsubakit.com 3
@@ -485,8 +466,6 @@ urbanpixxels.com 2
 urbanvegpatch.co.uk 2
 urls.ai 32
 urotanblog.com 1
-utraderv.com 1
-vacuumist.com 1
 variablenotfound.com 3
 veraxcomic.net 8
 villabarnes.com 256

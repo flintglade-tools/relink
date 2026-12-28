@@ -28,7 +28,6 @@ aniab.net 2
 anime-walker.com 3
 animedemo.com 1
 annafreud.org 512
-apn-settings.com 1
 appartement-berlin.fr 128
 arai3.jp 3
 argreporter.de 3
@@ -39,7 +38,6 @@ artiste-animalier.com 2
 astrologymag.com 3
 attitudes-relooking.fr 32
 aus-der-aktentasche.de 3
-austinlawngames.com 1
 ayadesign.biz 1
 babygreen.it 3
 bailleul.fr 1
@@ -52,7 +50,6 @@ bigfatsimulations.com 2
 bignoseduglyguy.com 4
 birgitkerr.blogspot.com 4
 bleedingcool.com 10
-blog.aftanith.com 1
 blog.amemolee.com 2
 blog.dimbert.net 2
 blog.djailla.com 1
@@ -63,7 +60,6 @@ blog.liviagrupp.de 2
 blog.panyizsuzsi.hu 16
 blog.tryletterhead.com 32
 blue-ribbon.fun 3
-bookpartnersincrime.blogspot.com 1
 bookshelf.omnimystery.com 7
 booksummaryreview.com 24
 bookwish.org 8
@@ -71,7 +67,6 @@ boxnip.co.uk 1
 brainsandcareers.com 4
 breckerfeld-regional.de 1
 brianbensonwrites.com 8
-brimbleboat.blogspot.com 1
 broadwaypodcastnetwork.com 8
 bronwynmauldin.com 8
 bruadventure.com 2
@@ -83,17 +78,15 @@ chicklitclub.com 17
 chrismaser.com 1
 christianjacquesbennett.com 1
 christinascatchycakes.blogspot.com 3
-christmassnowman.com 1
-chronicallyfly.com 1
 circles-of-faith.squarespace.com 3
 civradio.com 1
-claytonmicallef.com 17
+claytonmicallef.com 16
 clickfunnels.com 32
 clipstijl.nl 128
 cncsourced.com 32
 coachgshort.com 3
 cocinachilena.cl 2
-coffee-guide.com 33
+coffee-guide.com 32
 comovenderpelainternet.net.br 32
 contemplatio.com.au 16
 contentmarketingprofit.com 32
@@ -104,7 +97,6 @@ createwithjennifer.com 67
 creative-culinary.com 2
 creditscoreonline.co.uk 2
 cronachediviaggi.com 2
-crookedcreeklife.com 1
 crossword.info 1
 crushingrei.com 3
 cynthiakaplan.com 8
@@ -211,7 +203,6 @@ hiwtsi.co.uk 64
 hmshenning.com 2
 homekitchenary.com 3
 homestitcherydecor.com 32
-hotspringslocator.com 1
 hoyterecomiendo.es 3
 hp.miedog.com 1
 hrn.hikaku.tabigeinin.com 1
@@ -235,7 +226,6 @@ janiscox.com 3
 jeff-fitnesspro.com 32
 jennylundquist.com 8
 jesus.lat.ovh 1
-jetpetresort.com 1
 jimfuryk.com 1
 jjyoungpower.com 32
 jocelynjohnson.com 8
@@ -279,7 +269,6 @@ love-beginner-get-love.net 3
 macsparky.com 2
 madelinevalentine.com 8
 maestrosdeaudicionylenguaje.com 1
-manma-no-manma.com 1
 mantaro85.com 1
 marbella-sanpedro.com 1
 marshallmich.net 1
@@ -330,7 +319,6 @@ newbusinessnews.com 1
 newlyswissed.com 19
 nintendo2000.de 4
 notionplus.com 1
-nw-outdoors.com 1
 oddlysaid.com 3
 olivia-cox.com 3
 onnbuhimo.com 3
@@ -352,7 +340,6 @@ phantasmagoria.metabolics.co.jp 4
 playdatesparties.com 99
 prapancapress.com 24
 prettyprovidence.com 97
-primerfieldfoundation.org 1
 pt.cruiser.repair 131
 pumpkin-london.com 1
 qpq.pl 128
@@ -366,13 +353,11 @@ reab.es 1
 readingyear.blogspot.com 11
 reiwa1.top 1
 remnia10.com 1
-remotepursuits.com 1
 repells.com 1
 restaurantengine.com 32
-riotdaily.com 3
+riotdaily.com 2
 robertleebrewer.blogspot.com 2
 robinoliveira.com 8
-rootforamerica.com 1
 rounderbum.com 32
 rumerhaven.com 16
 rummylicious-english.blogspot.com 3
@@ -410,7 +395,7 @@ stlouisallergyasthma.com 3
 studentepercaso.com 2
 studierenichtdeinleben.de 16
 studiosdigital.at 3
-successmotivationinspiration.com 3
+successmotivationinspiration.com 2
 sultanmuzaffar.blogspot.com 2
 superbrewers.com 3
 svliquid.com 1
@@ -419,7 +404,6 @@ tapelog.jp 1
 tech.rickumali.com 3
 techbullish.com 1
 techcari.com 1
-techgeartalk.com 1
 techmockup.net 3
 techtarget.com 1
 techwink.net 64
@@ -438,11 +422,11 @@ thehaikufoundation.org 16
 thehappygirl.com 1
 thehomesteadingrd.com 32
 thehonestdietitian.com 1
-thelittleumbrella.com 257
+thelittleumbrella.com 256
 themiraclesmileforest.com 3
 thepancakeprincess.com 8
 thepridelands.com 1
-thesoundjunky.com 97
+thesoundjunky.com 96
 thestyleeditrix.com 2
 thewallthatbuiltitself.com 1
 thewritersstation.com 2
@@ -459,7 +443,6 @@ twomoosedesign.com 1
 umakelkar.com 1
 unklar.de 1
 urawaasakatsu.com 1
-valueoverreplacementgrit.com 1
 vegansociety.com 528
 viajarlocuratodo.com 242
 vieproductive.com 2
@@ -483,7 +466,6 @@ wirtschafteinfach.de 1
 wlan-verstaerker.com 1
 wolfkai.com 3
 woodenvisions.com 1
-woodroutercenter.com 1
 workahollek.de 3
 xn--sfc--886fp990a.com 3
 ya.alzheimersweekly.com 7
