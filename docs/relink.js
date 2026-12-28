@@ -1,4 +1,4 @@
-/*! Relink 0.1.3, MIT. Source: https://github.com/flintglade-tools/relink */
+/*! Relink 0.1.4, MIT. Source: https://github.com/flintglade-tools/relink */
 (() => {
 // Reads a dead affiliate address and says what working link its owner should have.
 // The owner's own tag is always kept. Nothing here adds anybody else's.

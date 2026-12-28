@@ -1,17 +1,20 @@
 <?php
 /**
- * Plugin Name: Relink
+ * Plugin Name: Flintglade Relink
  * Description: Puts working links back where Amazon product boxes went blank and old bookshop links stopped paying. Keeps your own tag.
- * Version: 0.1.3
+ * Version: 0.1.4
  * Author: Flintglade
  * License: MIT
+ * License URI: https://opensource.org/license/mit
  * Plugin URI: https://flintglade-tools.github.io/relink/
+ * Update URI: https://github.com/flintglade-tools/relink
  * Requires at least: 5.2
+ * Requires PHP: 7.0
  */
 defined('ABSPATH') || exit;
 
 add_action('wp_enqueue_scripts', function () {
-    wp_enqueue_script('relink', plugins_url('relink.js', __FILE__), [], '0.1.3', true);
+    wp_enqueue_script('relink', plugins_url('relink.js', __FILE__), [], '0.1.4', true);
 });
 
 // The script reads the Bookshop number from its own tag.

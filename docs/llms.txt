@@ -1,0 +1,24 @@
+# Relink
+
+> Finds affiliate links that no longer work on a website and rebuilds them with the site owner's own tag. Covers Amazon product boxes, banners and images (`ws-*`, `rcm-*` and `assoc-amazon` addresses), Amazon tracking pixels, Amazon aStores, IndieBound and Book Depository.
+
+## For people
+
+- [Look up a site or paste a page](https://flintglade-tools.github.io/relink/): add `?site=example.com` to look a site up from a link
+- [日本語](https://flintglade-tools.github.io/relink/ja/)
+- [WordPress plugin](https://github.com/flintglade-tools/relink/releases/latest/download/relink-wordpress.zip)
+
+## For programs
+
+- One line for any site, before `</body>`: `<script src="https://flintglade-tools.github.io/relink/relink.js"></script>`. Add `data-bookshop="NUMBER"` for a Bookshop.org affiliate number, or `data-label="TEXT"` to change the words on the links.
+- A folder of HTML or Markdown: `npx github:flintglade-tools/relink ./content` counts what is dead, `--list` shows each one, and `--write` repairs the files.
+- JavaScript: `import { read } from 'https://flintglade-tools.github.io/relink/core.mjs'`. `read(address)` returns `{ kind, market, tag, asins, to }` for a dead address, where `to` holds the working links, or `null` for anything else.
+- JavaScript, whole pages: `import { repair } from 'https://flintglade-tools.github.io/relink/repair.mjs'`. `repair(text)` returns `{ text, log }`.
+- Which sites link to a dead address: `https://flintglade-tools.github.io/relink/sites/N.txt`, for N from 0 to 511. N is the 32-bit FNV-1a hash of the site's name, without `www.`, modulo 512. Each line is `name bits`. The bits add up: 1 Amazon boxes and images, 2 Amazon pixels, 4 Amazon aStores, 8 IndieBound, 16 Book Depository, 32 ShareASale.
+- A site's dead links with the working one for each: [open an issue](https://github.com/flintglade-tools/relink/issues/new?title=Please%20repair%20my%20site&body=Site%3A%20) with "repair my site" in the title and the address in the body. The answer arrives as a comment.
+
+## More
+
+- [Source, MIT](https://github.com/flintglade-tools/relink)
+- [Set Aside](https://flintglade-tools.github.io/set-aside/llms.txt): money waiting for open source projects
+- [Flintglade](https://flintglade.com/llms.txt)
