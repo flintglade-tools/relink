@@ -72,8 +72,7 @@ table { width: 100%; border-collapse: collapse; }
 th { text-align: left; font-weight: 400; font-size: var(--text-sm); color: var(--color-muted); padding: 0 var(--space-md) var(--space-xs) 0; border-bottom: var(--rule-hair) solid var(--color-ink); }
 td { padding: var(--space-md) var(--space-md) var(--space-md) 0; border-bottom: var(--rule-hair) solid var(--color-rule); vertical-align: top; }
 td:first-child { font-weight: 600; color: var(--color-ink); width: 24%; }
-td:last-child, th:last-child { text-align: right; padding-right: 0; font-family: var(--font-outlier); font-size: var(--text-sm); white-space: nowrap; }
-th:last-child { font-family: var(--font-body); }
+td:last-child, th:last-child { padding-right: 0; }
 footer { border-top: var(--rule-hair) solid var(--color-ink); padding-block: var(--space-xl); font-size: var(--text-sm); }
 footer .wrap { display: grid; grid-template-columns: minmax(0, 7fr) auto; gap: var(--space-lg); }
 
