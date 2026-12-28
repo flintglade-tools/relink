@@ -1,4 +1,4 @@
-/*! Relink 0.1.1, MIT. Source: https://github.com/flintglade-tools/relink */
+/*! Relink 0.1.2, MIT. Source: https://github.com/flintglade-tools/relink */
 (() => {
 // Reads a dead affiliate address and says what working link its owner should have.
 // The owner's own tag is always kept. Nothing here adds anybody else's.
@@ -90,8 +90,10 @@ const near = (el) => {
 }
 
 function run() {
-  for (const el of document.querySelectorAll('iframe[src], img[src]')) {
-    const r = read(el.getAttribute('src'), opts)
+  for (const el of document.querySelectorAll('iframe, img')) {
+    // Lazy loaders park the address in an attribute of their own.
+    let r = null
+    for (const at of ['src', 'data-src', 'data-lazy-src']) r = r || (el.hasAttribute(at) && read(el.getAttribute(at), opts))
     if (!r) continue
     found.push(r)
     if (r.kind === 'pixel') { el.remove(); continue }
