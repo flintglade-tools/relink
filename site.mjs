@@ -80,10 +80,10 @@ export function report({ host, read: seen, hits, unanswered }) {
     per.set(h.page, [...(per.get(h.page) || []), h])
     kinds.set(h.kind, (kinds.get(h.kind) || 0) + 1)
   }
-  // Whatever sits on a third of the pages is in the template. Say it once, and give the list to the rest.
+  // Whatever sits on a tenth of the pages is in the template. Say it once, and give the list to the rest.
   const on = new Map()
   for (const h of hits) on.set(h.src, (on.get(h.src) || new Set()).add(h.page))
-  const everywhere = [...on].filter(([, p]) => p.size > 5 && p.size > seen / 3).map(([src]) => hits.find((h) => h.src === src)).filter((h) => h.to || h.isbn)
+  const everywhere = [...on].filter(([, p]) => p.size > 5 && p.size > seen / 10).map(([src]) => hits.find((h) => h.src === src)).filter((h) => h.to || h.isbn)
   const own = new Map()
   for (const [p, hs] of per) {
     const left = hs.filter((h) => (h.to || h.isbn) && !everywhere.some((e) => e.src === h.src))
