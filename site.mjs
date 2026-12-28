@@ -63,6 +63,7 @@ export async function check(host, cap = 1000) {
 }
 
 const NAMES = { box: 'Amazon boxes', image: 'Amazon images', store: 'Amazon aStore links', indiebound: 'IndieBound links', bookdepository: 'Book Depository links' }
+const ONE = { box: 'a box that becomes', image: 'a picture that becomes', store: 'an aStore link that becomes', indiebound: 'a book link that becomes', bookdepository: 'a book link that becomes' }
 const n = (x) => x.toLocaleString('en-US')
 const safe = (s) => String(s).replace(/[|<>`\s]/g, encodeURIComponent)
 
@@ -75,6 +76,16 @@ export function report({ host, read: seen, hits }) {
     per.set(h.page, [...(per.get(h.page) || []), h])
     kinds.set(h.kind, (kinds.get(h.kind) || 0) + 1)
   }
+  // Whatever sits on a third of the pages is in the template. Say it once, and give the list to the rest.
+  const on = new Map()
+  for (const h of hits) on.set(h.src, (on.get(h.src) || new Set()).add(h.page))
+  const everywhere = [...on].filter(([, p]) => p.size > 5 && p.size > seen / 3).map(([src]) => hits.find((h) => h.src === src)).filter((h) => h.to || h.isbn)
+  const own = new Map()
+  for (const [p, hs] of per) {
+    const left = hs.filter((h) => (h.to || h.isbn) && !everywhere.some((e) => e.src === h.src))
+    if (left.length) own.set(p, left)
+  }
+  const listed = [...own].sort((a, b) => b[1].length - a[1].length)
   const tags = [...new Set(hits.map((h) => h.tag).filter(Boolean))]
   const fix = (h) => (h.to ? h.to.slice(0, 2).map((t) => `<${safe(t)}>`).join(' ') : h.isbn ? `<https://bookshop.org/a/YOUR-NUMBER/${h.isbn}>` : 'no tag or product in it')
   return [
@@ -82,10 +93,12 @@ export function report({ host, read: seen, hits }) {
     `${n(per.size)} of those pages carry something dead:`, '',
     '| What | Times |', '| --- | --- |', ...[...kinds].map(([k, c]) => `| ${NAMES[k]} | ${n(c)} |`), '',
     tags.length ? `The tags in them are ${tags.slice(0, 6).map((t) => `\`${safe(t)}\``).join(', ')}. Check that they're yours and that the accounts are still open.` : 'I found no tag in them, so there may be nothing to earn from repairing these.', '',
-    'The working link for each:', '',
-    '| Page | Links |', '| --- | --- |',
-    ...[...per].slice(0, 40).map(([p, hs]) => `| <${safe(p)}> | ${hs.slice(0, 3).map(fix).join('<br>')}${hs.length > 3 ? '<br>and more' : ''} |`),
-    per.size > 40 ? `\nThose are the first 40 pages. The full list is a spreadsheet attached to [this run](${process.env.RUN_URL || ''}).` : '', '',
+    everywhere.length ? `In your template, on most pages: ${everywhere.map((h) => `${ONE[h.kind]} ${fix(h)}`).slice(0, 8).join(', ')}.` : '', '',
+    ...(listed.length ? [
+      `${n(listed.length)} pages have dead links of their own. The working link for each, fullest pages first:`, '',
+      '| Page | Links |', '| --- | --- |',
+      ...listed.slice(0, 40).map(([p, hs]) => `| <${safe(p)}> | ${hs.slice(0, 3).map(fix).join('<br>')}${hs.length > 3 ? `<br>and ${hs.length - 3} more` : ''} |`), ''] : []),
+    `The full list is a spreadsheet attached to [this run](${process.env.RUN_URL || ''}).`, '',
     'To fix them all at once, add the [script or the WordPress plugin](https://flintglade-tools.github.io/relink/#add). If your site is a folder of files, `npx github:flintglade-tools/relink ./content --write` rewrites the posts themselves.',
   ].join('\n')
 }
