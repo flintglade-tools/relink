@@ -29,12 +29,12 @@
       <div class="ask"><input id="site" name="site" autocomplete="url" inputmode="url" spellcheck="false" placeholder="example.com" required><button class="btn">Look it up</button></div>
     </form>
     <div class="ruled" id="kinds" aria-live="polite"></div>
-    <p class="note" id="note">Sites still linking to each, out of the whole <a href="https://commoncrawl.org/blog/host--and-domain-level-web-graphs">Common Crawl</a> for October to December 2026.</p>
+    <p class="note" id="note" role="status"></p>
   </div>
 </div>
 
 <section class="band" id="paste"><div class="wrap">
-  <div class="head"><h2>Paste a page, take the repaired one</h2><p>Nothing is uploaded. The repair happens in this tab, and your tag stays yours.</p></div>
+  <div class="head"><h2>Paste a page, take the repaired one</h2></div>
   <div class="two">
     <div><label for="in">HTML or Markdown</label><textarea id="in" spellcheck="false"></textarea></div>
     <div><label for="out">Repaired</label><textarea id="out" spellcheck="false" readonly></textarea></div>
@@ -48,27 +48,27 @@
     <div><h3>One line, any site</h3><div><p>Put this before <code>&lt;/body&gt;</code>. On Blogger, use an HTML/JavaScript gadget. Remove it whenever you like and your pages are as they were.</p><pre>&lt;script src="https://flintglade-tools.github.io/relink/relink.js"&gt;&lt;/script&gt;</pre><p>If you have a Bookshop.org affiliate number, add <code>data-bookshop="your number"</code> and old IndieBound and Book Depository links pay you again.</p></div></div>
     <div><h3>WordPress</h3><div><p><a href="https://github.com/flintglade-tools/relink/releases/latest/download/relink-wordpress.zip">Download the plugin</a>, then Plugins, Add New, Upload. It does the same thing from your own server.</p></div></div>
     <div><h3>Sites kept as files</h3><div><p>Rewrites the posts themselves. Without <code>--write</code> it only counts.</p><pre>npx github:flintglade-tools/relink ./content --write</pre></div></div>
-    <div><h3>Have it done</h3><div><p><a href="https://github.com/flintglade-tools/relink/issues/new?title=Please%20repair%20my%20site&body=Site%3A%20">Open an issue</a> with your site’s address. Within the hour it’s answered with every dead link we can find on your pages and the working one for each.</p></div></div>
+    <div><h3>Have it done</h3><div><p><a href="https://github.com/flintglade-tools/relink/issues/new?title=Please%20repair%20my%20site&body=Site%3A%20">Open an issue</a> with your site’s address, and you’ll get a list of its dead links with the working one for each.</p></div></div>
   </div>
 </div></section>
 
 <section class="band"><div class="wrap">
-  <div class="head"><h2>What died, and what it becomes</h2><p>Each of these was tested on December 28, 2026.</p></div>
+  <div class="head"><h2>What died, and what it becomes</h2></div>
   <table>
-    <thead><tr><th>On your page</th><th>What a reader gets today</th><th>After the repair</th><th>Sites</th></tr></thead>
+    <thead><tr><th>On your page</th><th>What a reader gets today</th><th>After the repair</th></tr></thead>
     <tbody>
-      <tr><td>Amazon product boxes and images</td><td>An empty space. The servers they load from (ws-na, ws-eu, rcm-na and the rest) no longer have an address.</td><td>A link to the same product, in the same country, with your tag.</td><td>138,557</td></tr>
-      <tr><td>Amazon tracking pixels</td><td>Nothing, after a wait.</td><td>Removed.</td><td>99,368</td></tr>
-      <tr><td>IndieBound book links</td><td>The book on Bookshop.org, with your affiliate number dropped on the way.</td><td>The same book with your Bookshop number, if you give one.</td><td>21,316</td></tr>
-      <tr><td>Book Depository links</td><td>Amazon's front page for books.</td><td>The book itself at Bookshop.org, with your number.</td><td>14,033</td></tr>
-      <tr><td>Amazon aStores</td><td>An error.</td><td>The product, or Amazon's front page, with your tag.</td><td>10,592</td></tr>
-      <tr><td>ShareASale links</td><td>Shops that moved to Awin still work. The rest land on a page saying the merchant has closed.</td><td>Left alone. You choose the new shop.</td><td>35,912</td></tr>
+      <tr><td>Amazon product boxes and images</td><td>An empty space. The servers they load from (ws-na, ws-eu, rcm-na and the rest) no longer have an address.</td><td>A link to the same product, in the same country, with your tag.</td></tr>
+      <tr><td>Amazon tracking pixels</td><td>Nothing, after a wait.</td><td>Removed.</td></tr>
+      <tr><td>IndieBound book links</td><td>The book on Bookshop.org, with your affiliate number dropped on the way.</td><td>The same book with your Bookshop number, if you give one.</td></tr>
+      <tr><td>Book Depository links</td><td>Amazon's front page for books.</td><td>The book itself at Bookshop.org, with your number.</td></tr>
+      <tr><td>Amazon aStores</td><td>An error.</td><td>The product, or Amazon's front page, with your tag.</td></tr>
+      <tr><td>ShareASale links</td><td>Shops that moved to Awin still work. The rest land on a page saying the merchant has closed.</td><td>Left alone. You choose the new shop.</td></tr>
     </tbody>
   </table>
   <p class="note">Amazon closes affiliate accounts that go quiet. Check that yours is open before you repair, or the new links won’t pay either.</p>
 </div></section>
 </main>
-<footer><div class="wrap"><p>Relink is free, open source and made by Flintglade. It never adds a tag of ours to your links.</p><a href="https://github.com/flintglade-tools/relink/issues">Report a mistake</a></div></footer>
+<footer><div class="wrap"><p><a href="https://flintglade.com">Flintglade</a></p><a href="https://github.com/flintglade-tools/relink/issues">Report a mistake</a></div></footer>
 <script type="module" src="app.js"></script>
 </body>
 </html>

@@ -6,8 +6,6 @@ Amazon's old product boxes and product images don't load any more. The servers b
 
 Relink rebuilds it, with your tag and in the same country's shop. **[Look up your site or paste a page](https://flintglade-tools.github.io/relink/)**
 
-In the October to December 2026 Common Crawl, 138,557 sites still link to those boxes.
-
 ## Three ways to use it
 
 **Any site.** One line before `</body>`:
@@ -24,7 +22,7 @@ In the October to December 2026 Common Crawl, 138,557 sites still link to those 
 npx github:flintglade-tools/relink ./content --write
 ```
 
-**Not sure where they are?** [Open an issue](https://github.com/flintglade-tools/relink/issues/new?title=Please%20repair%20my%20site&body=Site%3A%20) with your site's address. A check runs over your pages in Common Crawl and answers with every dead link it found and the working one for each.
+**Not sure where they are?** [Open an issue](https://github.com/flintglade-tools/relink/issues/new?title=Please%20repair%20my%20site&body=Site%3A%20) with your site's address, and you'll get a list of its dead links with the working one for each.
 
 ## What it changes
 
@@ -36,14 +34,12 @@ npx github:flintglade-tools/relink ./content --write
 | Old Amazon aStore address | the product, or Amazon's front page, with your tag |
 | IndieBound and Book Depository book links | the book at Bookshop.org, if you give your number with `data-bookshop` or `--bookshop=` |
 
-A box with no tag in it is reported and left alone. Relink never adds a tag of ours.
+A box with no tag in it is reported and left alone.
 
 `--products=products.json` gives links the product's name and turns products Amazon no longer sells into a search: `{"B000FRU0NU": {"name": "Halo 3", "gone": true}}`.
 
 Amazon closes affiliate accounts that go quiet, so check yours is open first.
 
-## Where the site list comes from
+`docs/sites/` comes from the host-level [Common Crawl web graph](https://commoncrawl.org/blog/host--and-domain-level-web-graphs) (crawls 2026-43, 47 and 51).
 
-`docs/sites/` lists 239,229 sites that link to a dead affiliate address, taken from the host-level [Common Crawl web graph](https://commoncrawl.org/blog/host--and-domain-level-web-graphs) (crawls 2026-43, 47 and 51). It says a site links there. It doesn't say how often. Sites that only load Amazon's old `z-*` scripts aren't counted as having boxes, because most of those scripts sent readers to their own country's shop and never showed a box.
-
-Made by Flintglade. MIT.
+Made by [Flintglade](https://flintglade.com). MIT.

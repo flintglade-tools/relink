@@ -30,12 +30,12 @@
       <div class="ask"><input id="site" name="site" autocomplete="url" inputmode="url" spellcheck="false" placeholder="example.jp" required><button class="btn">調べる</button></div>
     </form>
     <div class="ruled" id="kinds" aria-live="polite"></div>
-    <p class="note" id="note">数字は、それぞれを今も使っているサイトの数です。2026年10月から12月の<a href="https://commoncrawl.org/blog/host--and-domain-level-web-graphs">Common Crawl</a>全体を数えました。</p>
+    <p class="note" id="note" role="status"></p>
   </div>
 </div>
 
 <section class="band" id="paste"><div class="wrap">
-  <div class="head"><h2>記事のHTMLを貼り付けて直す</h2><p>何も送信されません。修復はこのタブの中だけで行われます。</p></div>
+  <div class="head"><h2>記事のHTMLを貼り付けて直す</h2></div>
   <div class="two">
     <div><label for="in">HTMLまたはMarkdown</label><textarea id="in" spellcheck="false"></textarea></div>
     <div><label for="out">修復後</label><textarea id="out" spellcheck="false" readonly></textarea></div>
@@ -49,24 +49,24 @@
     <div><h3>1行足すだけ</h3><div><p><code>&lt;/body&gt;</code>の直前に入れてください。はてなブログなら「デザイン」の「カスタマイズ」にある「フッタ」です。記事は書き換えないので、この1行を消せば元に戻ります。</p><pre>&lt;script src="https://flintglade-tools.github.io/relink/relink.js"&gt;&lt;/script&gt;</pre><p>リンクの文字を変えるときは<code>data-label="商品を見る"</code>を足します。</p></div></div>
     <div><h3>WordPress</h3><div><p><a href="https://github.com/flintglade-tools/relink/releases/latest/download/relink-wordpress.zip">プラグインをダウンロード</a>して、「プラグイン」の「新規追加」からアップロードします。動作は同じで、スクリプトはご自分のサーバーから読み込まれます。</p></div></div>
     <div><h3>ファイルで管理しているサイト</h3><div><p>記事そのものを書き換えます。<code>--write</code>を付けなければ、数えるだけです。</p><pre>npx github:flintglade-tools/relink ./content --write</pre></div></div>
-    <div><h3>調べてほしいとき</h3><div><p>サイトのアドレスを書いて<a href="https://github.com/flintglade-tools/relink/issues/new?title=Please%20repair%20my%20site&body=Site%3A%20">GitHubで依頼</a>してください。見つかった古いリンクと、それぞれの正しいリンクの一覧が自動で届きます（英語）。</p></div></div>
+    <div><h3>調べてほしいとき</h3><div><p>サイトのアドレスを書いて<a href="https://github.com/flintglade-tools/relink/issues/new?title=Please%20repair%20my%20site&body=Site%3A%20">GitHubで依頼</a>してください。古いリンクと、それぞれの正しいリンクの一覧が届きます（英語）。</p></div></div>
   </div>
 </div></section>
 
 <section class="band"><div class="wrap">
-  <div class="head"><h2>何が動かなくなり、どう直るか</h2><p>2026年12月28日に確認しました。</p></div>
+  <div class="head"><h2>何が動かなくなり、どう直るか</h2></div>
   <table>
-    <thead><tr><th>記事にあるもの</th><th>今の表示</th><th>修復後</th><th>サイト数</th></tr></thead>
+    <thead><tr><th>記事にあるもの</th><th>今の表示</th><th>修復後</th></tr></thead>
     <tbody>
-      <tr><td>Amazonの商品リンク（iframe）と画像リンク</td><td>空白。読み込み先のサーバー（rcm-fe、ws-fe、rcm-jpなど）が応答しません。</td><td>同じ商品の、同じIDのテキストリンク。</td><td>138,557</td></tr>
-      <tr><td>Amazonの計測用画像（1×1）</td><td>何も読み込まれません。</td><td>取り除きます。</td><td>99,368</td></tr>
-      <tr><td>Amazonインスタントストア（aStore）</td><td>エラー。</td><td>同じIDの商品ページ、またはAmazonのトップページ。</td><td>10,592</td></tr>
+      <tr><td>Amazonの商品リンク（iframe）と画像リンク</td><td>空白。読み込み先のサーバー（rcm-fe、ws-fe、rcm-jpなど）が応答しません。</td><td>同じ商品の、同じIDのテキストリンク。</td></tr>
+      <tr><td>Amazonの計測用画像（1×1）</td><td>何も読み込まれません。</td><td>取り除きます。</td></tr>
+      <tr><td>Amazonインスタントストア（aStore）</td><td>エラー。</td><td>同じIDの商品ページ、またはAmazonのトップページ。</td></tr>
     </tbody>
   </table>
   <p class="note">Amazonアソシエイトのアカウントは、使わない期間が長いと閉じられることがあります。直す前に、IDが今も有効か確認してください。無効なIDでは、リンクを直しても紹介料は入りません。</p>
 </div></section>
 </main>
-<footer><div class="wrap"><p>Relinkは無料のオープンソースで、Flintgladeが作っています。リンクに私たちのIDを入れることはありません。</p><a href="https://github.com/flintglade-tools/relink/issues">間違いを知らせる</a></div></footer>
+<footer><div class="wrap"><p><a href="https://flintglade.com" lang="en">Flintglade</a></p><a href="https://github.com/flintglade-tools/relink/issues">間違いを知らせる</a></div></footer>
 <script type="module" src="../app.js"></script>
 </body>
 </html>

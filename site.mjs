@@ -71,9 +71,9 @@ const n = (x) => x.toLocaleString('en-US')
 const safe = (s) => String(s).replace(/[|<>`\s]/g, encodeURIComponent)
 
 export function report({ host, read: seen, hits, unanswered }) {
-  if (!seen && unanswered) return `Common Crawl's index didn't answer just now, so I couldn't look up the pages of ${host}. Close and reopen this issue in an hour or two and I'll try again.`
-  if (!seen) return `I looked for ${host} in the October to December 2026 Common Crawl and it isn't there, so I can't list its pages. The [repair page](https://flintglade-tools.github.io/relink/#paste) works on any page you paste into it, and the script and the plugin don't need the crawl.`
-  const intro = `I read ${n(seen)} pages of ${host} from the October to December 2026 Common Crawl. The site itself wasn't touched.`
+  if (!seen && unanswered) return `I couldn't look up the pages of ${host} just now. Close and reopen this issue in an hour or two to try again.`
+  if (!seen) return `I couldn't find any pages of ${host} to read. You can [paste a page](https://flintglade-tools.github.io/relink/#paste) to repair it, or add the [script or the WordPress plugin](https://flintglade-tools.github.io/relink/#add) to repair them all.`
+  const intro = `I read ${n(seen)} pages of ${host} in Common Crawl (October to December 2026).`
   if (!hits.length) return `${intro} None of them has a dead Amazon box, aStore, IndieBound or Book Depository link. If you know of one, reply with its address.`
   const per = new Map(), kinds = new Map()
   for (const h of hits) {

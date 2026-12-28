@@ -4,21 +4,22 @@ const $ = (id) => document.getElementById(id)
 const JA = document.documentElement.lang === 'ja', t = (en, ja) => (JA ? ja : en)
 // Order and bits match the files in sites/, written by shards.py. The last two don't concern Japanese sites.
 const KINDS = [
-  [1, t('Amazon boxes and images', 'Amazonの商品リンクと画像'), t('Blank for every reader', '空白で表示'), '138,557'],
-  [2, t('Amazon tracking pixels', 'Amazonの計測用画像'), t('Load nothing', '読み込めない'), '99,368'],
-  [4, t('Amazon aStores', 'インスタントストア'), t('Gone', '終了'), '10,592'],
-  [32, 'ShareASale links', 'Dead where the shop didn’t move to Awin', '35,912'],
-  [8, 'IndieBound links', 'Reach the book, pay you nothing', '21,316'],
-  [16, 'Book Depository links', 'Land on Amazon’s front page', '14,033'],
+  [1, t('Amazon boxes and images', 'Amazonの商品リンクと画像'), t('Blank for every reader', '空白で表示')],
+  [2, t('Amazon tracking pixels', 'Amazonの計測用画像'), t('Load nothing', '読み込めない')],
+  [4, t('Amazon aStores', 'インスタントストア'), t('Gone', '終了')],
+  [32, 'ShareASale links', 'Dead where the shop didn’t move to Awin'],
+  [8, 'IndieBound links', 'Reach the book, pay you nothing'],
+  [16, 'Book Depository links', 'Land on Amazon’s front page'],
 ].slice(0, JA ? 3 : 6)
 const show = (bits) => {
-  $('kinds').replaceChildren(...KINDS.map(([bit, name, what, count]) => {
+  $('kinds').replaceChildren(...KINDS.map(([bit, name, what]) => {
     const row = document.createElement('div'), hit = bits & bit
     row.className = 'kind'
     row.innerHTML = '<b></b><small></small><span class="tag"></span>'
     const [b, small, tag] = row.children
     b.textContent = name; small.textContent = what
-    tag.textContent = bits === null ? count : hit ? t('On your site', 'あります') : t('None seen', '見つかりません')
+    tag.hidden = bits === null
+    tag.textContent = hit ? t('On your site', 'あります') : t('None seen', '見つかりません')
     tag.classList.toggle('on', !!hit)
     return row
   }))
@@ -34,8 +35,8 @@ async function look(raw) {
   const bits = (line ? +line.split(' ')[1] : 0) & (JA ? 7 : 63)
   show(bits)
   $('note').textContent = bits
-    ? t(`Seen on ${host} in the October to December 2026 crawl. Any repairs made since then aren’t counted.`, `2026年10月から12月に${host}で見つかりました。その後に直した分は反映されていません。`)
-    : t(`${host} doesn’t link to any of these in the October to December 2026 crawl. The crawl doesn’t read every page, so a page you’re unsure of is worth pasting below.`, `2026年10月から12月の${host}では見つかりませんでした。全ページを読んだわけではないので、気になる記事は下に貼り付けて確かめてください。`)
+    ? t(`Seen on ${host} between October and December 2026.`, `2026年10月から12月に${host}で見つかりました。`)
+    : t(`None seen on ${host} between October and December 2026. If a page looks wrong, paste it below.`, `2026年10月から12月の${host}では見つかりませんでした。気になる記事は下に貼り付けて確かめてください。`)
 }
 $('look').addEventListener('submit', (e) => { e.preventDefault(); look($('site').value).catch(() => { $('note').textContent = t('The list didn’t load. Try again in a moment.', '一覧を読み込めませんでした。少し待ってからもう一度お試しください。') }) })
 const asked = new URLSearchParams(location.search).get('site')
