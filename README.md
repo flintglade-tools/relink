@@ -22,6 +22,8 @@ In the October to December 2026 Common Crawl, 138,557 sites still link to those 
 npx github:flintglade-tools/relink ./content --write
 ```
 
+**Not sure where they are?** [Open an issue](https://github.com/flintglade-tools/relink/issues/new?title=Please%20repair%20my%20site&body=Site%3A%20) with your site's address. A check runs over your pages in Common Crawl and answers with every dead link it found and the working one for each.
+
 ## What it changes
 
 | On the page | Becomes |

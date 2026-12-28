@@ -2,6 +2,7 @@ import test from 'node:test'
 import assert from 'node:assert/strict'
 import { read, isbn13 } from '../core.mjs'
 import { repair } from '../repair.mjs'
+import { hostIn } from '../site.mjs'
 
 test('product box keeps the owner’s tag and country', () => {
   const r = read('//ws-eu.amazon-adsystem.com/widgets/q?ServiceVersion=20070822&OneJS=1&Operation=GetAdHtml&MarketPlace=GB&ad_type=product_link&tracking_id=compromisedru-21&region=GB&placement=B07GQ73ZC9&asins=B07GQ73ZC9')
@@ -55,4 +56,9 @@ test('Markdown pictures', () => {
 })
 test('a banner with no product keeps paying through the shop front', () => {
   assert.equal(repair('<iframe src="https://rcm-na.amazon-adsystem.com/e/cm?o=1&amp;p=48&amp;l=ur1&amp;category=amazonhomepage&amp;t=me-20&amp;tracking_id=me-20" width="728"></iframe>').text, '<a href="https://www.amazon.com/?tag=me-20" rel="sponsored nofollow">Shop on Amazon</a>')
+})
+test('the site address is read out of an issue, and nothing else', () => {
+  assert.equal(hostIn('Site: https://www.My-Blog.co.uk/post?x=1 thanks'), 'www.my-blog.co.uk')
+  assert.equal(hostIn('see https://github.com/a/b then blog.example.org'), 'blog.example.org')
+  assert.equal(hostIn('$(id) `id`; http://127.0.0.1/ localhost'), null)
 })

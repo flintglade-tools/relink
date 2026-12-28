@@ -1,0 +1,29 @@
+name: Check a site
+on:
+  issues:
+    types: [opened, reopened]
+permissions:
+  contents: read
+  issues: write
+concurrency:
+  group: check-a-site
+jobs:
+  check:
+    if: contains(github.event.issue.title, 'repair my site')
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: node site.mjs
+        env:
+          ISSUE: ${{ github.event.issue.body }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+      - uses: actions/upload-artifact@v4
+        with: { name: dead-links, path: dead-links.csv }
+      - run: gh issue comment "$NUMBER" -R "$REPO" --body-file report.md
+        env:
+          GH_TOKEN: ${{ github.token }}
+          NUMBER: ${{ github.event.issue.number }}
+          REPO: ${{ github.repository }}
