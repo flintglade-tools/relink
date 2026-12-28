@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Amazonアソシエイトの商品リンクや画像が表示されないとき｜Relink</title>
+<meta name="description" content="Amazonアソシエイトの古い商品リンク（iframe）と画像リンクは、もう読み込まれません。サイトのアドレスを入れると影響があるか調べられ、ご自分のトラッキングIDのまま動くリンクに直せます。無料、オープンソース。">
+<link rel="canonical" href="https://flintglade-tools.github.io/relink/ja/">
+<link rel="alternate" hreflang="en" href="https://flintglade-tools.github.io/relink/">
+<link rel="alternate" hreflang="ja" href="https://flintglade-tools.github.io/relink/ja/">
+<meta property="og:title" content="Amazonの商品リンクが空白になっています">
+<meta property="og:description" content="サイトのアドレスを入れると、動かなくなったアフィリエイトリンクがあるか調べられます。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7'/%3E%3Cpath d='M12 20l8-8M10 16l-2 2a4 4 0 006 6l2-2M22 16l2-2a4 4 0 00-6-6l-2 2' stroke='%23fff' stroke-width='2.4' fill='none' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Epilogue:wght@400;600;700&family=IBM+Plex+Mono:wght@400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="top"><div class="wrap"><strong>Relink</strong><a href="../" hreflang="en" lang="en">English</a></div></header>
+<main>
+<div class="wrap hero">
+  <div class="say">
+    <h1>Amazonの商品リンクが空白になっています</h1>
+    <p>ご自分のトラッキングIDのまま、動くリンクに直します。</p>
+    <div class="acts"><a class="btn main" href="#paste">記事を直す</a><a class="btn" href="#add">サイト全体を直す</a></div>
+  </div>
+  <div>
+    <form id="look">
+      <label for="site">サイトのアドレス</label>
+      <div class="ask"><input id="site" name="site" autocomplete="url" inputmode="url" spellcheck="false" placeholder="example.jp" required><button class="btn">調べる</button></div>
+    </form>
+    <div class="ruled" id="kinds" aria-live="polite"></div>
+    <p class="note" id="note">数字は、それぞれを今も使っているサイトの数です。2026年10月から12月の<a href="https://commoncrawl.org/blog/host--and-domain-level-web-graphs">Common Crawl</a>全体を数えました。</p>
+  </div>
+</div>
+
+<section class="band" id="paste"><div class="wrap">
+  <div class="head"><h2>記事のHTMLを貼り付けて直す</h2><p>何も送信されません。修復はこのタブの中だけで行われます。</p></div>
+  <div class="two">
+    <div><label for="in">HTMLまたはMarkdown</label><textarea id="in" spellcheck="false"></textarea></div>
+    <div><label for="out">修復後</label><textarea id="out" spellcheck="false" readonly></textarea></div>
+  </div>
+  <div class="under"><p id="did" role="status"></p><button class="btn main" id="copy">修復後のHTMLをコピー</button></div>
+</div></section>
+
+<section id="add"><div class="wrap">
+  <div class="head"><h2>すべての記事をまとめて直す</h2></div>
+  <div class="ruled ways">
+    <div><h3>1行足すだけ</h3><div><p><code>&lt;/body&gt;</code>の直前に入れてください。はてなブログなら「デザイン」の「カスタマイズ」にある「フッタ」です。記事は書き換えないので、この1行を消せば元に戻ります。</p><pre>&lt;script src="https://flintglade-tools.github.io/relink/relink.js"&gt;&lt;/script&gt;</pre><p>リンクの文字を変えるときは<code>data-label="商品を見る"</code>を足します。</p></div></div>
+    <div><h3>WordPress</h3><div><p><a href="https://github.com/flintglade-tools/relink/releases/latest/download/relink-wordpress.zip">プラグインをダウンロード</a>して、「プラグイン」の「新規追加」からアップロードします。動作は同じで、スクリプトはご自分のサーバーから読み込まれます。</p></div></div>
+    <div><h3>ファイルで管理しているサイト</h3><div><p>記事そのものを書き換えます。<code>--write</code>を付けなければ、数えるだけです。</p><pre>npx github:flintglade-tools/relink ./content --write</pre></div></div>
+    <div><h3>調べてほしいとき</h3><div><p>サイトのアドレスを書いて<a href="https://github.com/flintglade-tools/relink/issues/new?title=Please%20repair%20my%20site&body=Site%3A%20">GitHubで依頼</a>してください。見つかった古いリンクと、それぞれの正しいリンクの一覧が自動で届きます（英語）。</p></div></div>
+  </div>
+</div></section>
+
+<section class="band"><div class="wrap">
+  <div class="head"><h2>何が動かなくなり、どう直るか</h2><p>2026年12月28日に確認しました。</p></div>
+  <table>
+    <thead><tr><th>記事にあるもの</th><th>今の表示</th><th>修復後</th><th>サイト数</th></tr></thead>
+    <tbody>
+      <tr><td>Amazonの商品リンク（iframe）と画像リンク</td><td>空白。読み込み先のサーバー（rcm-fe、ws-fe、rcm-jpなど）が応答しません。</td><td>同じ商品の、同じIDのテキストリンク。</td><td>138,557</td></tr>
+      <tr><td>Amazonの計測用画像（1×1）</td><td>何も読み込まれません。</td><td>取り除きます。</td><td>99,368</td></tr>
+      <tr><td>Amazonインスタントストア（aStore）</td><td>エラー。</td><td>同じIDの商品ページ、またはAmazonのトップページ。</td><td>10,592</td></tr>
+    </tbody>
+  </table>
+  <p class="note">Amazonアソシエイトのアカウントは、使わない期間が長いと閉じられることがあります。直す前に、IDが今も有効か確認してください。無効なIDでは、リンクを直しても紹介料は入りません。</p>
+</div></section>
+</main>
+<footer><div class="wrap"><p>Relinkは無料のオープンソースで、Flintgladeが作っています。リンクに私たちのIDを入れることはありません。</p><a href="https://github.com/flintglade-tools/relink/issues">間違いを知らせる</a></div></footer>
+<script type="module" src="../app.js"></script>
+</body>
+</html>

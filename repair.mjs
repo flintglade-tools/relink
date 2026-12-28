@@ -1,5 +1,5 @@
 // Text in, repaired text out. Pure, so the command, the page and the tests share it.
-import { read, amazon } from './core.mjs'
+import { read, amazon, say } from './core.mjs'
 
 const esc = (s) => s.replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;')
 const attr = (tag, name) => (tag.match(new RegExp(`\\b${name}\\s*=\\s*(?:"([^"]*)"|'([^']*)')`, 'i')) || []).slice(1).find((x) => x !== undefined)
@@ -8,10 +8,14 @@ const attr = (tag, name) => (tag.match(new RegExp(`\\b${name}\\s*=\\s*(?:"([^"]*
  * `products` maps an ASIN to { name, gone }. A product Amazon no longer sells becomes a search for its name.
  * @returns {{text: string, log: object[]}}
  */
-export function repair(text, { bookshop, products = {}, label = 'See it on Amazon' } = {}) {
+export function repair(text, { bookshop, products = {}, label } = {}) {
   const log = []
   const about = (r, i = 0) => products[r.asins[i]] || {}
-  const name = (r, i) => (about(r, i).name ? `${about(r, i).name} on Amazon` : r.asins.length ? label : 'Shop on Amazon')
+  const name = (r, i) => {
+    const [see, shop] = say(r.market), named = about(r, i).name
+    if (named) return see === 'See it on Amazon' ? `${named} on Amazon` : `${named}: ${see}`
+    return r.asins.length ? label || see : shop
+  }
   const link = (r) => r.to.map((to, i) => {
     const p = about(r, i)
     if (p.gone) to = amazon({ market: r.market, tag: r.tag, search: p.name })
@@ -37,7 +41,7 @@ export function repair(text, { bookshop, products = {}, label = 'See it on Amazo
     if (r.kind === 'pixel') { log.push({ ...r, src, did: 'removed' }); return (open || '') + (close || '') }
     if (r.kind !== 'image') return all
     const alt = (attr(img, 'alt') || '').trim()
-    const words = esc(about(r).name ? name(r) : alt || label)
+    const words = esc(about(r).name ? name(r) : alt || name(r))
     if (open && close) { log.push({ ...r, src, did: 'words' }); return open + words + close }
     if (stuck(r) || open || close) { log.push({ ...r, src, did: 'left' }); return all }
     log.push({ ...r, src, did: 'link' })
@@ -53,7 +57,7 @@ export function repair(text, { bookshop, products = {}, label = 'See it on Amazo
       if (linked) return all
       log.push({ ...r, src, did: 'removed' }); return open || ''
     }
-    const words = (about(r).name ? name(r) : alt.trim() || label).replace(/[[\]]/g, '\\$&')
+    const words = (about(r).name ? name(r) : alt.trim() || name(r)).replace(/[[\]]/g, '\\$&')
     if (linked) { log.push({ ...r, src, did: 'words' }); return `[${words}](` }
     if (stuck(r)) { log.push({ ...r, src, did: 'left' }); return all }
     log.push({ ...r, src, did: 'link' })

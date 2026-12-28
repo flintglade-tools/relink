@@ -22,6 +22,10 @@ export function isbn13(raw) {
   return body + ((10 - (sum(body, (i) => (i % 2 ? 3 : 1)) % 10)) % 10)
 }
 
+// What the new link says: about a product, then about the shop as a whole. In the language of the shop it goes to.
+const SAY = { JP: ['Amazonで見る', 'Amazonへ'], DE: ['Bei Amazon ansehen', 'Zu Amazon'], FR: ['Voir sur Amazon', 'Aller sur Amazon'], ES: ['Ver en Amazon', 'Ir a Amazon'], IT: ['Vedi su Amazon', 'Vai su Amazon'] }
+export const say = (market) => SAY[market] || ['See it on Amazon', 'Shop on Amazon']
+
 export const amazon = ({ market = 'US', asin, tag, search }) => {
   const base = `https://www.amazon.${TLD[market] || 'com'}/`
   if (asin) return `${base}dp/${asin}?tag=${tag}`

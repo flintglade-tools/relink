@@ -1,5 +1,7 @@
 # Relink
 
+[日本語のページ](https://flintglade-tools.github.io/relink/ja/)
+
 Amazon's old product boxes and product images don't load any more. The servers behind them (`ws-na.amazon-adsystem.com`, `rcm-na.amazon-adsystem.com` and the rest) no longer have an address, so readers see an empty space and you earn nothing from it. The product number and your tag are still in the page, so the link can be rebuilt.
 
 Relink rebuilds it, with your tag and in the same country's shop. **[Look up your site or paste a page](https://flintglade-tools.github.io/relink/)**

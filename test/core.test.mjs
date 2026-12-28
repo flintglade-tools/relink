@@ -62,3 +62,8 @@ test('the site address is read out of an issue, and nothing else', () => {
   assert.equal(hostIn('see https://github.com/a/b then blog.example.org'), 'blog.example.org')
   assert.equal(hostIn('$(id) `id`; http://127.0.0.1/ localhost'), null)
 })
+test('the new link speaks the language of its shop', () => {
+  const box = (host, tag) => `<iframe src="https://${host}/e/cm?t=${tag}&o=9&asins=4873119030&region=JP"></iframe>`
+  assert.match(repair(box('rcm-fe.amazon-adsystem.com', 'yourtag-22')).text, /amazon\.co\.jp\/dp\/4873119030\?tag=yourtag-22[^>]*>Amazonで見る</)
+  assert.match(repair('<iframe src="https://rcm-eu.amazon-adsystem.com/e/cm?t=yourtag-21&o=3&p=48&l=ur1"></iframe>').text, /amazon\.de\/\?tag=yourtag-21[^>]*>Zu Amazon</)
+})

@@ -25,6 +25,8 @@ code, pre, textarea { font-family: var(--font-outlier); font-size: var(--text-sm
 .top .wrap { display: flex; justify-content: space-between; align-items: center; min-height: 60px; }
 .top strong { color: var(--color-ink); font-size: var(--text-lg); letter-spacing: -0.02em; }
 
+.top nav { display: flex; gap: var(--space-md); }
+
 .hero { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: clamp(32px, 6vw, 88px); padding-block: var(--space-2xl); min-height: min(calc(100svh - 61px), 860px); align-items: center; }
 .hero .say { display: grid; gap: var(--space-lg); }
 .hero .say p { font-size: var(--text-lead); line-height: 1.45; max-width: 30ch; }
@@ -82,3 +84,10 @@ footer .wrap { display: grid; grid-template-columns: minmax(0, 7fr) auto; gap: v
   td, td:first-child { border: 0; padding: var(--space-3xs) 0; width: auto; }
   td:last-child { text-align: left; white-space: normal; }
 }
+
+:lang(ja) { line-break: strict; word-break: auto-phrase; }
+html:lang(ja) h1, html:lang(ja) h2 { letter-spacing: 0; line-height: 1.25; }
+html:lang(ja) h1 { font-size: clamp(2.1rem, 3.6vw, 3.4rem); }
+html:lang(ja) body { line-height: 1.8; }
+html:lang(ja) p { max-width: 42em; }
+html:lang(ja) .hero .say p { max-width: 22em; line-height: 1.7; }

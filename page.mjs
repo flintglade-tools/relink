@@ -1,9 +1,9 @@
 // Runs in the visitor's browser: swaps what died for a working link with the owner's own tag.
-import { read, amazon } from './core.mjs'
+import { read, amazon, say } from './core.mjs'
 
 const me = document.currentScript, set = (me && me.dataset) || {}
 const opts = { bookshop: set.bookshop }
-const label = set.label || 'See it on Amazon'
+const label = (r) => set.label || say(r.market)[0]
 const found = (window.relink = window.relink || [])
 
 const button = (to, text) => {
@@ -11,10 +11,10 @@ const button = (to, text) => {
   a.href = to; a.rel = 'sponsored nofollow noopener'; a.textContent = text; a.className = 'relink'
   return a
 }
-const near = (el) => {
+const near = (el, r) => {
   // Words the page already uses for the product: the picture's own text, or the heading above it.
   const t = (el.getAttribute('alt') || el.getAttribute('title') || '').trim()
-  return t && t.length < 120 && !/^(iframe|amazon)$/i.test(t) ? `${t}: ${label}` : label
+  return t && t.length < 120 && !/^(iframe|amazon)$/i.test(t) ? `${t}: ${label(r)}` : label(r)
 }
 
 function run() {
@@ -26,10 +26,10 @@ function run() {
     found.push(r)
     if (r.kind === 'pixel') { el.remove(); continue }
     const link = el.closest('a[href]')
-    if (link && el.tagName === 'IMG') { el.replaceWith(document.createTextNode(near(el))); continue }
+    if (link && el.tagName === 'IMG') { el.replaceWith(document.createTextNode(near(el, r))); continue }
     if (!r.to) continue
     const box = document.createElement('span'); box.className = 'relink-box'
-    r.to.forEach((to) => box.append(button(to, r.asins.length ? near(el) : 'Shop on Amazon'), ' '))
+    r.to.forEach((to) => box.append(button(to, r.asins.length ? near(el, r) : say(r.market)[1]), ' '))
     el.replaceWith(box)
   }
   // Boxes drawn by a script that is gone: their settings sit in the inline script before it.
@@ -43,8 +43,8 @@ function run() {
     if (!tag) continue
     const asins = (val('asins') || '').split(',').filter(Boolean), search = val('default_search_phrase')
     const box = document.createElement('p'); box.className = 'relink-box'
-    if (asins.length) asins.forEach((asin) => box.append(button(amazon({ market, asin, tag }), label), ' '))
-    else box.append(button(amazon({ market, tag, search }), search ? `${search} on Amazon` : 'Shop on Amazon'))
+    if (asins.length) asins.forEach((asin) => box.append(button(amazon({ market, asin, tag }), label({ market })), ' '))
+    else box.append(button(amazon({ market, tag, search }), search ? `${search}: ${label({ market })}` : say(market)[1]))
     s.after(box)
   }
   for (const a of document.querySelectorAll('a[href*="astore.amazon"], a[href*="indiebound.org"], a[href*="bookdepository."]')) {
