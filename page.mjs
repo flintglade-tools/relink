@@ -27,7 +27,7 @@ function run() {
     if (link && el.tagName === 'IMG') { el.replaceWith(document.createTextNode(near(el))); continue }
     if (!r.to) continue
     const box = document.createElement('span'); box.className = 'relink-box'
-    r.to.forEach((to) => box.append(button(to, near(el)), ' '))
+    r.to.forEach((to) => box.append(button(to, r.asins.length ? near(el) : 'Shop on Amazon'), ' '))
     el.replaceWith(box)
   }
   // Boxes drawn by a script that is gone: their settings sit in the inline script before it.

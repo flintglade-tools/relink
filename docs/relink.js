@@ -1,4 +1,4 @@
-/*! Relink 0.1.0, MIT. Source: https://github.com/flintglade-tools/relink */
+/*! Relink 0.1.1, MIT. Source: https://github.com/flintglade-tools/relink */
 (() => {
 // Reads a dead affiliate address and says what working link its owner should have.
 // The owner's own tag is always kept. Nothing here adds anybody else's.
@@ -99,7 +99,7 @@ function run() {
     if (link && el.tagName === 'IMG') { el.replaceWith(document.createTextNode(near(el))); continue }
     if (!r.to) continue
     const box = document.createElement('span'); box.className = 'relink-box'
-    r.to.forEach((to) => box.append(button(to, near(el)), ' '))
+    r.to.forEach((to) => box.append(button(to, r.asins.length ? near(el) : 'Shop on Amazon'), ' '))
     el.replaceWith(box)
   }
   // Boxes drawn by a script that is gone: their settings sit in the inline script before it.

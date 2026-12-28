@@ -11,13 +11,13 @@ const attr = (tag, name) => (tag.match(new RegExp(`\\b${name}\\s*=\\s*(?:"([^"]*
 export function repair(text, { bookshop, products = {}, label = 'See it on Amazon' } = {}) {
   const log = []
   const about = (r, i = 0) => products[r.asins[i]] || {}
-  const name = (r, i) => (about(r, i).name ? `${about(r, i).name} on Amazon` : label)
+  const name = (r, i) => (about(r, i).name ? `${about(r, i).name} on Amazon` : r.asins.length ? label : 'Shop on Amazon')
   const link = (r) => r.to.map((to, i) => {
     const p = about(r, i)
     if (p.gone) to = amazon({ market: r.market, tag: r.tag, search: p.name })
     return `<a href="${esc(to)}" rel="sponsored nofollow">${esc(name(r, i))}</a>`
   }).join('<br>')
-  const stuck = (r) => !r.to || !r.asins.length || r.asins.some((a) => products[a]?.gone && !products[a].name)
+  const stuck = (r) => !r.to || r.asins.some((a) => products[a]?.gone && !products[a].name)
 
   // Whole boxes: <iframe src="...dead...">...</iframe>
   text = text.replace(/<iframe\b[^>]*>(?:\s*<\/iframe>)?/gi, (tag, at, all) => {
@@ -42,6 +42,23 @@ export function repair(text, { bookshop, products = {}, label = 'See it on Amazo
     if (stuck(r) || open || close) { log.push({ ...r, src, did: 'left' }); return all }
     log.push({ ...r, src, did: 'link' })
     return link(r)
+  })
+
+  // The same pictures written in Markdown: [![words](dead)](link) and ![words](dead).
+  text = text.replace(/(\[)?!\[([^\]]*)\]\(((?:https?:)?\/\/[^\s)]+)(?:\s+"[^"]*")?\)(\]\()?/g, (all, open, alt, src, close) => {
+    const r = read(src)
+    if (!r || (r.kind !== 'pixel' && r.kind !== 'image')) return all
+    const linked = open && close
+    if (r.kind === 'pixel') {
+      if (linked) return all
+      log.push({ ...r, src, did: 'removed' }); return open || ''
+    }
+    const words = (about(r).name ? name(r) : alt.trim() || label).replace(/[[\]]/g, '\\$&')
+    if (linked) { log.push({ ...r, src, did: 'words' }); return `[${words}](` }
+    if (stuck(r)) { log.push({ ...r, src, did: 'left' }); return all }
+    log.push({ ...r, src, did: 'link' })
+    const p = about(r), to = p.gone ? amazon({ market: r.market, tag: r.tag, search: p.name }) : r.to[0]
+    return `${open || ''}[${words}](${to.replace(/\(/g, '%28').replace(/\)/g, '%29')})${close || ''}`
   })
 
   // Plain addresses: old Amazon stores, IndieBound, Book Depository.

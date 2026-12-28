@@ -47,3 +47,12 @@ test('a floated box gets its own line, a product no longer sold becomes a search
 test('WordPress writes & as &#038;', () => {
   assert.deepEqual(read('//ws-na.amazon-adsystem.com/widgets/q?MarketPlace=CA&#038;tracking_id=me-20&#038;asins=0345497511').to, ['https://www.amazon.ca/dp/0345497511?tag=me-20'])
 })
+test('Markdown pictures', () => {
+  const src = 'https://ws-na.amazon-adsystem.com/widgets/q?_encoding=UTF8&ASIN=051756338X&ID=AsinImage&MarketPlace=US&tag=me-20'
+  assert.equal(repair(`x [![Sarum](${src})](https://www.amazon.com/dp/051756338X?tag=me-20)![](https://ir-na.amazon-adsystem.com/e/ir?t=me-20&l=li3&o=1) y`).text, 'x [Sarum](https://www.amazon.com/dp/051756338X?tag=me-20) y')
+  assert.equal(repair(`![Sarum](${src})`).text, '[Sarum](https://www.amazon.com/dp/051756338X?tag=me-20)')
+  assert.equal(repair('![cat](https://example.com/cat.jpg)').text, '![cat](https://example.com/cat.jpg)')
+})
+test('a banner with no product keeps paying through the shop front', () => {
+  assert.equal(repair('<iframe src="https://rcm-na.amazon-adsystem.com/e/cm?o=1&amp;p=48&amp;l=ur1&amp;category=amazonhomepage&amp;t=me-20&amp;tracking_id=me-20" width="728"></iframe>').text, '<a href="https://www.amazon.com/?tag=me-20" rel="sponsored nofollow">Shop on Amazon</a>')
+})
